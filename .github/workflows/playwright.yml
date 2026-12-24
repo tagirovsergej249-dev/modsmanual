@@ -1,0 +1,31 @@
+name: Автотест сайта (Playwright)
+
+on:
+  push:
+    branches: [ main, master ] # Запускать при каждом обновлении файлов
+  workflow_dispatch: # Добавить кнопку ручного запуска во вкладке Actions
+
+jobs:
+  test:
+    timeout-minutes: 15
+    runs-on: ubuntu-latest
+    steps:
+      - name: Скачиваем файлы репозитория
+        uses: actions/checkout@v4
+
+      - name: Настраиваем Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Устанавливаем Playwright и локальный сервер
+        run: |
+          npm init -y
+          npm install -D @playwright/test http-server
+          npx playwright install chromium --with-deps
+
+      - name: Запускаем локальный сервер и тестируем сайт
+        run: |
+          npx http-server . -p 8080 -c-1 &
+          sleep 2
+          npx playwright test
