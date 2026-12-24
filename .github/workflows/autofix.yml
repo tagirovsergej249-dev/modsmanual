@@ -1,0 +1,49 @@
+name: Автофикс устаревшего кода (Pull Request)
+
+on:
+  workflow_dispatch: # Запуск по нажатию кнопки во вкладке Actions
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  autofix:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Скачиваем файлы репозитория
+        uses: actions/checkout@v4
+
+      - name: Удаляем устаревший IE-код onselectstart во всех HTML/HTM
+        run: |
+          python3 -c '
+          import glob, re
+
+          files = glob.glob("**/*.htm", recursive=True) + glob.glob("**/*.html", recursive=True)
+          changed = 0
+
+          for path in files:
+              with open(path, "r", encoding="utf-8", errors="surrogateescape") as f:
+                  content = f.read()
+
+              new_content = re.sub(r"\s*onselectstart\s*=\s*[\"\x27]document\.selection\.empty\(\)[\"\x27]", "", content, flags=re.IGNORECASE)
+
+              if new_content != content:
+                  with open(path, "w", encoding="utf-8", errors="surrogateescape") as f:
+                      f.write(new_content)
+                  changed += 1
+                  print(f"Исправлен файл: {path}")
+
+          print(f"Всего обновлено файлов: {changed}")
+          '
+
+      - name: Создаём Pull Request для подтверждения правок
+        uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: "fix: удаление устаревшего IE-атрибута onselectstart"
+          title: "Автофикс: удаление устаревшего onselectstart (document.selection.empty)"
+          body: |
+            Автоматическое исправление по результатам проверки Playwright:
+            - Удалён устаревший атрибут `onselectstart="document.selection.empty()"`, вызывающий ошибки JS в современных браузерах при клике на вкладки и спойлеры.
+            - Кодировка файлов сохранена без изменений.
+          branch: autofix/remove-ie-onselectstart
