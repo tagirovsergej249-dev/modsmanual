@@ -1,34 +1,38 @@
 const { test, expect } = require('@playwright/test');
 
 test('Полная проверка всех страниц, картинок, якорей и скриптов справки', async ({ page }) => {
-  // Даем тесту 5 минут на обход всех 446 пунктов меню
   test.setTimeout(300000);
 
   const errors = [];
   const checkedPages = new Set();
   let currentSection = 'Главная страница (index.html)';
 
-  // 1. Слушаем ошибки JavaScript
   page.on('pageerror', (err) => {
     errors.push(`[JS Ошибка] в разделе "${currentSection}": ${err.message}`);
   });
 
-  // 2. Слушаем сетевые запросы (ловим 404 и ошибки загрузки)
   page.on('response', (response) => {
     if (response.status() >= 400) {
       errors.push(`[404 / Битый файл] в разделе "${currentSection}": ${response.url()} (Статус: ${response.status()})`);
     }
   });
 
-  // Открываем сайт
-  await page.goto('http://localhost:8080', { waitUntil: 'networkidle' });
-
+  await page.goto('http://localhost:8080/index.html', { waitUntil: 'networkidle' });
 
   const menuFrame = page.frameLocator('iframe[name="menu"]');
   const contFrame = page.frameLocator('iframe[name="cont"]');
 
   await page.waitForTimeout(1000);
-  const links = menuFrame.locator('a[href]');
+
+  // Раскрываем все папки в дереве меню (нажимаем на все иконки с плюсиками)
+  const folders = menuFrame.locator('a[href*="ClickOnFolder"]');
+  const folderCount = await folders.count();
+  for (let f = 1; f < folderCount; f++) {
+    await folders.nth(f).click({ force: true }).catch(() => {});
+  }
+  await page.waitForTimeout(300);
+
+  const links = menuFrame.locator('a[href]:not([href*="ClickOnFolder"])');
   const count = await links.count();
 
   console.log(`Найдено ссылок в меню: ${count}`);
@@ -47,22 +51,20 @@ test('Полная проверка всех страниц, картинок, �
     const [pagePath, anchor] = href.split('#');
     const isNewPage = !checkedPages.has(pagePath);
 
-    // Кликаем по пункту меню
-    await link.click({ force: true });
-
     if (isNewPage) {
       checkedPages.add(pagePath);
       console.log(`Проверяю новую страницу [${i + 1}/${count}]: ${currentSection}`);
-      // Ждем прогрузки картинок на новой странице
-      await page.waitForTimeout(350);
+      // Открываем страницу в правом фрейме напрямую, чтобы избежать двойного срабатывания onclick
+      await page.evaluate((url) => {
+        window.frames['cont'].location.href = 'content/' + url;
+      }, pagePath);
+      await page.waitForTimeout(450);
 
-      // Проверка кодировки (кракозябр)
       const bodyText = await contFrame.locator('body').innerText().catch(() => '');
-      if (bodyText.includes('')) {
+      if (bodyText.includes('\uFFFD')) {
         errors.push(`[Ошибка кодировки / Кракозябры] на странице: ${pagePath}`);
       }
 
-      // Проверка всех картинок <img>
       const brokenImages = await contFrame.locator('img').evaluateAll((imgs) =>
         imgs
           .filter((img) => !img.complete || img.naturalWidth === 0)
@@ -72,14 +74,12 @@ test('Полная проверка всех страниц, картинок, �
       for (const src of brokenImages) {
         errors.push(`[Не загрузилась картинка] на странице "${pagePath}": ${src}`);
       }
-    } else {
-      // Если страница уже проверена, быстро проверяем только существование якоря #...
-      await page.waitForTimeout(30);
-      if (anchor) {
-        const anchorExists = await contFrame.locator(`[id="${anchor}"], [name="${anchor}"]`).count();
-        if (anchorExists === 0) {
-          errors.push(`[Битый якорь] в меню "${text}": на странице "${pagePath}" не найден якорь #${anchor}`);
-        }
+    }
+
+    if (anchor) {
+      const anchorExists = await contFrame.locator(`[id="${anchor}"], [name="${anchor}"]`).count();
+      if (anchorExists === 0) {
+        errors.push(`[Битый якорь] в меню "${text}": на странице "${pagePath}" не найден якорь #${anchor}`);
       }
     }
   }
