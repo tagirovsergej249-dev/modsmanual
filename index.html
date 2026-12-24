@@ -7,6 +7,7 @@
 <script language="JavaScript">
 <!--
 delaytimer=0;
+delaytimermain=0;
 function MM_findObj(n, d) { //v3.0
   var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
     d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
@@ -55,7 +56,7 @@ document [imgName].src = imgOff; } }
 .place { color: #FFE4C4 }
 //--></style>
 </head>
-<body onselectstart="document.selection.empty()" oncontextmenu="return false" 
+<body oncontextmenu="return false"  
 scroll="no" bgcolor="#000000" leftmargin="0" topmargin="0" rightmargin="0" bottommargin="0" marginwidth="0" marginheight="0" background="content/img/pagebg.jpg">
 <div id="layermain" style="position:absolute; width:100%; height:100%"> 
 <table width="100%" border="0" cellspacing="0" cellpadding="0" height="100%"><tr><td height="53" colspan="7"><table width="100%" border="0" cellspacing="0" cellpadding="0" height="53"><tr><td width="457"><img src="content/img/top1.jpg" width="457" height="53"></td>
@@ -99,7 +100,7 @@ scroll="no" bgcolor="#000000" leftmargin="0" topmargin="0" rightmargin="0" botto
 <a href="javascript:window.open('content/support.htm', '_self');" onMouseOver="img_act('img1')" onMouseOut="img_inact('img1')">Выход из справки</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div></td><td>
 <table width="64" border="0" cellspacing="0" cellpadding="0" height="61"><tr> 
 <td height="25"><img src="content/img/bottom4.jpg" width="64" height="25"></td></tr><tr> 
-<td height="30"><a href="javascript:self.close();" onMouseOver="img_act('img1')" onMouseOut="img_inact('img1')"><img src="content/img/buttonclose.jpg" name="img1" width="64" height="30" border="0"></a></td>
+<td height="30"><a href="content/support.htm" onMouseOver="img_act('img1')" onMouseOut="img_inact('img1')"><img src="content/img/buttonclose.jpg" name="img1" width="64" height="30" border="0"></a></td>
 </tr><tr><td height="6"><img src="content/img/bottom5.jpg" width="64" height="6"></td>
 </tr></table></td><td width="16"><img src="content/img/bottom3.jpg" width="16" height="61"></td>
 </tr></table></td></tr></table></div>
