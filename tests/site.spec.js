@@ -21,7 +21,8 @@ test('Полная проверка всех страниц, картинок, �
   });
 
   // Открываем сайт
-  await page.goto('http://127.0.0', { waitUntil: 'networkidle' });
+  await page.goto('http://localhost:8080', { waitUntil: 'networkidle' });
+
 
   const menuFrame = page.frameLocator('iframe[name="menu"]');
   const contFrame = page.frameLocator('iframe[name="cont"]');
