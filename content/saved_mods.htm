@@ -3,7 +3,7 @@
 <script language="Javascript"><!--
 if (self.name=="menu") {location.href="menu.htm"; parent.cont.location="saved_mods.htm"}
 //--></script>
-<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <link rel="stylesheet" type="text/css" href="styles.css">
 <SCRIPT language="Javascript"> 
 <!-- 
@@ -26,7 +26,7 @@ document [imgName].src = imgOff; } }
 //--> 
 </SCRIPT>
     <style>
-        .container { /* оформление динамического контейнера со списком модов */
+        .container { /* РѕС„РѕСЂРјР»РµРЅРёРµ РґРёРЅР°РјРёС‡РµСЃРєРѕРіРѕ РєРѕРЅС‚РµР№РЅРµСЂР° СЃРѕ СЃРїРёСЃРєРѕРј РјРѕРґРѕРІ */
             max-width: 100%;
             margin: 0 auto;
             border-radius: 8px;
@@ -38,14 +38,14 @@ document [imgName].src = imgOff; } }
 			position: relative;
 		}
 
-		.page-section::after { /* оформление разделителя */
+		.page-section::after { /* РѕС„РѕСЂРјР»РµРЅРёРµ СЂР°Р·РґРµР»РёС‚РµР»СЏ */
 			content: "";
 			position: absolute;
 			bottom: 0;
 			left: 0;
 			width: 100%;
 			height: 9px;
-			background: url('img/dot.gif') repeat-x; /* Горизонтальное повторение */
+			background: url('img/dot.gif') repeat-x; /* Р“РѕСЂРёР·РѕРЅС‚Р°Р»СЊРЅРѕРµ РїРѕРІС‚РѕСЂРµРЅРёРµ */
 		}
         .page-title {
             font-weight: bold;
@@ -81,17 +81,17 @@ document [imgName].src = imgOff; } }
 <div align="left"></div>
 </td>
 <td class="topnav" width="20">&nbsp;</td>
-<td class="topnav" width="79" valign="top"><a href="install.htm" onMouseOver="img_act('img1')" onMouseOut="img_inact('img1')" onClick=parent.delay() hidefocus="true"><img src="img/back.gif" width="79" height="20" name="img1" border="0" alt="Назад"></a></td>
-<td class="topnav" width="79" valign="top"><a href="steam.htm" onMouseOver="img_act('img2')" onMouseOut="img_inact('img2')" onClick=parent.delay() hidefocus="true"><img src="img/forward.gif" width="79" height="20" name="img2" alt="Вперед" border="0"></a></td>
+<td class="topnav" width="79" valign="top"><a href="install.htm" onMouseOver="img_act('img1')" onMouseOut="img_inact('img1')" onClick=parent.delay() hidefocus="true"><img src="img/back.gif" width="79" height="20" name="img1" border="0" alt="РќР°Р·Р°Рґ"></a></td>
+<td class="topnav" width="79" valign="top"><a href="steam.htm" onMouseOver="img_act('img2')" onMouseOut="img_inact('img2')" onClick=parent.delay() hidefocus="true"><img src="img/forward.gif" width="79" height="20" name="img2" alt="Р’РїРµСЂРµРґ" border="0"></a></td>
 <td class="topnav" width="25">&nbsp;</td>
 </tr>
 </table>
 <div id="Layer1" style="position:absolute; width:100%; height:20px; z-index:1">
 <div id="Layer2" style="position:absolute; width:100%; height:115px; z-index:1"><br>
 <br><br><br><br><br><br><br><br><br><br><br><br><br><div align="center"><br>
-<b><font color="#FFBC3D">Сохраненные моды:</font></b> <br>
+<b><font color="#FFBC3D">РЎРѕС…СЂР°РЅРµРЅРЅС‹Рµ РјРѕРґС‹:</font></b> <br>
 <br>
-Здесь отображаются все моды, которые вы отметили на разных страницах:<br>
+Р—РґРµСЃСЊ РѕС‚РѕР±СЂР°Р¶Р°СЋС‚СЃСЏ РІСЃРµ РјРѕРґС‹, РєРѕС‚РѕСЂС‹Рµ РІС‹ РѕС‚РјРµС‚РёР»Рё РЅР° СЂР°Р·РЅС‹С… СЃС‚СЂР°РЅРёС†Р°С…:<br>
 <br>
 <table width="80%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
 <tr>
@@ -103,34 +103,34 @@ document [imgName].src = imgOff; } }
 <tr>
 <td valign="top">
 <div class="container">
-    <button id="exportBtn" style="display: none;">Экспорт списка выбранных модов</button>
-    <div id="modsContainer"></div> <!-- динамический контейнер со списком модов --> 
+    <button id="exportBtn" style="display: none;">Р­РєСЃРїРѕСЂС‚ СЃРїРёСЃРєР° РІС‹Р±СЂР°РЅРЅС‹С… РјРѕРґРѕРІ</button>
+    <div id="modsContainer"></div> <!-- РґРёРЅР°РјРёС‡РµСЃРєРёР№ РєРѕРЅС‚РµР№РЅРµСЂ СЃРѕ СЃРїРёСЃРєРѕРј РјРѕРґРѕРІ --> 
 </div>
 
 <script>
 $(document).ready(function() {
     const modsContainer = $('#modsContainer');
     const exportBtn = $('#exportBtn');
-    const savedMods = getAllSavedMods(); //извлекает флаги отмеченных модов 
-    const hasCheckedMods = Object.values(savedMods).some(mods => mods.length > 0); //проверяет, есть ли хотя бы один отмеченный мод
+    const savedMods = getAllSavedMods(); //РёР·РІР»РµРєР°РµС‚ С„Р»Р°РіРё РѕС‚РјРµС‡РµРЅРЅС‹С… РјРѕРґРѕРІ 
+    const hasCheckedMods = Object.values(savedMods).some(mods => mods.length > 0); //РїСЂРѕРІРµСЂСЏРµС‚, РµСЃС‚СЊ Р»Рё С…РѕС‚СЏ Р±С‹ РѕРґРёРЅ РѕС‚РјРµС‡РµРЅРЅС‹Р№ РјРѕРґ
 
-    // Показываем/скрываем кнопку экспорта в зависимости от наличия отмеченных модов
+    // РџРѕРєР°Р·С‹РІР°РµРј/СЃРєСЂС‹РІР°РµРј РєРЅРѕРїРєСѓ СЌРєСЃРїРѕСЂС‚Р° РІ Р·Р°РІРёСЃРёРјРѕСЃС‚Рё РѕС‚ РЅР°Р»РёС‡РёСЏ РѕС‚РјРµС‡РµРЅРЅС‹С… РјРѕРґРѕРІ
     exportBtn.toggle(hasCheckedMods);
 
-    if (!hasCheckedMods) { //Если нет сохраненных модов, в контейнер добавляется сообщение с инструкцией
-        modsContainer.append('<p class="empty-message">Пока нет сохраненных модов. Кликните по чекбоксам (квадратам) справа от названия модов, чтобы они появились здесь.<br><br>Эти отметки сохраняются после перезапуска браузера, кроме сеансов просмотра в режиме инкогнито/приватных вкладок.<br>Cписок «Избранного» сбрасывается при очистке кэша браузера.</p>');
+    if (!hasCheckedMods) { //Р•СЃР»Рё РЅРµС‚ СЃРѕС…СЂР°РЅРµРЅРЅС‹С… РјРѕРґРѕРІ, РІ РєРѕРЅС‚РµР№РЅРµСЂ РґРѕР±Р°РІР»СЏРµС‚СЃСЏ СЃРѕРѕР±С‰РµРЅРёРµ СЃ РёРЅСЃС‚СЂСѓРєС†РёРµР№
+        modsContainer.append('<p class="empty-message">РџРѕРєР° РЅРµС‚ СЃРѕС…СЂР°РЅРµРЅРЅС‹С… РјРѕРґРѕРІ. РљР»РёРєРЅРёС‚Рµ РїРѕ С‡РµРєР±РѕРєСЃР°Рј (РєРІР°РґСЂР°С‚Р°Рј) СЃРїСЂР°РІР° РѕС‚ РЅР°Р·РІР°РЅРёСЏ РјРѕРґРѕРІ, С‡С‚РѕР±С‹ РѕРЅРё РїРѕСЏРІРёР»РёСЃСЊ Р·РґРµСЃСЊ.<br><br>Р­С‚Рё РѕС‚РјРµС‚РєРё СЃРѕС…СЂР°РЅСЏСЋС‚СЃСЏ РїРѕСЃР»Рµ РїРµСЂРµР·Р°РїСѓСЃРєР° Р±СЂР°СѓР·РµСЂР°, РєСЂРѕРјРµ СЃРµР°РЅСЃРѕРІ РїСЂРѕСЃРјРѕС‚СЂР° РІ СЂРµР¶РёРјРµ РёРЅРєРѕРіРЅРёС‚Рѕ/РїСЂРёРІР°С‚РЅС‹С… РІРєР»Р°РґРѕРє.<br>CРїРёСЃРѕРє В«РР·Р±СЂР°РЅРЅРѕРіРѕВ» СЃР±СЂР°СЃС‹РІР°РµС‚СЃСЏ РїСЂРё РѕС‡РёСЃС‚РєРµ РєСЌС€Р° Р±СЂР°СѓР·РµСЂР°.</p>');
         return;
     }
 
-    // Сортируем страницы по алфавиту
+    // РЎРѕСЂС‚РёСЂСѓРµРј СЃС‚СЂР°РЅРёС†С‹ РїРѕ Р°Р»С„Р°РІРёС‚Сѓ
     const sortedPages = Object.keys(savedMods).sort((a, b) => a.localeCompare(b, 'ru'));
 
-    for (const pageName of sortedPages) { //формируем массив
+    for (const pageName of sortedPages) { //С„РѕСЂРјРёСЂСѓРµРј РјР°СЃСЃРёРІ
         const mods = savedMods[pageName];
         if (mods.length > 0) {
             const pageSection = $(`
                 <div class="page-section">
-                    <div class="page-title">Моды со страницы ${pageName}.htm:</div>
+                    <div class="page-title">РњРѕРґС‹ СЃРѕ СЃС‚СЂР°РЅРёС†С‹ ${pageName}.htm:</div>
                     <ul class="mod-list">
                         ${mods.map(mod => `<li>${mod}</li>`).join('')}
                     </ul>
@@ -140,26 +140,26 @@ $(document).ready(function() {
         }
     }
 
-    // Экспорт в файл
+    // Р­РєСЃРїРѕСЂС‚ РІ С„Р°Р№Р»
     exportBtn.click(function() {
         const savedMods = getAllSavedMods();
-        let exportText = "Список сохраненных модов:\n\n";
+        let exportText = "РЎРїРёСЃРѕРє СЃРѕС…СЂР°РЅРµРЅРЅС‹С… РјРѕРґРѕРІ:\n\n";
 
-        // Сортируем страницы по алфавиту
+        // РЎРѕСЂС‚РёСЂСѓРµРј СЃС‚СЂР°РЅРёС†С‹ РїРѕ Р°Р»С„Р°РІРёС‚Сѓ
         const sortedPages = Object.keys(savedMods).sort((a, b) => a.localeCompare(b, 'ru'));
 
         for (const pageName of sortedPages) {
-            if (savedMods[pageName].length > 0) {  // Только если на странице есть отмеченные моды
-                exportText += `=== Страница: ${pageName}.htm === \n`;
+            if (savedMods[pageName].length > 0) {  // РўРѕР»СЊРєРѕ РµСЃР»Рё РЅР° СЃС‚СЂР°РЅРёС†Рµ РµСЃС‚СЊ РѕС‚РјРµС‡РµРЅРЅС‹Рµ РјРѕРґС‹
+                exportText += `=== РЎС‚СЂР°РЅРёС†Р°: ${pageName}.htm === \n`;
                 const mods = savedMods[pageName];
                 for (const mod of mods) {
-                    exportText += `• ${mod}\n`;
+                    exportText += `вЂў ${mod}\n`;
                 }
                 exportText += "\n";
             }
         }
 
-        // Создание и скачивание файла
+        // РЎРѕР·РґР°РЅРёРµ Рё СЃРєР°С‡РёРІР°РЅРёРµ С„Р°Р№Р»Р°
         const blob = new Blob([exportText], { type: 'text/plain' });
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
@@ -168,12 +168,12 @@ $(document).ready(function() {
         a.click();
         URL.revokeObjectURL(url);
 
-        // Уведомление об успехе
-        alert('Список модов успешно экспортирован в файл saved_mods.txt в папке загрузок браузера!');
+        // РЈРІРµРґРѕРјР»РµРЅРёРµ РѕР± СѓСЃРїРµС…Рµ
+        alert('РЎРїРёСЃРѕРє РјРѕРґРѕРІ СѓСЃРїРµС€РЅРѕ СЌРєСЃРїРѕСЂС‚РёСЂРѕРІР°РЅ РІ С„Р°Р№Р» saved_mods.txt РІ РїР°РїРєРµ Р·Р°РіСЂСѓР·РѕРє Р±СЂР°СѓР·РµСЂР°!');
     });
 });
 
-// Функция для получения всех сохранённых модов (с сортировкой), смотрим ключи, связанные с чекбоксами и ищем те, которые отмечены true, false ключи (отжатые флаги чекбоксов) не попадают в массив
+// Р¤СѓРЅРєС†РёСЏ РґР»СЏ РїРѕР»СѓС‡РµРЅРёСЏ РІСЃРµС… СЃРѕС…СЂР°РЅС‘РЅРЅС‹С… РјРѕРґРѕРІ (СЃ СЃРѕСЂС‚РёСЂРѕРІРєРѕР№), СЃРјРѕС‚СЂРёРј РєР»СЋС‡Рё, СЃРІСЏР·Р°РЅРЅС‹Рµ СЃ С‡РµРєР±РѕРєСЃР°РјРё Рё РёС‰РµРј С‚Рµ, РєРѕС‚РѕСЂС‹Рµ РѕС‚РјРµС‡РµРЅС‹ true, false РєР»СЋС‡Рё (РѕС‚Р¶Р°С‚С‹Рµ С„Р»Р°РіРё С‡РµРєР±РѕРєСЃРѕРІ) РЅРµ РїРѕРїР°РґР°СЋС‚ РІ РјР°СЃСЃРёРІ
 function getAllSavedMods() {
     const savedMods = {};
     for (let i = 0; i < localStorage.length; i++) {
@@ -184,7 +184,7 @@ function getAllSavedMods() {
                 const page = parts[0];
                 const checkboxId = parts.slice(1).join('_');
 				const modName = checkboxId.replace(/checkbox_/, '');
-                if (localStorage.getItem(key) === 'true') {  // Только если чекбокс отмечен
+                if (localStorage.getItem(key) === 'true') {  // РўРѕР»СЊРєРѕ РµСЃР»Рё С‡РµРєР±РѕРєСЃ РѕС‚РјРµС‡РµРЅ
                     if (!savedMods[page]) {
                         savedMods[page] = [];
                     }
@@ -193,7 +193,7 @@ function getAllSavedMods() {
             }
         }
     }
-    // Сортировка модов в алфавитном порядке для каждой страницы
+    // РЎРѕСЂС‚РёСЂРѕРІРєР° РјРѕРґРѕРІ РІ Р°Р»С„Р°РІРёС‚РЅРѕРј РїРѕСЂСЏРґРєРµ РґР»СЏ РєР°Р¶РґРѕР№ СЃС‚СЂР°РЅРёС†С‹
     for (const page in savedMods) {
         savedMods[page].sort((a, b) => a.localeCompare(b, 'ru'));
     }
@@ -211,10 +211,10 @@ function getAllSavedMods() {
 </div>
 <table style="margin-top:-20px;"width="100%" border="0" cellspacing="0" cellpadding="0" height="100%">
 <tr> 
-<td height="284">  <!-- Верхняя ячейка скрытой таблица отвечает за сдвиг изображения по высоте -->
+<td height="284">  <!-- Р’РµСЂС…РЅСЏСЏ СЏС‡РµР№РєР° СЃРєСЂС‹С‚РѕР№ С‚Р°Р±Р»РёС†Р° РѕС‚РІРµС‡Р°РµС‚ Р·Р° СЃРґРІРёРі РёР·РѕР±СЂР°Р¶РµРЅРёСЏ РїРѕ РІС‹СЃРѕС‚Рµ -->
 <table style="width:100%; background: url(img/guide.jpg) no-repeat center;border:0" cellspacing="0" cellpadding="0" height="375" class="center">
 <tr valign="top"> 
-<td height="284">&nbsp; </td>  <!-- Конец верхней панели -->
+<td height="284">&nbsp; </td>  <!-- РљРѕРЅРµС† РІРµСЂС…РЅРµР№ РїР°РЅРµР»Рё -->
 </tr>
 </table>
 </td>
@@ -225,9 +225,9 @@ function getAllSavedMods() {
 </table>
 <script>
 $(function() {
-  // Проверка Firefox + режим file://
+  // РџСЂРѕРІРµСЂРєР° Firefox + СЂРµР¶РёРј file://
   if (navigator.userAgent.toLowerCase().indexOf('firefox') > -1 && location.protocol == 'file:') {
-    document.getElementById('modsContainer').innerHTML = '<div class="empty-message"><b>В Firefox в режиме file:// работа "Избранного" невозможна из за политики браузера!<br>Используйте кнопку "Экспорт списка выбранных модов" на странице модпака.<br><br>Или воспользуйтесь для просмотра Chrome/Edge/Opera.</b></div>';
+    document.getElementById('modsContainer').innerHTML = '<div class="empty-message"><b>Р’ Firefox РІ СЂРµР¶РёРјРµ file:// СЂР°Р±РѕС‚Р° "РР·Р±СЂР°РЅРЅРѕРіРѕ" РЅРµРІРѕР·РјРѕР¶РЅР° РёР· Р·Р° РїРѕР»РёС‚РёРєРё Р±СЂР°СѓР·РµСЂР°!<br>РСЃРїРѕР»СЊР·СѓР№С‚Рµ РєРЅРѕРїРєСѓ "Р­РєСЃРїРѕСЂС‚ СЃРїРёСЃРєР° РІС‹Р±СЂР°РЅРЅС‹С… РјРѕРґРѕРІ" РЅР° СЃС‚СЂР°РЅРёС†Рµ РјРѕРґРїР°РєР°.<br><br>РР»Рё РІРѕСЃРїРѕР»СЊР·СѓР№С‚РµСЃСЊ РґР»СЏ РїСЂРѕСЃРјРѕС‚СЂР° Chrome/Edge/Opera.</b></div>';
   }
 });
 </script>

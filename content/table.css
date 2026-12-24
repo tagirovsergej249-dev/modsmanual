@@ -1,99 +1,99 @@
 div.param { text-align:center }
 
-table.param, table.param td { border:1px solid rgba(1,66,128,0.5); /* Обводка слева и сверху, создает рельефность */
+table.param, table.param td { border:1px solid rgba(1,66,128,0.5); /* РћР±РІРѕРґРєР° СЃР»РµРІР° Рё СЃРІРµСЂС…Сѓ, СЃРѕР·РґР°РµС‚ СЂРµР»СЊРµС„РЅРѕСЃС‚СЊ */
 }
 
-table.shiprow td { /*Специально таблица без стилей, нужна для кораблей из КР1, чтобы над ними отображались заголовки на фоне "кнопки", так красивее, чем простой заголовок */
+table.shiprow td { /*РЎРїРµС†РёР°Р»СЊРЅРѕ С‚Р°Р±Р»РёС†Р° Р±РµР· СЃС‚РёР»РµР№, РЅСѓР¶РЅР° РґР»СЏ РєРѕСЂР°Р±Р»РµР№ РёР· РљР 1, С‡С‚РѕР±С‹ РЅР°Рґ РЅРёРјРё РѕС‚РѕР±СЂР°Р¶Р°Р»РёСЃСЊ Р·Р°РіРѕР»РѕРІРєРё РЅР° С„РѕРЅРµ "РєРЅРѕРїРєРё", С‚Р°Рє РєСЂР°СЃРёРІРµРµ, С‡РµРј РїСЂРѕСЃС‚РѕР№ Р·Р°РіРѕР»РѕРІРѕРє */
 	text-align:center;
 }
 
-table.klissan td { /*Таблица без стилей для клисан, чтобы отступы между кнопками не формировались на малых разрешениях */
+table.klissan td { /*РўР°Р±Р»РёС†Р° Р±РµР· СЃС‚РёР»РµР№ РґР»СЏ РєР»РёСЃР°РЅ, С‡С‚РѕР±С‹ РѕС‚СЃС‚СѓРїС‹ РјРµР¶РґСѓ РєРЅРѕРїРєР°РјРё РЅРµ С„РѕСЂРјРёСЂРѕРІР°Р»РёСЃСЊ РЅР° РјР°Р»С‹С… СЂР°Р·СЂРµС€РµРЅРёСЏС… */
 	text-align:center;
 	padding:0px;
 }
 
-table.param { /*На всякий случай */
+table.param { /*РќР° РІСЃСЏРєРёР№ СЃР»СѓС‡Р°Р№ */
 	font-family:ms sans serif,sans-serif;
 	font-size:80%;
 	border-style:solid none none solid;
 }
 
-table.param td { /*Настройка основных ячеек таблицы */
+table.param td { /*РќР°СЃС‚СЂРѕР№РєР° РѕСЃРЅРѕРІРЅС‹С… СЏС‡РµРµРє С‚Р°Р±Р»РёС†С‹ */
 	background-image: linear-gradient(0.5deg,rgba(1,67,125,0.3),rgba(2,12,22,0.5) 3px,rgba(0,0,0,0.3) 30px),linear-gradient(88deg,rgba(1,67,125,1),rgba(15,26,36,1) 3px,rgba(0,0,0,0) 31px);
-    padding:5px 10px 5px; /*Отступ сверху, по бокам, снизу*/
+    padding:5px 10px 5px; /*РћС‚СЃС‚СѓРї СЃРІРµСЂС…Сѓ, РїРѕ Р±РѕРєР°Рј, СЃРЅРёР·Сѓ*/
 	border: 1px solid black !important;
 	text-align:center;
 	vertical-align:middle;
 }
 
-table.param td:has(img) { /*если в таблице этого класса есть изображение*/
+table.param td:has(img) { /*РµСЃР»Рё РІ С‚Р°Р±Р»РёС†Рµ СЌС‚РѕРіРѕ РєР»Р°СЃСЃР° РµСЃС‚СЊ РёР·РѕР±СЂР°Р¶РµРЅРёРµ*/
     padding-left: 1px;
     padding-right: 1px;
 }
 
-table.param span.nametop { font-size:90%; color:#CCFFFF; font-weight:normal; text-align:left; margin-top:3px; margin-bottom:7px } /*Шрифт в шапке таблиц */
-table.param span.nameleft { font-size:100%; font-weight:normal; text-align:left; margin-top:3px; margin-bottom:3px } /*Шрифт в левых столбцах таблиц */
+table.param span.nametop { font-size:90%; color:#CCFFFF; font-weight:normal; text-align:left; margin-top:3px; margin-bottom:7px } /*РЁСЂРёС„С‚ РІ С€Р°РїРєРµ С‚Р°Р±Р»РёС† */
+table.param span.nameleft { font-size:100%; font-weight:normal; text-align:left; margin-top:3px; margin-bottom:3px } /*РЁСЂРёС„С‚ РІ Р»РµРІС‹С… СЃС‚РѕР»Р±С†Р°С… С‚Р°Р±Р»РёС† */
 
 img {  left:0px; top:0px; border:none; }
 
-table.micromodule, table.micromodule td { border:1px solid rgba(1,66,128,0.5); /* Только для таблиц микромодулей. Обводка слева и сверху, создает рельефность */
+table.micromodule, table.micromodule td { border:1px solid rgba(1,66,128,0.5); /* РўРѕР»СЊРєРѕ РґР»СЏ С‚Р°Р±Р»РёС† РјРёРєСЂРѕРјРѕРґСѓР»РµР№. РћР±РІРѕРґРєР° СЃР»РµРІР° Рё СЃРІРµСЂС…Сѓ, СЃРѕР·РґР°РµС‚ СЂРµР»СЊРµС„РЅРѕСЃС‚СЊ */
 }
 
-table.micromodule { /*На всякий случай */
+table.micromodule { /*РќР° РІСЃСЏРєРёР№ СЃР»СѓС‡Р°Р№ */
 	font-family:ms sans serif,sans-serif;
 	font-size:80%;
 	border-style:solid none none solid;
 }
 
-table.micromodule td { /*Настройка основных ячеек таблицы микромодулей */
+table.micromodule td { /*РќР°СЃС‚СЂРѕР№РєР° РѕСЃРЅРѕРІРЅС‹С… СЏС‡РµРµРє С‚Р°Р±Р»РёС†С‹ РјРёРєСЂРѕРјРѕРґСѓР»РµР№ */
 	background-image: linear-gradient(0.5deg,rgba(1,67,125,0.3),rgba(2,12,22,0.5) 3px,rgba(0,0,0,0.3) 30px),linear-gradient(88deg,rgba(1,67,125,1),rgba(15,26,36,1) 3px,rgba(0,0,0,0) 31px);
-    padding:5px 0px 5px; /*Отступ сверху, по бокам, снизу*/
+    padding:5px 0px 5px; /*РћС‚СЃС‚СѓРї СЃРІРµСЂС…Сѓ, РїРѕ Р±РѕРєР°Рј, СЃРЅРёР·Сѓ*/
 	border: 1px solid black !important;
 	text-align:center;
 	vertical-align:middle;
 }
 
-table.micromodule span.nametop { font-size:90%; color:#CCFFFF; font-weight:normal; text-align:center; margin-top:3px; margin-bottom:7px } /*Шрифт в шапке таблиц микромодулей */
+table.micromodule span.nametop { font-size:90%; color:#CCFFFF; font-weight:normal; text-align:center; margin-top:3px; margin-bottom:7px } /*РЁСЂРёС„С‚ РІ С€Р°РїРєРµ С‚Р°Р±Р»РёС† РјРёРєСЂРѕРјРѕРґСѓР»РµР№ */
 
-table.balance, table.balance td { border:1px solid rgba(1,66,128,0.5); /* Для таблиц с минимумом отступа. Обводка слева и сверху, создает рельефность */
+table.balance, table.balance td { border:1px solid rgba(1,66,128,0.5); /* Р”Р»СЏ С‚Р°Р±Р»РёС† СЃ РјРёРЅРёРјСѓРјРѕРј РѕС‚СЃС‚СѓРїР°. РћР±РІРѕРґРєР° СЃР»РµРІР° Рё СЃРІРµСЂС…Сѓ, СЃРѕР·РґР°РµС‚ СЂРµР»СЊРµС„РЅРѕСЃС‚СЊ */
 }
 
-table.balance { /*На всякий случай */
+table.balance { /*РќР° РІСЃСЏРєРёР№ СЃР»СѓС‡Р°Р№ */
 	font-family:ms sans serif,sans-serif;
 	font-size:80%;
 	border-style:solid none none solid;
 }
 
-table.balance td { /*Настройка основных ячеек таблицы микромодулей */
+table.balance td { /*РќР°СЃС‚СЂРѕР№РєР° РѕСЃРЅРѕРІРЅС‹С… СЏС‡РµРµРє С‚Р°Р±Р»РёС†С‹ РјРёРєСЂРѕРјРѕРґСѓР»РµР№ */
 	background-image: linear-gradient(0.5deg,rgba(1,67,125,0.3),rgba(2,12,22,0.5) 3px,rgba(0,0,0,0.3) 30px),linear-gradient(88deg,rgba(1,67,125,1),rgba(15,26,36,1) 3px,rgba(0,0,0,0) 31px);
-    padding:5px 8px 5px; /*Отступ сверху, по бокам, снизу*/
+    padding:5px 8px 5px; /*РћС‚СЃС‚СѓРї СЃРІРµСЂС…Сѓ, РїРѕ Р±РѕРєР°Рј, СЃРЅРёР·Сѓ*/
 	border: 1px solid black !important;
 	text-align:left;
 	vertical-align:middle;
 }
 
-table.balance span.nametop { font-size:90%; color:#CCFFFF; font-weight:normal; text-align:left; margin-top:3px; margin-bottom:7px } /*Шрифт в шапке таблиц микромодулей */
+table.balance span.nametop { font-size:90%; color:#CCFFFF; font-weight:normal; text-align:left; margin-top:3px; margin-bottom:7px } /*РЁСЂРёС„С‚ РІ С€Р°РїРєРµ С‚Р°Р±Р»РёС† РјРёРєСЂРѕРјРѕРґСѓР»РµР№ */
 
-table.hullserie td { /*Настройка основных ячеек таблицы серий корпусов */
+table.hullserie td { /*РќР°СЃС‚СЂРѕР№РєР° РѕСЃРЅРѕРІРЅС‹С… СЏС‡РµРµРє С‚Р°Р±Р»РёС†С‹ СЃРµСЂРёР№ РєРѕСЂРїСѓСЃРѕРІ */
 	background-image: linear-gradient(0.5deg,rgba(1,67,125,0.3),rgba(2,12,22,0.5) 3px,rgba(0,0,0,0.3) 30px),linear-gradient(88deg,rgba(1,67,125,1),rgba(15,26,36,1) 3px,rgba(0,0,0,0) 31px);
-    padding:5px 5px 5px; /*Отступ сверху, по бокам, снизу*/
+    padding:5px 5px 5px; /*РћС‚СЃС‚СѓРї СЃРІРµСЂС…Сѓ, РїРѕ Р±РѕРєР°Рј, СЃРЅРёР·Сѓ*/
 	border: 1px solid black !important;
 	text-align:left;
 	vertical-align:middle;
 }
 
-table.biomodule, table.biomodule td { border:1px solid rgba(1,66,128,0.5); /* Для таблиц биомодулей. Обводка слева и сверху, создает рельефность */
+table.biomodule, table.biomodule td { border:1px solid rgba(1,66,128,0.5); /* Р”Р»СЏ С‚Р°Р±Р»РёС† Р±РёРѕРјРѕРґСѓР»РµР№. РћР±РІРѕРґРєР° СЃР»РµРІР° Рё СЃРІРµСЂС…Сѓ, СЃРѕР·РґР°РµС‚ СЂРµР»СЊРµС„РЅРѕСЃС‚СЊ */
 }
 
-table.biomodule { /*На всякий случай */
+table.biomodule { /*РќР° РІСЃСЏРєРёР№ СЃР»СѓС‡Р°Р№ */
 	font-family:ms sans serif,sans-serif;
 	font-size:80%;
 	border-style:solid none none solid;
 }
 
-table.biomodule td { /*Настройка основных ячеек таблицы биомодулей */
+table.biomodule td { /*РќР°СЃС‚СЂРѕР№РєР° РѕСЃРЅРѕРІРЅС‹С… СЏС‡РµРµРє С‚Р°Р±Р»РёС†С‹ Р±РёРѕРјРѕРґСѓР»РµР№ */
 	background-image: linear-gradient(0.5deg,rgba(1,67,125,0.3),rgba(2,12,22,0.5) 3px,rgba(0,0,0,0.3) 30px),linear-gradient(88deg,rgba(1,67,125,1),rgba(15,26,36,1) 3px,rgba(0,0,0,0) 31px);
-    padding:5px 6px 5px; /*Отступ сверху, по бокам, снизу*/
+    padding:5px 6px 5px; /*РћС‚СЃС‚СѓРї СЃРІРµСЂС…Сѓ, РїРѕ Р±РѕРєР°Рј, СЃРЅРёР·Сѓ*/
 	border: 1px solid black !important;
 	text-align:center;
 	vertical-align:middle;
@@ -103,11 +103,11 @@ table.biomodule td { /*Настройка основных ячеек табли
     text-align: left;
 }
 
-table.biomodule span.nametop { font-size:90%; color:#CCFFFF; font-weight:normal; text-align:left; margin-top:3px; margin-bottom:7px } /*Шрифт в шапке таблиц биомодулей */
+table.biomodule span.nametop { font-size:90%; color:#CCFFFF; font-weight:normal; text-align:left; margin-top:3px; margin-bottom:7px } /*РЁСЂРёС„С‚ РІ С€Р°РїРєРµ С‚Р°Р±Р»РёС† Р±РёРѕРјРѕРґСѓР»РµР№ */
 
-th { /*"Липучий" заголовок. Задействуется в PBNewMaps, ShuBounty, таблицах микромодулей, корпусов */
+th { /*"Р›РёРїСѓС‡РёР№" Р·Р°РіРѕР»РѕРІРѕРє. Р—Р°РґРµР№СЃС‚РІСѓРµС‚СЃСЏ РІ PBNewMaps, ShuBounty, С‚Р°Р±Р»РёС†Р°С… РјРёРєСЂРѕРјРѕРґСѓР»РµР№, РєРѕСЂРїСѓСЃРѕРІ */
 	position: sticky;
-	padding:5px 10px 5px; /*Отступ сверху, по бокам, снизу*/
+	padding:5px 10px 5px; /*РћС‚СЃС‚СѓРї СЃРІРµСЂС…Сѓ, РїРѕ Р±РѕРєР°Рј, СЃРЅРёР·Сѓ*/
 	top: 0px;  /* 0px if you don't have a navbar, but something is required */
 	background: black;
 	background-image: linear-gradient(0.5deg,rgba(1,67,125,0.3),rgba(2,12,22,0.5) 3px,rgba(0,0,0,0.3) 30px),linear-gradient(88deg,rgba(1,67,125,1),rgba(15,26,36,1) 3px,rgba(0,0,0,0) 31px);
