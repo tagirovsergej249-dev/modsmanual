@@ -1,0 +1,2496 @@
+<html><head>
+<script language="Javascript"><!--
+if (self.name=="menu") {location.href="menu.htm"; parent.cont.location="miscellaneous.htm"}
+//--></script>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<link rel="stylesheet" type="text/css" href="styles.css">
+<link rel="stylesheet" type="text/css" href="table.css">
+<SCRIPT language="Javascript"> 
+<!-- 
+if (document.images) 
+{  
+img1on = new Image ;img1off = new Image; 
+img2on = new Image ;img2off = new Image; 
+ 
+img1on.src = "img/back1.gif";img1off.src = "img/back.gif";
+img2on.src = "img/forward1.gif";img2off.src = "img/forward.gif";
+} 
+function img_act(imgName) { 
+if (document.images) 
+{ imgOn = eval (imgName + "on.src"); 
+document [imgName].src = imgOn; } } 
+function img_inact(imgName) { 
+if (document.images) 
+{ imgOff = eval(imgName + "off.src"); 
+document [imgName].src = imgOff; } } 
+//--> 
+</SCRIPT>
+<style type=text/css><!--
+.b  { color:#d00; text-align:center;}
+.g  { color:#da28cb; text-align:center; }
+.place { color: #FFE4C4 }
+//--></style>
+  <!-- jQuery -->
+  <script src="js/jquery-1.10.2.min.js"></script>
+
+  <!-- TablesButtons -->
+  <script src="js/tables-with-buttons.js"></script>
+  
+  <!-- checkbox -->
+  <script src="js/checkbox.js"></script>
+
+  <!-- Fotorama -->
+  <link href="fotorama.css" rel="stylesheet">
+  <script src="js/fotorama.js"></script>
+</head>
+
+<body onselectstart="document.selection.empty()" oncontextmenu="return false" bgcolor="#000000" leftmargin="0" topmargin="0" rightmargin="0" bottommargin="0" marginwidth="0" marginheight="0">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr> 
+<td width="15"> </td>
+<td class="topnav"> 
+<div align="left"><a href="beginning.htm" onClick=parent.delay() hidefocus="true">Справочник</a> &gt; Miscellaneous 
+</div>
+</td>
+<td class="topnav" width="20">&nbsp;</td>
+<td class="topnav" width="79" valign="top"><a href="artimods.htm" onMouseOver="img_act('img1')" onMouseOut="img_inact('img1')" onClick=parent.delay() hidefocus="true"><img src="img/back.gif" width="79" height="20" name="img1" border="0" alt="Назад"></a></td>
+<td class="topnav" width="79" valign="top"><a href="kotyanka.htm" onMouseOver="img_act('img2')" onMouseOut="img_inact('img2')" onClick=parent.delay() hidefocus="true"><img src="img/forward.gif" width="79" height="20" name="img2" alt="Вперед" border="0"></a></td>
+<td class="topnav" width="25">&nbsp;</td>
+</tr>
+</table>
+<br><br> <!-- Конец верхней панели -->
+<table width="95%" border="0" cellspacing="0" cellpadding="0"> <!-- Нет информации, почему тег оставлен открытым, но без него отступа слева и справа не будет. Так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<tr> <!-- Нет информации, почему тег оставлен открытым, влияния на функционал не оказывает. Но так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<td width="5%" valign="top"><img src="img/spacer.gif" width="25" height="1"></td> <!-- Регулируем сдвиг колонок вправо -->
+<td><span class="title2">Miscellaneous</span> (~1.6 гб.)<br><br> <!-- Начальная td -->
+"Прочее". Здесь собраны различные моды, которые не вошли в другие модпаки.<br><br>
+<button id="exportBtn">Экспорт списка выбранных модов</button><br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td><p class="place"></p></td>
+<td><p class="place"></p></td></tr>
+<tr><td valign="top">
+• <a href=#acursorgreen hidefocus="true">ACursorGreen</a><br>
+• <a href=#acursorlime hidefocus="true">ACursorLime</a><br>
+• <a href=#acursororange hidefocus="true">ACursorOrange</a><br>
+• <a href=#acursorpink hidefocus="true">ACursorPink</a><br>
+• <a href=#acursorpurple hidefocus="true">ACursorPurple</a><br>
+• <a href=#acursorred hidefocus="true">ACursorRed</a><br>
+• <a href=#acursorturquoise hidefocus="true">ACursorTurquoise</a><br>
+• <a href=#acursoryellow hidefocus="true">ACursorYellow</a><br>
+• <a href=#advancedabmaps hidefocus="true">AdvancedABMaps</a><br>
+• <a href=#advancedarts hidefocus="true">AdvancedArts</a><br>
+• <a href=#advancedoptions hidefocus="true">AdvancedOptions</a><br>
+• <a href=#advancedquests hidefocus="true">AdvancedQuests</a><br>
+• <a href=#aimmusicpack hidefocus="true">A.I.M. MusicPack</a><br>
+• <a href=#coffindance hidefocus="true">CoffinDance</a><br>
+• <a href=#colorname hidefocus="true">ColorName</a><br>
+• <a href=#drklesmod hidefocus="true">DrKlesMod</a><br>
+• <a href=#flextheuniverse hidefocus="true">FlexTheUniverse</a><br>
+• <a href=#manbillionairesevening hidefocus="true">ManBillionairesEvening</a><br>
+• <a href=#mangargantua hidefocus="true">ManGargantua</a><br>
+• <a href=#mod_interface hidefocus="true">Mod_Interface</a><br>
+• <a href=#mod_interfacebig hidefocus="true">Mod_InterfaceBig</a><br>
+• <a href=#mod_interfacebignormaltext hidefocus="true">Mod_InterfaceBigNormalText</a><br>
+• <a href=#morphyportraitpack hidefocus="true">MorphyPortraitPack</a><br>
+
+</td>
+<td valign="top">
+• <a href=#pbbombunlimited hidefocus="true">PBBombUnlimited</a><br>
+• <a href=#pbgachivoicenoweapon hidefocus="true">PBGachiVoiceNoWeapon</a><br>
+• <a href=#pbwc3soundsalliance hidefocus="true">PBWC3SoundsAlliance</a><br>
+• <a href=#pbwc3soundshorde hidefocus="true">PBWC3SoundsHorde</a><br>
+• <a href=#pbwc3soundsnightelves hidefocus="true">PBWC3SoundsNightElves</a><br>
+• <a href=#pbwc3soundsundead hidefocus="true">PBWC3SoundsUndead</a><br>
+• <a href=#piratenarrative hidefocus="true">PirateNarrative</a><br>
+• <a href=#piratequestsmenu hidefocus="true">PirateQuestsMenu</a><br>
+• <a href=#realstars hidefocus="true">RealStars</a><br>
+• <a href=#skybg hidefocus="true">SkyBG</a><br>
+• <a href=#shadepastmusic hidefocus="true">ShadePastMusic</a><br>
+• <a href=#shootingstar hidefocus="true">ShootingStar</a><br>
+• <a href=#sotenoimperial hidefocus="true">SOTENoImperial</a><br>
+• <a href=#sotereplacerfei hidefocus="true">SOTEReplacerFei</a><br>
+• <a href=#sotereplacergaal hidefocus="true">SOTEReplacerGaal</a><br>
+• <a href=#sotereplacerklissan hidefocus="true">SOTEReplacerKlissan</a><br>
+• <a href=#sotereplacermaloc hidefocus="true">SOTEReplacerMaloc</a><br>
+• <a href=#sotereplacerpeleng hidefocus="true">SOTEReplacerPeleng</a><br>
+• <a href=#sotereplacerpeople hidefocus="true">SOTEReplacerPeople</a><br>
+• <a href=#straymusic hidefocus="true">StrayMusic</a><br>
+• <a href=#union hidefocus="true">Union</a><br>
+• <a href=#zeaench hidefocus="true">ZeaEnch</a><br>
+• <a href=#zealostpromoquest hidefocus="true">ZeaLostPromoQuest</a><br>
+</td></tr>
+</table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9"> <!-- Сепаратор из точек, отделяющий раздел якорей модов от всех прочих ячеек с заголовками и описаниями модов, которые идут ниже -->
+<tr> <!-- Начальный tr НЕ ТРОГАТЬ! -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0"> <!-- Используется как отступ на ячейкой 1, чтобы сепаратор из точек, расположенный на заглавием ячейки 1, не уехал на само заглавие -->
+</table>
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=acursorgreen class="tooltip-right" data-tooltip="Автор:&nbsp;AstrolaiZZer">ACursorGreen</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_acursorgreen" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Заменяет цвет курсора на зеленый:<br><br>
+<div align="left">
+<img class="cur" src="img/miscellaneous_acursor_green.png">
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=acursorlime class="tooltip-right" data-tooltip="Автор:&nbsp;AstrolaiZZer">ACursorLime</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_acursorlime" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Заменяет цвет курсора на лаймовый:<br><br>
+<div align="left">
+<img class="cur" src="img/miscellaneous_acursor_lime.png">
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=acursororange class="tooltip-right" data-tooltip="Автор:&nbsp;AstrolaiZZer">ACursorOrange</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_acursororange" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Заменяет цвет курсора на оранжевый:<br><br>
+<div align="left">
+<img class="cur" src="img/miscellaneous_acursor_orange.png">
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=acursorpink class="tooltip-right" data-tooltip="Автор:&nbsp;AstrolaiZZer">ACursorPink</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_acursorpink" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Заменяет цвет курсора на розовый:<br><br>
+<div align="left">
+<img class="cur" src="img/miscellaneous_acursor_pink.png">
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=acursorpurple class="tooltip-right" data-tooltip="Автор:&nbsp;AstrolaiZZer">ACursorPurple</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_acursorpurple" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Заменяет цвет курсора на фиолетовый:<br><br>
+<div align="left">
+<img class="cur" src="img/miscellaneous_acursor_purple.png">
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=acursorred class="tooltip-right" data-tooltip="Автор:&nbsp;AstrolaiZZer">ACursorRed</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_acursorred" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Заменяет цвет курсора на красный:<br><br>
+<div align="left">
+<img class="cur" src="img/miscellaneous_acursor_red.png">
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=acursorturquoise class="tooltip-right" data-tooltip="Автор:&nbsp;AstrolaiZZer">ACursorTurquoise</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_acursorturquoise" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Заменяет цвет курсора на бирюзовый:<br><br>
+<div align="left">
+<img class="cur" src="img/miscellaneous_acursor_turquoise.png">
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=acursoryellow class="tooltip-right" data-tooltip="Автор:&nbsp;AstrolaiZZer">ACursorYellow</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_acursoryellow" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Заменяет цвет курсора на желтый:<br><br>
+<div align="left">
+<img class="cur" src="img/miscellaneous_acursor_yellow.png">
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=advancedabmaps class="tooltip-right" data-tooltip="Автор:&nbsp;Klisan&nbsp;57">AdvancedABMaps</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_advancedabmaps" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Добавляет <span class="beige">4</span> новые карты для аркадного боя:<br><br>
+- "Бесконечность"<br>
+- "Кривизна"<br>
+- "Ловушка"<br>
+- "Полигоны"<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/miscellaneous_advancedabmaps_infinity.jpg" data-caption="Бесконечность">
+		<img src="img/miscellaneous_advancedabmaps_curvature.jpg" data-caption="Кривизна">
+		<img src="img/miscellaneous_advancedabmaps_trap.jpg" data-caption="Ловушка">
+		<img src="img/miscellaneous_advancedabmaps_polygons.jpg" data-caption="Полигоны"> 
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=advancedarts class="tooltip-right" data-tooltip="Автор:&nbsp;Klisan&nbsp;57">AdvancedArts</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_advancedarts" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Теперь в диалоге на научной базе или доминионе можно выбрать реплику "я хочу получить улучшенные артефакты".<br><br>
+Из трех одинаковых артефактов можно создать версию <span class="beige">"v2"</span>, а объединение трех одинаковых "v2" превратит артефакт в ещё более совершенный экземпляр <span class="beige">"v3"</span>.<br><br>
+
+<div style="margin-left:-1px;margin-bottom:10px;" align="left">
+<img src="img/miscellaneous_advancedarts_art.jpg" style="width: 100%; max-width: 294px;">
+</div><br>
+
+Все улучшенные артефакты наследуют базовые свойства оригинала, а также получают уникальный бонус. Однако, они не копируют свойств, которые были добавлены другими модами и не попадают в список предметов, пригодных для сдачи на исследования или уменьшения веса на <a href=universe_expansion.htm#expssb hidefocus="true">Подпространственной базе</a>.<br><br>
+Улучшенные версии можно создать из следующих артефактов:<br><br>
+
+    <table class="param" cellspacing=0 cellpadding=0>
+    <tr>
+        <th></th>
+        <th style="text-align:left"><span class="nametop">Артефакт</span></th>
+        <th><span class="nametop">v2 (все свойства оригинала<br>+ дополнительный бонус)</span></th>
+        <th><span class="nametop">v3 (все свойства оригинала<br>+ дополнительный бонус)</span></th>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtAntigrav.png"></div></td>
+        <td style="text-align:left">Антигравитатор</td>
+        <td>-5% масса</td>
+        <td>-10% масса</td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtAnalyzer.png"></div></td>
+        <td style="text-align:left">Вероятн.<br>анализатор</td>
+        <td>+3% мощн. сканера</td>
+        <td>+6% мощн. сканера</td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtDecelerate.png"></div></td>
+        <td style="text-align:left">Вжик</td>
+        <td>+5 урон оружия<br>оскол. типа</td>
+        <td>+10 урон оружия<br>оскол. типа</td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtGiperJump.png"></div></td>
+        <td style="text-align:left">Гипергенератор</td>
+        <td>+5 прыжок</td>
+        <td>+10 прыжок</td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtDroid.png"></div></td>
+        <td style="text-align:left">Дроид<br>младший</td>
+        <td>+5 ремонт</td>
+        <td>+10 ремонт</td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtHull.png"></div></td>
+        <td style="text-align:left">Железные<br>жупи</td>
+        <td>+2 броня</td>
+        <td>+4 броня</td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtSplinter.png"></div></td>
+        <td style="text-align:left">Навинт</td>
+        <td>+5 урон оружия<br>оскол. типа</td>
+        <td>+10 урон оружия<br>оскол. типа</td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtDef.png"></div></td>
+        <td style="text-align:left">Поляризатор</td>
+        <td>+2% к ГЗП</td>
+        <td>+4% к ГЗП</td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtEnergyDef.png"></div></td>
+        <td style="text-align:left">Проглот</td>
+        <td>+1% к ГЗП</td>
+        <td>+2% к ГЗП</td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtRadar.png"></div></td>
+        <td style="text-align:left">Пролонгер</td>
+        <td>+300 к дальности радара</td>
+        <td>+600 к дальности радара</td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtDefToEnergy.png"></div></td>
+        <td style="text-align:left">Пропорционар</td>
+        <td>+5 урон энерг. оружия</td>
+        <td>+10 урон энерг. оружия</td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtSpeed.png"></div></td>
+        <td style="text-align:left">Пси-ускоритель<br>материи</td>
+        <td>+50 скорость двигателя</td>
+        <td>+100 скорость двигателя</td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtEnergyPulse.png"></div></td>
+        <td style="text-align:left">Пятерик</td>
+        <td>+5 урон энерг. оружия</td>
+        <td>+10 урон энерг. оружия</td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtMissileDef.png"></div></td>
+        <td style="text-align:left">Ракетанг</td>
+        <td>+1% к ГЗП</td>
+        <td>+2% к ГЗП</td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtFastRacks.png"></div></td>
+        <td style="text-align:left">Ралс</td>
+        <td>+5 урон ракетн. оружия<br>+100 скор. ракет</td>
+        <td>+10 урон ракетн. оружия<br>+200 скор. ракет</td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtScaner.png"></div></td>
+        <td style="text-align:left">Сканерный<br>кэш</td>
+        <td>+5% мощн. сканера</td>
+        <td>+10% мощн. сканера</td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtWeaponToSpeed.png"></div></td>
+        <td style="text-align:left">Сопланатор</td>
+        <td>+50 скорость двигателя</td>
+        <td>+100 скорость двигателя</td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtHook.png"></div></td>
+        <td style="text-align:left">Эриметр</td>
+        <td>+15 мощн.,дальн.<br>и скор. захвата</td>
+        <td>+15 мощн., дальн.<br>и скор. захвата</td>
+    </tr>
+	</table>
+<div align="center"><br>
+<img src="img/miscellaneous_advancedarts.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=advancedoptions class="tooltip-right" data-tooltip="Автор:&nbsp;Klisan&nbsp;57">AdvancedOptions</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_advancedoptions" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Добавляет на пиратские базы и <a href=universe_expansion.htm#exptc hidefocus="true">технологические центры</a> новые опции:<br><br>
+<div class="title-padding"><table width="442" border="0" cellspacing="0" cellpadding="0" height="18" background="img/title.gif">
+<tr><td class="title-blue">&nbsp;&nbsp; Покупка кварковых бомб</td></tr></table>
+</div><br>
+<div align="left">
+<img src="img/artefacts/2ArtBomb.png" class="artefact"><img src="img/universe_exparts_empbomb.png" class="artefact"><img src="img/universe_exparts_stunbomb.png" class="artefact">
+</div><br>
+Если подключен мод <a href=universe_expansion.htm#exparts hidefocus="true">ExpArts</a>, также можно приобрести ЭМП и оглушающие бомбы.<br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td style="text-align:left"><span class="nametop">ГТУ</span></td>
+		<td><span class="nametop">Стоимость кварковой<br>или ЭМП бомбы</span></td>
+		<td><span class="nametop">Стоимость<br>оглушающией бомбы</span></td>
+	</tr>	
+	<tr>
+		<td>1</td>
+		<td>40000</td>
+		<td>20000</td>
+	</tr>
+	<tr>
+		<td>2</td>
+		<td>40000</td>
+		<td>20000</td>
+	</tr>
+	<tr>
+		<td>3</td>
+		<td>40000</td>
+		<td>20000</td>
+	</tr>
+	<tr>
+		<td>4</td>
+		<td>55000</td>
+		<td>27500</td>
+	</tr>
+	<tr>
+		<td>5</td>
+		<td>70000</td>
+		<td>35000</td>
+	</tr>
+	<tr>
+		<td>6</td>
+		<td>85000</td>
+		<td>42500</td>
+	</tr>
+	<tr>
+		<td>7</td>
+		<td>100000</td>
+		<td>50000</td>
+	</tr>
+	<tr>
+		<td>8</td>
+		<td>120000</td>
+		<td>60000</td>
+	</tr>
+</table>
+</div><br>
+
+<div class="title-padding"><table width="442" border="0" cellspacing="0" cellpadding="0" height="18" background="img/title.gif">
+<tr><td class="title-blue">&nbsp;&nbsp; Смена расы корпуса / оборуд.</td></tr></table>
+</div><br>
+
+Условия для изменения расы оборудования:<br><br>
+
+- Текущая раса оборудования одна из коалиционных <div class=emblem-text><img src="img/emb/maloc.png"><img src="img/emb/peleng.png"><img src="img/emb/people.png"><img src="img/emb/fei.png"><img src="img/emb/gaal.png"></div><br>
+- В него не вставлено микромодулей.<br><br>
+Изменения пиратского, доминаторского, неизвестного и оборудования других рас не добавлено.<br><br>
+Цена на смену расы зависит от стоимости самого оборудования и формируется по правилам:<br><br>
+- Фиксированная доплата в 1000 cr.<br>
+- Если вы выбираете более продвинутую расу, плата за услугу вырастет до 220–340% от базовой цены, если менее продвинутую - до 160–190%.<br><br>
+
+После изменения цена оборудования повышается на 25%, вес (кроме корпусов и баков) увеличивается на 5 ед. + 10 % от исходного значения, а у корпусов, наоборот, объем уменьшается на 5%.<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/miscellaneous_advancedoptions_1.jpg">
+		<img src="img/miscellaneous_advancedoptions_2.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=advancedquests class="tooltip-right" data-tooltip="Автор:&nbsp;Klisan&nbsp;57">AdvancedQuests</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_advancedquests" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Добавляет текстовый квест "Ятзи" для прохождения из главного меню либо в процессе игры.<br>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/newflora.jpg" border="0" height="138" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="bank">Ятзи</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">логико-математическая игра</span><br>
+<br>
+Время поучаствовать в традиционном пеленгском состязании "ятзи"!<br>
+Нет, это не соревнование по обману или поеданию жаб, а азартная игра на костях. Впрочем, ходят слухи, что правила игры пеленги всё-таки у кого-то подсмотрели, а потом выдали за своё. Но сейчас это не важно, вам нужно отправиться на планету, и там переиграть местных профессионалов игры в ятзи. От нашей планеты нужен уверенный в себе игрок. В случае успеха мы гарантируем награду. Согласны на такие условия?</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=aimmusicpack class="tooltip-right" data-tooltip="Автор:&nbsp;Эрджишка,&nbsp;Григорий&nbsp;Семёнов">A.I.M. MusicPack</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_aimmusicpack" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет 19 <a class=external href="https://www.youtube.com/watch?v=X3CHn_EtAWg&list=PLwq4Nzvi5I172COXwejiKNvkfBgpK6ncz&index=1" target="_blank" hidefocus="true">музыкальных треков</a> Григория Семёнова из игры "Механоиды".<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=coffindance class="tooltip-right" data-tooltip="Авторы:&nbsp;Purmurtail,&nbsp;Richmay">CoffinDance</a></b> &gt; <a class=external href="https://youtu.be/kZXhiqqOhv0" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_coffindance" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Экраны концовок со страховкой (а также музыка в них) заменяются на мем "coffin dance" в стиле КР.
+<table style="margin-top:10px; margin-bottom:10px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=22px></td>
+<td>Внимание! Трек из мода может быть <span class="beige">с авторским правом</span>.<br>
+Будьте осмотрительны, включая его на стримах или размещая в видеороликах.</td>
+</tr>
+</table>
+<img src="img/miscellaneous_coffindance.jpg" style="width: 100%; max-width: 1280px;">
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=colorname class="tooltip-right" data-tooltip="Автор:&nbsp;AstrolaiZZer">ColorName</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_colorname" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет в Центр рейнджеров возможность изменить цвет имени игрока или напарника, а также возможность сменить имя напарнику (услуга платная).<br><br>
+Доступные цвета:<br><br>
+<div class="div-video" div align="left">
+<img src="img/miscellaneous_acolorname_brown.jpg" width="75" height="31">
+<img src="img/miscellaneous_acolorname_red.jpg" width="75" height="31">
+<img src="img/miscellaneous_acolorname_orange.jpg" width="75" height="31">
+<img src="img/miscellaneous_acolorname_yellow.jpg" width="75" height="31">
+<img src="img/miscellaneous_acolorname_violet.jpg" width="75" height="31">
+<img src="img/miscellaneous_acolorname_purple.jpg" width="75" height="31">
+</div>
+<div class="div-video" div align="left">
+<img src="img/miscellaneous_acolorname_pink.jpg" width="75" height="31">
+<img src="img/miscellaneous_acolorname_white.jpg" width="75" height="31">
+<img src="img/miscellaneous_acolorname_grey.jpg" width="75" height="31">
+<img src="img/miscellaneous_acolorname_green.jpg" width="75" height="31">
+<img src="img/miscellaneous_acolorname_blue.jpg" width="75" height="31">
+<img src="img/miscellaneous_acolorname_cyan.jpg" width="75" height="31">
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=drklesmod class="tooltip-right" data-tooltip="Автор:&nbsp;Dr_Kles">DrKlesMod</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_drklesmod" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Новая сюжетная линия и скриптовая ситуация, обновление графики "Тени Империи" и портретов Келлера и келлероидов, новые микромодули, корпус "Беглец", 4 новых вида оборудования, и ребаланс некоторых акринов из стандартной игры.<br><br>
+<span class="title-blue">Новая сюжетная линия: вступление в Галактический Совет Коалиции</span><br><br>
+Игрок может вступить в Галактический Совет Коалиции, расширяя свои полномочия.<br>
+Наберите 1000000 cr. и звание "Истребитель", чтобы начать уникальную цепочку квестов в Центре рейнджеров.<br><br>
+<div align="left" style="margin-top:10px; margin-bottom:-1px;">
+<video loop autoplay muted playsinline>
+<source src="webm/keller.webm" type="video/webm"/>
+</video></div>
+Дополнительно, добавлена возможность <span class="beige">сотрудничества Келлера с Коалицией</span>. Эта сюжетная ветка развивается параллельно со вступлением игрока в Галактический Совет, но она может и напрямую поспособствовать продвижению рейнджера по карьерной лестнице.<br><br>
+То есть, игрок может либо выполнить условие на 1000000 cr. и звание "Истребитель" и посетить Центр рейнджеров, начав выполнять свои задания, либо победить Келлера <span class="beige">в первый раз</span> в гиперпространстве, имея программу "Дематериализатор", чтобы начать уникальный диалог с ним и пойти по альтернативной цепочке событий (для этого нужно выбрать вариант: "Интересно. Так ты не будешь возражать против того, чтобы я разложил тебя на структурные единицы? В целях изучения, разумеется!"). В конечном итоге это приведёт к тому, что рейнджер станет полноправным членом Совета, и если Келлер на этот момент жив, то у игрока появятся достаточные полномочия, чтобы можно было сотрудничать с Келлером и вместе возводить новые интересные объекты в космосе.<br><br>
+При этом важно, чтобы игрок ни в первом, ни во втором случае <span class="beige">никогда не становился пиратом</span> (не сбивал мирные корабли и не получал отрицательные медали), иначе его не допустят в Галактический Совет. Вступление в пиратский клан - не влияет.
+<table style="margin-top:12px; margin-bottom:20px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=20px></td>
+<td>Поскольку мод находится в стадии альфа-тестирования, сюжетная часть не завершена полностью.<br>
+Автор указал места её окончания и будет постепенно добавлять новые события с последующими обновлениями мода.</td>
+</tr>
+</table>
+<span class="title-blue">Cкриптовая ситуация с транспортом</span><br><br>
+<div align="left">
+<img src="img/drklesmods_artemii.jpg" style="width: 450px; height: auto; margin-left: -8px;">
+</div><br>
+В космосе, к вам может обратиться с просьбой о помощи человеческий транспорт "Артемий Тестировщик", у которого сломался двигатель. Вы можете доставить ему 1 ед. техники с квестовой планеты.<br>
+Награда: небольшое денежное вознаграждение.<br><br>
+Условие начала скрипта: несколько свободных систем, в ближайшей из которых есть фэянская планета.<br>
+Событие однократно и случится после ~3302 г.<br><br>
+<span class="title-blue">Обновление "Тени Империи"</span><br><br>
+<table style="margin-top:20px; margin-bottom:4px">
+	<tr>
+		<td><img src="img/h/drkles_stardestroyer.png" width="172" height="168">
+		</td>
+		<td width=40px></td>
+		<td>Новая графика в ангаре (и с альтернативной текстурой в космосе). Новые <a href=#drklesmodssdrebalance hidefocus="true">характеристики</a>.<br>
+		Также обновлен сопровождающий ее музыкальный трек и <a href=#drklesmodsdbridge hidefocus="true">изображение</a> капитанского мостика.
+		</td>
+	</tr>
+</table><br>
+<table style="margin-top:12px; margin-bottom:16px" cellspacing=0 cellpadding=0>
+	<tr>
+		<td><img src="img/h/stardestroyer.png" width="97" height="180"></td>
+		<td width=6px></td>
+		<td>---></td>
+		<td width=2px></td>
+		<td><img src="img/h/drklesmod_destroyer.png" width="97" height="180"></td>
+	</tr>
+</table><br>
+<span class="title-blue">Обновленные портреты Келлера и келлероидов</span><br><br>
+<table style="margin-top:12px; margin-bottom:16px" cellspacing=0 cellpadding=0>
+	<tr>
+		<td><img class="portrait" src="img/p/keller1.jpg"></td>
+		<td width=6px></td>
+		<td>---></td>
+		<td width=8px></td>
+		<td><img class="portrait" src="img/p/drkles_keller1.jpg"></td>
+	</tr>
+</table><br>
+<table style="margin-top:12px; margin-bottom:16px" cellspacing=0 cellpadding=0>
+	<tr>
+		<td><img class="portrait" src="img/p/keller2.jpg"></td>
+		<td width=6px></td>
+		<td>---></td>
+		<td width=8px></td>
+		<td><img class="portrait" src="img/p/drkles_keller2.jpg"></td>
+	</tr>
+</table><br>
+<span class="title-blue">Новые микромодули</span>
+<div align="left" style="margin-top:20px; margin-bottom:12px;">
+<img src="img/mm/drklesmod_drklesmm.png" width="28" height="28" style="margin-right:5px;">
+<img src="img/mm/drklesmod_marta.png" width="28" height="28" style="margin-right:5px;">
+<img src="img/mm/drklesmod_kellerkrinatorupgrade.png" width="28" height="28" style="margin-right:4px;">
+<img src="img/mm/drklesmod_kellerkrinator.png" width="28" height="28" style="margin-right:5px;">
+<img src="img/mm/drklesmod_bot.png" width="28" height="28" style="margin-right:5px;">
+<img src="img/mm/drklesmod_blazer.png" width="28" height="28" style="margin-right:5px;">
+<img src="img/mm/drklesmod_kellermm.png" width="28" height="28">
+<img src="img/mm/drklesmod_terronmm.png" width="28" height="28" style="margin-right:5px;">
+<img src="img/mm/drklesmod_spacefauna.png" width="28" height="28" style="margin-right:5px;">
+<img src="img/mm/drklesmod_spacefauna.png" width="28" height="28" style="margin-right:5px;">
+<img src="img/mm/drklesmod_martadeath.png" width="28" height="28" style="margin-right:5px;"></div>
+Более 10 новых <a href=mmtables.htm#drklmm target="_blank" hidefocus="true">микромодулей</a> (микромодули с уникальной графикой на данный момент возможно получить лишь консолью, поскольку мод находится в стадии разработки и тестирования).<br><br>
+Новый корпус:<br><br>
+<span class="title-blue">Беглец I-III</span><br><br>
+<table style="margin-bottom:4px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/drklesmod_fugitive.webm" type="video/webm"/>
+</video>
+</td>
+<td width=12px></td>
+<td>Продается с 1/3/4-го ГТУ на пиратской базе.<br>
+Встречается производства: <div class=emblem-text><img src="img/emb/pirateclan.png"></div><br>
+Бонусы работают только если раса пилота совпадает с расой производителя.<br>
+<br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td></td>
+		<td><span class="nametop">I</span></td>
+		<td><span class="nametop">II</span></td>
+		<td><span class="nametop">III</span></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык точности:</span></td>
+		<td>+1</td>
+		<td>+2</td>
+		<td>+2</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык манёвренности:</span></td>
+		<td>+1</td>
+		<td>+2</td>
+		<td>+3</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык техники:</span></td>
+		<td>-1</td>
+		<td>-2</td>
+		<td>-3</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Броня корпуса:</span></td>
+		<td>-2 ед.</td>
+		<td>-3 ед.</td>
+		<td>-4 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость двигателя:</span></td>
+		<td>+150 ед.</td>
+		<td>+200 ед.</td>
+		<td>+250 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность ГЗП:</span></td>
+		<td>+2%</td>
+		<td>+4%</td>
+		<td>+6%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность радара:</span></td>
+		<td>+200</td>
+		<td>+350</td>
+		<td>+500</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила ракетн. оружия:</span></td>
+		<td>+7 ед.</td>
+		<td>+11 ед.</td>
+		<td>+16 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость ракет:</span></td>
+		<td>+50 ед.</td>
+		<td>+75 ед.</td>
+		<td>+100 ед.</td>
+	</tr>
+</table>
+</div><br>
+</td>
+</tr>
+</table>
+Новое оборудование:<br><br>
+<span class="title-blue">Монопсонический двигатель I-III</span>
+<div align="left" style="margin-top:15px; margin-bottom:7px;">
+<img src="img/drklesmod_engine_monopson.png" width="70" height="70">
+</div>
+Продается с 2/4/6-го ГТУ на любых станциях.<br>
+Встречается производства: <div class=emblem-text><img src="img/emb/gaal.png"></div><br>
+Этот акрин запрещено накладывать и снимать:<br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td></td>
+		<td><span class="nametop">I</span></td>
+		<td><span class="nametop">II</span></td>
+		<td><span class="nametop">III</span></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык маневренности:</span></td>
+		<td>-1</td>
+		<td>-1</td>
+		<td>-1</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык торговли:</span></td>
+		<td>+1</td>
+		<td>+1</td>
+		<td>+1</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык обаяния:</span></td>
+		<td>+1</td>
+		<td>+1</td>
+		<td>+1</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость двигателя:</span></td>
+		<td>+15 ед.</td>
+		<td>+30 ед.</td>
+		<td>+45 ед.</td>
+	</tr>
+</table>
+</div><br>
+<div class=tablespace></div>
+<span class="title-blue">Полиморфический двигатель I-III</span>
+<div align="left" style="margin-top:15px; margin-bottom:7px;">
+<img src="img/drklesmod_engineflamei.png" width="72" height="72">
+</div>
+Продается с 1/2/2-го ГТУ на пиратской базе.<br>
+Встречается производства: <div class=emblem-text><img src="img/emb/pirateclan.png"></div><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td></td>
+		<td><span class="nametop">I</span></td>
+		<td><span class="nametop">II</span></td>
+		<td><span class="nametop">III</span></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость двигателя:</span></td>
+		<td>+15 ед.</td>
+		<td>+20 ед.</td>
+		<td>+25 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Эффективность дроида:</span></td>
+		<td>+5 ед.</td>
+		<td>+7 ед.</td>
+		<td>+9 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность захвата:</span></td>
+		<td>+10 ед.</td>
+		<td>+15 ед.</td>
+		<td>+20 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила энерг. оружия:</span></td>
+		<td>+3 ед</td>
+		<td>+4 ед.</td>
+		<td>+5 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила оскол. оружия:</span></td>
+		<td>+3 ед.</td>
+		<td>+4 ед.</td>
+		<td>+5 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила ракетн. оружия:</span></td>
+		<td>+2 ед.</td>
+		<td>+3 ед.</td>
+		<td>+4 ед.</td>
+	</tr>
+</table>
+</div><br>
+<div class=tablespace></div>
+<span class="title-blue">Симбионтический генератор защитного поля I-III</span>
+<div align="left" style="margin-top:15px; margin-bottom:7px;">
+<img src="img/drklesmod_defgeneratorsymbyont.png" width="75" height="75">
+</div>
+Продается с 1/3/4-ГТУ на пиратской базе и доминионе.<br>
+Встречается производства: <div class=emblem-text><img src="img/emb/maloc.png"><img src="img/emb/peleng.png"></div><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td></td>
+		<td><span class="nametop">I</span></td>
+		<td><span class="nametop">II</span></td>
+		<td><span class="nametop">III</span></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык точности:</span></td>
+		<td>-1</td>
+		<td>-1</td>
+		<td>-1</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык маневренности:</span></td>
+		<td>-1</td>
+		<td>-1</td>
+		<td>-1</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык техники:</span></td>
+		<td>+1</td>
+		<td>+1</td>
+		<td>+1</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык лидерства:</span></td>
+		<td>+1</td>
+		<td>+1</td>
+		<td>+1</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность прыжка:</span></td>
+		<td>+2 пк.</td>
+		<td>+3 пк.</td>
+		<td>+4 пк.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность ГЗП:</span></td>
+		<td>-3%</td>
+		<td>-4%</td>
+		<td>-5%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность радара:</span></td>
+		<td>+100</td>
+		<td>+150</td>
+		<td>+200</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность сканера:</span></td>
+		<td>+3%</td>
+		<td>+4%</td>
+		<td>+5%</td>
+	</tr>
+</table>
+</div><br>
+<div class=tablespace></div>
+<span class="title-blue">Трансцендентальный генератор защитного поля I-III</span>
+<div align="left" style="margin-top:15px; margin-bottom:7px;">
+<img src="img/drklesmod_defgeneratortranzi.png" width="80" height="80">
+</div>
+Продается с 1/3/4-го ГТУ на любых станциях.<br>
+Встречается производства: <div class=emblem-text><img src="img/emb/maloc.png"><img src="img/emb/peleng.png"><img src="img/emb/people.png"><img src="img/emb/fei.png"><img src="img/emb/gaal.png"><img src="img/emb/pirateclan.png"></div><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td></td>
+		<td><span class="nametop">I</span></td>
+		<td><span class="nametop">II</span></td>
+		<td><span class="nametop">III</span></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность ГЗП:</span></td>
+		<td>+2%</td>
+		<td>+3%</td>
+		<td>+4%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Масса корабля:</span></td>
+		<td>+10%</td>
+		<td>+15%</td>
+		<td>+20%</td>
+	</tr>
+</table>
+</div><br>
+<div class=tablespace></div>
+<a name=drklesmodssdrebalance><span class="title-blue">Ребаланс</span></a><br><br>
+
+<div class="tab-container" id="drklrebalance">
+	<div>
+		<div class="tab-button active" onclick="showTab('hulls', event, 'drklrebalance')">Корпуса</div>
+		<div class="tab-button" onclick="showTab('equipment', event, 'drklrebalance')">Оборудование</div>
+	</div>
+	
+	<div id="hulls" class="tab tab-content" style="display: block;">
+	<table class="balance" cellspacing=0 cellpadding=0>
+    <tr>
+        <th></th>	
+        <th style="text-align:left;"><span class="nametop">Корпус</span></th>
+        <th style="text-align:left;"><span class="nametop">Мод DrKlesMod</span></th>
+        <th style="text-align:left;"><span class="nametop">Без модов</span></th>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/myoplasmic.png"></div></td>
+        <td>Миоплазменный<br>корпус I</td>
+        <td><span class="greenbeige">Штраф к cкорости: нет<br>+9 ур. энерг. оружия</span><br>+4 ур. оскол. оружия<br>-10 дальн. стрельбы</td>
+        <td>-20 cкорости<br>+4 ур. энерг. оружия<br><span class="greenbeige">+8 ур. оскол. оружия<br>Штраф к дальн.: нет</span></td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/myoplasmic.png"></div></td>
+        <td>Миоплазменный<br>корпус II</td>
+        <td><span class="greenbeige">Штраф к cкорости: нет<br>+20 ур. энерг. оружия</span><br>+8 ур. оскол. оружия<br>-20 дальн. стрельбы</td>
+        <td>-40 cкорости<br>+7 ур. энерг. оружия<br><span class="greenbeige">+12 ур. оскол. оружия<br>Штраф к дальн.: нет</span></td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/myoplasmic.png"></div></td>
+        <td>Миоплазменный<br>корпус III</td>
+        <td><span class="greenbeige">Штраф к cкорости: нет<br>+20 ур. энерг. оружия</span><br>+8 ур. оскол. оружия<br>-30 дальн. стрельбы</td>
+        <td>-60 cкорости<br>+10 ур. энерг. оружия<br><span class="greenbeige">+20 ур. оскол. оружия<br>Штраф к дальн.: нет</span></td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/myoplasmic.png"></div></td>
+        <td>Миоплазменный<br>корпус IV</td>
+        <td><span class="greenbeige">Штраф к cкорости: нет<br>+20 ур. энерг. оружия</span><br>+8 ур. оскол. оружия<br>-20 дальн. стрельбы</td>
+        <td>-40 cкорости<br>+7 ур. энерг. оружия<br><span class="greenbeige">+12 ур. оскол. оружия<br>Штраф к дальн.: нет</span></td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/stardestroyer.png"></div></td>
+        <td>Тень<br>Империи</td>
+        <td>Броня корпуса: <span class="greenbeige">+6 ед.</span><br>
+			<span class="greenbeige">Масса: -25%</span><br>
+			<span class="greenbeige">Мощность ГЗП: +10%</span><br><br>
+			Навык точности: +2<br>
+			Навык маневренности: -3<br>
+			Навык техники: -3<br>
+			Навык обаяния: -2<br>
+			Навык лидерства: +2<br><br>
+			<span class="greenbeige">Открывает 2 слота оружия<br>
+			Открывает слот форсажа</span><br><br>
+			Постоянный <span class="debuff">дебафф</span><br>
+			на повышенный износ двигателя<br>
+			при форсаже (~70%).<br><br>
+			Убрать дебафф можно лишь<br>
+			повысив навык техники до 5<br>
+			(понижать навык нельзя).</td>
+        <td>+4 ед.<br>
+			Бонус к массе: нет<br>
+			Бонус к ГЗП: нет<br><br>
+			Навык точности: +2<br>
+			<span class="greenbeige">Навык маневренности: +2</span><br>
+			<span class="greenbeige">Штраф к навыку техники: нет</span><br>
+			Навык обаяния: -2<br>
+			Навык лидерства: +2<br><br>
+			Закрывает 2 слота оружия<br>
+			Закрывает слот форсажа<br><br><br><br><br><br><br><br><br></td>
+    </tr>
+	</table>
+	</div>
+	
+	<div id="equipment" class="tab tab-content">
+    <table class="balance" cellspacing=0 cellpadding=0>
+    <tr>
+        <th style="text-align:left;"><span class="nametop">Оборудование</span></th>
+        <th style="text-align:left;"><span class="nametop">Мод DrKlesMod</span></th>
+        <th style="text-align:left;"><span class="nametop">Без модов</span></th>
+    </tr>
+    <tr>
+        <td>Миоплазменное<br>оборудование I</td>
+        <td><span class="greenbeige">Штраф к cкорости: нет<br>+4 ур. энерг. оружия</span><br>+2 ур. оскол. оружия<br>-5 дальн. стрельбы</td>
+        <td>-10 cкорости<br>+2 ур. энерг. оружия<br><span class="greenbeige">+3 ур. оскол. оружия<br>Штраф к дальн.: нет</span></td>
+    </tr>
+    <tr>
+        <td>Миоплазменное<br>оборудование II</td>
+        <td><span class="greenbeige">Штраф к cкорости: нет<br>+6 ур. энерг. оружия</span><br>+3 ур. оскол. оружия<br>-10 дальн. стрельбы</td>
+        <td>-20 cкорости<br>+3 ур. энерг. оружия<br><span class="greenbeige">+4 ур. оскол. оружия<br>Штраф к дальн.: нет</td>
+    </tr>
+    <tr>
+        <td>Миоплазменное<br>оборудование III</td>
+        <td><span class="greenbeige">Штраф к cкорости: нет<br>+9 ур. энерг. оружия</span><br>+4 ур. оскол. оружия<br>-15 дальн. стрельбы</td>
+        <td>-30 cкорости<br>+5 ур. энерг. оружия<br><span class="greenbeige">+6 ур. оскол. оружия<br>Штраф к дальн.: нет</td>
+    </tr>
+    <tr>
+        <td>Нанобролитовое<br>оборудование I</td>
+        <td>+2 ур. энерг. оружия<br><span class="greenbeige">+4 ур. оскол. оружия<br>+10 дальн. стрельбы</span><br>Навык точности: +1<br><span class="greenbeige">Штраф к  нав. торговли: нет</span><br>Навык техники: -1<br>Навык маневренности: -1</td>
+        <td>+2 ур. энерг. оружия<br>+3 ур. оскол. оружия<br>-10 дальн. стрельбы<br>Навык точности: +1<br>Навык торговли: -1<br><span class="greenbeige">Штраф к техн.: нет<br>Штраф к маневр.: нет</span></td>
+    </tr>
+    <tr>
+        <td>Нанобролитовое<br>оборудование II</td>
+        <td>+3 ур. энерг. оружия<br><span class="greenbeige">+6 ур. оскол. оружия<br>+15 дальн. стрельбы</span><br>Навык точности: +1<br><span class="greenbeige">Штраф к  нав. торговли: нет</span><br>Навык техники: -1<br>Навык маневренности: -1</td>
+        <td><span class="greenbeige">+4 ур. энерг. оружия</span><br>+5 ур. оскол. оружия<br>-20 дальн. стрельбы<br>Навык точности: +1<br>Навык торговли: -1<br><span class="greenbeige">Штраф к техн.: нет<br>Штраф к маневр.: нет</span></td>
+    </tr>	
+    <tr>
+        <td>Нанобролитовое<br>оборудование III</td>
+        <td>+4 ур. энерг. оружия<br><span class="greenbeige">+9 ур. оскол. оружия<br>+20 дальн. стрельбы</span><br>Навык точности: +1<br><span class="greenbeige">Штраф к  нав. торговли: нет</span><br>Навык техники: -1<br>Навык маневренности: -1</td>
+        <td><span class="greenbeige">+6 ур. энерг. оружия</span><br>+8 ур. оскол. оружия<br>-30 дальн. стрельбы<br>Навык точности: +1<br>Навык торговли: -1<br><span class="greenbeige">Штраф к техн.: нет<br>Штраф к маневр.: нет</span></td>
+    </tr>
+    <tr>
+        <td>Трансцендентальный<br>двигатель II</td>
+        <td><span class="greenbeige">Масса корабля: +15%</span><br>Мощность ГЗП: +3%</td>
+        <td>Масса корабля: +20%<br>Мощность ГЗП: +3%</td>
+    </tr>
+    <tr>
+        <td>Трансцендентальный<br>двигатель III</td>
+        <td><span class="greenbeige">Масса корабля: +20%</span><br>Мощность ГЗП: +4%</td>
+        <td>Масса корабля: +30%<br>Мощность ГЗП: +4%</td>
+    </tr>
+	</table>
+	</div>
+</div>
+<a name=drklesmodsdbridge></a>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/drklesmods_sdbridge.jpg" data-caption="Альтернативные 'окна'.">
+		<img src="img/drklesmods_keller1.jpg">
+		<img src="img/drklesmods_keller2.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=flextheuniverse class="tooltip-right" data-tooltip="Автор:&nbsp;Purmurtail">FlexTheUniverse</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_flextheuniverse" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет скрытый портрет Рикардо Милоса (портрет анимирован, обязательно требуется установленный <a href=universe.htm hidefocus="true">Universe</a>).<br>
+Назвался Рикардо? Начинай флекс! И зафлекси вселенную!<br>
+<div class="portrait" div align="left">
+<img src="img/p/miscellaneous_flextheuniverse.png">
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=manbillionairesevening class="tooltip-right" data-tooltip="Автор:&nbsp;Mannarox">ManBillionairesEvening</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_manbillionairesevening" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/miscelanneous_man_billionaires_evening.jpg" border="0" height="137" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue">Вечер у миллиардера</span><br>
+<br>
+<small>Жанр:</small> <span class="beige">бродилка</span><br>
+<br>
+Текстовый квест-отсылка к Mass Effect 2 (выдается в центре рейнджеров). Рейнджера просят помочь агенту коалиции.<br>
+Миллиардер и контрабандист убил предыдущего агента и похитил у него важный голодиск.<br> 
+Вам с агентом Такасуми предстоит пойти на его вечеринку и вернуть его.<br><br>
+<table cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=20px></td>
+<td>Играть с этим модом возможно. Но в случае возникновения багов, техническая помощь не гарантируется.<br>
+Ближе к концовке текстового квеста возможен краш (на моменте, когда вылетаете из укрытия).<br>
+Решение: переждать по таймингу 2-е укрытие, 1 выстрел (и так раз 5). Далее бежите в звездолет.</td>
+</tr>
+</table>
+</td>
+</tr>
+</tbody></table><br>
+<div align="center">
+<img src="img/miscelanneous_man_billionaires_evening1.jpg" style="width: 100%; max-width: 1280px;">
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=mangargantua class="tooltip-right" data-tooltip="Автор:&nbsp;Mannarox">ManGargantua</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_mangargantua" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+В 3 случайных системах (кроме "домашних" систем игровых рас), планеты будут на орбите черных дыр, вместо звёзд.<br>
+Игромеханически это обычная звезда. Эффект от замены графики лишь декоративный.<br><br>
+<div align="center"> 
+<video loop autoplay muted playsinline style="width: 100%; max-width: 768px;">
+<source src="webm/miscellaneous_mangargantua.webm" type="video/webm"/>
+</video>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=mod_interface class="tooltip-right" data-tooltip="Автор:&nbsp;Huk">Mod_Interface</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_mod_interface" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+- Ширина диалога правительства планет и баз увеличена на 100 пикселей.<br>
+- Ширина панели инфоцентра увеличена на 200 пикселей.<br>
+- Увеличение шрифта некоторого текста.<br>
+<table style="margin-top:6px; margin-bottom:14px" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/miscellaneous_mod_interface_form_default.jpg" width="332" height="183"></div></td>
+<td width=6px></td>
+<td>---></td>
+<td width=10px></td>
+<td><div align="center"><img src="img/miscellaneous_mod_interface_form_with_mod.jpg" width="332" height="204"></div></td>
+</tr>
+</table>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/miscellaneous_mod_interface_dialog_default.jpg" data-caption="<h2>Окно диалога (без мода)</h2>">
+		<img src="img/miscellaneous_mod_interface_dialog_with_mod.jpg" data-caption="<h2>Окно диалога (с модом)</h2>">
+		<img src="img/miscellaneous_mod_interface_news_default.jpg" data-caption="<h2>Окно новостей (без мода)</h2>">
+		<img src="img/miscellaneous_mod_interface_news_with_mod.jpg" data-caption="<h2>Окно новостей (с модом)</h2>">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=mod_interfacebig class="tooltip-right" data-tooltip="Автор:&nbsp;Huk">Mod_InterfaceBig</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_mod_interfacebig" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+- Ширина диалога правительства планет и баз увеличена (для FullHD).<br>
+- Ширина панели инфоцентра увеличена (для FullHD).<br>
+- Увеличение шрифта некоторого текста (более крупный).<br>
+<table style="margin-top:6px; margin-bottom:14px" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/miscellaneous_mod_interface_form_default.jpg" width="332" height="183"></div></td>
+<td width=6px></td>
+<td>---></td>
+<td width=10px></td>
+<td><div align="center"><img src="img/miscellaneous_mod_interfacebig_form_with_mod.jpg" width="413" height="255"></div></td>
+</tr>
+</table>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/miscellaneous_mod_interface_dialog_default.jpg" data-caption="<h2>Окно диалога (без мода)</h2>">
+		<img src="img/miscellaneous_mod_interfacebig_dialog_with_mod.jpg" data-caption="<h2>Окно диалога (с модом)</h2>">
+		<img src="img/miscellaneous_mod_interface_news_default.jpg" data-caption="<h2>Окно новостей (без мода)</h2>">
+		<img src="img/miscellaneous_mod_interface_news_with_mod.jpg" data-caption="<h2>Окно новостей (с модом)</h2>">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=mod_interfacebignormaltext class="tooltip-right" data-tooltip="Автор:&nbsp;Huk">Mod_InterfaceBigNormalText</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_mod_interfacebignormaltext" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+- Ширина диалога правительства планет и баз увеличена (для FullHD).<br>
+- Ширина панели инфоцентра увеличена (для FullHD).<br>
+- Увеличение шрифта некоторого текста (средний размер).<br>
+<table style="margin-top:6px; margin-bottom:14px" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/miscellaneous_mod_interface_form_default.jpg" width="332" height="183"></div></td>
+<td width=6px></td>
+<td>---></td>
+<td width=10px></td>
+<td><div align="center"><img src="img/miscellaneous_mod_interfacebignormaltext_form_with_mod.jpg" width="332" height="204"></div></td>
+</tr>
+</table>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/miscellaneous_mod_interface_dialog_default.jpg" data-caption="<h2>Окно диалога (без мода)</h2>">
+		<img src="img/miscellaneous_mod_interfacebig_dialog_with_mod.jpg" data-caption="<h2>Окно диалога (с модом)</h2>">
+		<img src="img/miscellaneous_mod_interface_news_default.jpg" data-caption="<h2>Окно новостей (без мода)</h2>">
+		<img src="img/miscellaneous_mod_interface_news_with_mod.jpg" data-caption="<h2>Окно новостей (с модом)</h2>">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=morphyportraitpack class="tooltip-right" data-tooltip="Автор:&nbsp;Morphina&nbsp;Formalina,&nbsp;Обер">MorphyPortraitPack</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_morphyportraitpack" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет 75 новых портретов коалиционных рас. Портреты анимированы, доступны игроку, и могут случайным образом выдаваться npc.<br>
+Часть портретов (женские, а также портрет программиста игры) доступны исключительно игроку.<br><br>
+<table cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=20px></td>
+<td>Обязательно требуется установленный <a href=universe.htm hidefocus="true">Universe</a>.</td>
+</tr>
+</table><br>
+<div align="left">
+<img class="portrait" src="img/p/morphianka_morphyportraits_gaal0.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_gaal1.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_gaal2.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_gaal3.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_gaal4.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_gaal5.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_gaal6.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_gaal7.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_gaal8.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_gaal9.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_gaal10.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_gaal11.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_gaal12.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_gaal13.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_gaal14.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_fei0.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_fei1.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_fei2.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_fei3.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_fei4.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_fei5.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_fei6.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_fei7.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_fei8.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_fei9.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_fei10.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_fei11.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_fei12.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_fei13.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_fei14.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_people_f0.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_people_f1.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_people_f2.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_people_f3.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_people_f4.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_people_m0.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_people_m1.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_people_m2.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_people_m3.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_people_m4.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_people_m5.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_people_m6.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_people_m7.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_people_m8.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_people_m9.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_peleng0.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_peleng1.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_peleng2.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_peleng3.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_peleng4.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_peleng5.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_peleng6.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_peleng7.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_peleng8.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_peleng9.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_peleng10.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_peleng11.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_peleng12.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_peleng13.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_peleng14.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_maloc0.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_maloc1.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_maloc2.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_maloc3.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_maloc4.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_maloc5.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_maloc6.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_maloc7.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_maloc8.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_maloc9.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_maloc10.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_maloc11.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_maloc12.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_maloc13.jpg">
+<img class="portrait" src="img/p/morphianka_morphyportraits_maloc14.jpg">
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbbombunlimited class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">PBBombUnlimited</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbbombunlimited" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Позволяет установить роботам бомбы или минометы в слоты обычного оружия.<br>
+Например, в корпус "фулстек" теперь можно установить до 5 бомб или минометов <span class="beige">одновременно</span>.<br>
+Мод создан только для забавы и не предназначен для нормальной игры.<br><br>
+<table cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=20px></td>
+<td>Обязательно требуется установленный <a href=universe.htm hidefocus="true">Universe</a>.</td>
+</tr>
+</table><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/miscellaneous_pbsuicideunlimited1.jpg">
+		<img src="img/miscellaneous_pbsuicideunlimited2.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbgachivoicenoweapon class="tooltip-right" data-tooltip="Автор:&nbsp;Danila015">PBGachiVoiceNoWeapon</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbgachivoicenoweapon" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Меняет <a class=external href="https://youtu.be/4eLYUoLIlPM?t=81" target="_blank" hidefocus="true">озвучку</a> в режиме планетарных сражений, добавляя/изменяя на звуки для истинного <span class="beige">Dungeon Master</span> (кроме звуков выстрелов).<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbwc3soundsalliance class="tooltip-right" data-tooltip="Автор:&nbsp;Purmurtail">PBWC3SoundsAlliance</a></b> &gt; <a class=external href="https://youtu.be/LvyVjA2l134?t=37" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbwc3soundsalliance" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет в планетарные бои озвучку альянса из Warcraft 3.<br>
+За честь и отвагу!<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbwc3soundshorde class="tooltip-right" data-tooltip="Автор:&nbsp;Purmurtail">PBWC3SoundsHorde</a></b> &gt; <a class=external href="https://youtu.be/LvyVjA2l134?t=221" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbwc3soundshorde" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет в планетарные бои озвучку орды из Warcraft 3.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbwc3soundsnightelves class="tooltip-right" data-tooltip="Автор:&nbsp;Purmurtail">PBWC3SoundsNightElves</a></b> &gt; <a class=external href="https://youtu.be/LvyVjA2l134?t=295" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbwc3soundsnightelves" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет в планетарные бои озвучку ночных эльфов из Warcraft 3.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbwc3soundsundead class="tooltip-right" data-tooltip="Автор:&nbsp;Purmurtail">PBWC3SoundsUndead</a></b> &gt; <a class=external href="https://youtu.be/LvyVjA2l134?t=131" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbwc3soundsundead" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет в планетарные бои озвучку нежити из Warcraft 3.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=piratequestsmenu class="tooltip-right" data-tooltip="Автор:&nbsp;Purmurtail">PirateQuestsMenu</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_piratequestsmenu" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Позволяет проходить текстовые квесты сюжетной ветки пиратского клана из главного меню игры (в разделе "Квесты аддона").<br><br>
+Список квестов:<br><br>
+- "Атаман" (диалог)<br>
+- "Атаман" (сбить транспорт на взлёте). Примечание: переход из текстового квеста в аркадный бой возможен только при прохождении из игры<br>
+- "Барон" (в игре квест разбит на 4 "чекпойнта", при прохождении из меню каждый из них необходимо будет проходить отдельно)<br>
+- "Головорез" (проникновение в госпиталь).<br><br>
+Приоритет квестов "Диск" и "Подстава" изменён: теперь их можно проходить из меню сразу.<br>
+Квест "Пиратская тюрьма" теперь также можно проходить из меню.<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=piratenarrative class="tooltip-right" data-tooltip="Автор:&nbsp;Korelius">PirateNarrative</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_piratenarrative" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+<table cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=20px></td>
+<td>Важно: для корректной работы мода <span class="redbeige">рекомендуется начать новую игру</span>, поскольку при загрузке старого сохранения многие фразы у правительств планет могут не появляться.<br>
+Также без начала новой игры система Нифигац и её планеты не будут переименованы.</td>
+</tr>
+</table><br> 
+<span class="title-blue">Исправление части логических, лорных и прочих ошибок в текстах пиратского клана (в целях улучшения атмосферы игровой вселенной)</span>
+<p class=sheet-spacing>- Клановые пираты теперь говорят в стиле, приближенном к репликам стандартных пиратов из КР2</p>
+<p class=sheet-spacing>- Аналогичным образом изменены все реакции пиратов в космосе</p>
+<p class=sheet-spacing>- Добавлен ряд дополнительных реплик (в зависимости от отношения клановых пиратов к игроку) т.к. раньше их не хватало</p>
+<p class=sheet-spacing>- Все оригинальные приветствия правительств на захваченных пиратами планетах изменены, теперь в здании правительства игрока встречают не пираты, а назначенная пиратами администрация и общается она соответственно</p>
+<p class=sheet-spacing>- Правительствам пиратских планет добавлен ряд приветствий, зависящих от проживающей на планете расы (по 3 приветствия на расу, не считая особых)</p>
+<p class=sheet-spacing>- Добавлен ряд новых общих приветствий для правительств всех захваченных пиратами планет (не зависят от расы)</p>
+<p class=sheet-spacing>- Добавлены уникальные приветствия правительств планет, в зависимости от расы игрока (по 1 приветствию для каждой расы)</p>
+<p class=sheet-spacing>- На пиратских планетах больше не появляется приветствие из оригинальных КР2 (до HD версии), в котором говорилось о перевороте и возможности купить вещества, т.к. из-за постоянной анархии и свободной продажи веществ на пиратских планетах это приветствие появлялось слишком часто. Для пиратов оно заменено другим, которое появляется только когда в торговом центре на планете много запрещенного товара</p>
+<p class=sheet-spacing>- На пиратских планетах больше не будут ругать игрока за рейтинг рейнджера и наличие военного звания, т.к. это приводило к тому, что пираты могли ругать даже барона только за то, что игрок получил военное звание, когда был на стороне Коалиции</p>
+<p class=sheet-spacing>- Исправлено несколько ванильных багов, из-за которых одно приветствие никогда не появлялось, а во втором предложение купить оружие было привязано не к количеству оружия в торговом центре, а к количеству роскоши</p>
+<p class=sheet-spacing>- Изменены ответы правительства при попытке игрока заплатить за улучшение отношения с планетой</p>
+<p class=sheet-spacing>- Изменен один из ответов правительства на попытку взять задание при плохом отношении, теперь правительство не предлагает заплатить за улучшение отношений с планетой, т.к. на пиратских планетах это невозможно</p>
+<p class=sheet-spacing>- На пиратских планетах изменен текст, появляющийся во всплывающем окне при плохом отношении к игроку</p>
+<p class=sheet-spacing>- Незначительно отредактирован текст, касающийся возможности заплатить за освобождение преступника, чтобы он подходил как коалиционным, так и пиратским планетам</p>
+<p class=sheet-spacing>- После уничтожения Коалиции правительства не будут постоянно говорить игроку о том, что Коалиции больше нет и необходимо уничтожить доминаторов. Планеты, в целом, будут продолжать обычную жизнь, добавлено всего одно приветствие, в котором говорится об уничтожении Коалиции и оно появляется немного чаще остальных</p>
+<p class=sheet-spacing>- Изменены поздравления при захвате системы в пользу пиратов как у Коалиции, так и у доминаторов, теперь игрока на планете встречают не пираты, а местное население</p>
+Изменения в космосе:
+<p class=sheet-spacing>- Все оригинальные приветствия клановых пиратов изменены</p>
+<p class=sheet-spacing>- Изменен текст большинства команд игрока для пиратов-напарников, а также их ответы, реакции на низкий навык лидерства и т.д.</p>
+<p class=sheet-spacing>- Приветствия клановых пиратов теперь зависят от отношения к игроку</p>
+<p class=sheet-spacing>- Изменено большинство стандартных фраз клановых пиратов (предложение совместной атаки и т.д.), они либо переписаны, либо заменены на фразы пиратов из оригинальных КР2</p>
+<p class=sheet-spacing>- Приветствие пирата, в котором он предлагает игроку купить алкоголь на определенной планете заменено приветствием без привязки к названию планеты, т.к. часто пират пытался отправить игрока на несуществующую планету (вместо названия планеты ничего не появлялось)</p>
+<p class=sheet-spacing>- Незначительно отредактировано несколько приветствий мирных кораблей при уничтожении Коалиции</p>
+Прочие изменения:
+<p class=sheet-spacing>- Изменен текст пиратских баз и доминионов (для сохранения общей стилистики, устранения противоречий и создания связанного лора пиратского клана, сюжетная линия НЕ затронута)</p>
+<p class=sheet-spacing>- В диалоге на доминионе исправлена ошибка, касающаяся максимального количества доступных для найма пиратов (в диалоге говорилось 4, фактически доступно 5)</p>
+<p class=sheet-spacing>- Заменены пиратские ранги "Юнга" и "Шкипер" для устранения ассоциаций с морской тематикой</p>
+<p class=sheet-spacing>- При вступлении в пиратский клан, текст с предложением присоединиться к пиратам отредактирован (добавлен абзац, поясняющий отличия между клановыми и коалиционными пиратами)</p>
+<p class=sheet-spacing>- При выполнении квеста на хана, в здании правительства фраза "Дайте мне особое задание" заменена на "Меня интересует особое поручение", во избежание путаницы между особым заданием и специальным заданием</p>
+<p class=sheet-spacing>- Незначительно отредактированы тексты в диалоге на Роджерии (убраны фразы вида "твою растудыть", заменены ответы героя "Ага", "Ага два раза", "Всех убью, один останусь" также изменено несколько других мелочей)</p>
+<p class=sheet-spacing>- Исправлены некоторые ошибки в репликах игрока (вроде "атаковывать")</p>
+<p class=sheet-spacing>- Две оригинальные концовки были частично отредактированы, также были изменены условия их получения (теперь игра поощряет игрока за освоение контента и завершение большего числа сюжетных арок, в то время как раньше игрок получал хорошую концовку за прохождение лишь одной сюжетной линии и плохую за прохождение всей игры)</p>
+<p class=sheet-spacing>- Так как все приветствия пиратов изменены, сектор Дицея теперь является единственной пасхальной отсылкой к настоящим пиратам 17-18 века, чтобы он целиком представлял из себя такую отсылку и ничего стилистически не выбивалось, система Нифигац переименована в Пиноц (измененное, для сочетания с "Тортугац", название острова "Пинос")</p>
+<p class=sheet-spacing>Также переименованы некоторые планеты в данной системе, чтобы не только отсылать к реальным пиратам, но и учитывать особенности языка рас, на этих планетах проживающих (планета пеленгов теперь называется "Шчхуна", вместо "Шхуна" и т.д.), данное изменение опционально, если оно не нравится, в папке с модом есть файл: Lang (оригинальные названия звезды и планет).dat, перед началом (!) новой игры замените им Lang файл мода, в таком случае названия звезды и планет не изменятся</p>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=realstars class="tooltip-right" data-tooltip="Автор:&nbsp;Klisan&nbsp;57">RealStars</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_realstars" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет несуществующие названия звёзд на существующие.<br>
+Сектора переименованы в названия созвездий, при этом некоторые звёзды перемещены в свои созвездия. Например, Альдебаран всегда будет в Тельце, Антарес в Скорпионе, а Бетельгейзе с большой долей вероятности появится в Орионе.<br>
+Заменены все упоминания удалённых названий (например, упоминания Гралгара).<br>
+Кроме того, мод добавляет названия для дополнительных систем (если их добавляют другие моды).<br><br>
+<script>
+$(document).on('click','.spoiler-trigger',function(e){e.preventDefault();$(this).toggleClass('active');$(this).parent().find('.spoiler-block').first().slideToggle(300);})
+</script> <!--  код спойлера, можно вставить однократно в любом месте страницы, слишком короткий, чтобы подключать в js //--> 
+<div>
+	<a href="#" class="spoiler-trigger"><span>Cписок названий:</span></a>
+	<div class="spoiler-block">
+	<div class="tab-container" id="realstarsnames">
+	<div>
+		<div class="tab-button active" onclick="showTab('systems', event, 'realstarsnames')">Системы</div>
+		<div class="tab-button" onclick="showTab('sectors', event, 'realstarsnames')">Сектора</div>
+		<div class="tab-button" onclick="showTab('additionalstarnames', event, 'realstarsnames')">Названия для дополнительных систем</div>
+	</div>
+	<div id="systems" class="tab tab-content" style="display: block;">
+    <table class="balance" cellspacing=0 cellpadding=0>	
+    <tr>
+        <th style="text-align:left;"><span class="nametop">Оригинал</span></th>
+        <th style="text-align:left;"><span class="nametop">Настоящее<br>название</span></th>
+        <th style="text-align:left;"><span class="nametop">Название<br>в моде</span></th>
+    </tr>
+    <tr>
+        <td>Акхарра</td>
+        <td></td>
+        <td>Металлах</td>
+    </tr>
+    <tr>
+        <td>Алфекка</td>
+        <td>Альфекка</td>
+        <td>Альфекка</td>
+    </tr>
+    <tr>
+        <td>Аль Дагор</td>
+        <td></td>
+        <td>Алькор</td>
+    </tr>
+    <tr>
+        <td>Аркабе</td>
+        <td></td>
+        <td>Бенетнаш</td>
+    </tr>
+    <tr>
+        <td>Арц</td>
+        <td></td>
+        <td>Армус</td>
+    </tr>
+    <tr>
+        <td>Атлан</td>
+        <td></td>
+        <td>Этамин</td>
+    </tr>
+    <tr>
+        <td>Вакхар</td>
+        <td></td>
+        <td>Проксима</td>
+    </tr>
+    <tr>
+        <td>Велес</td>
+        <td></td>
+        <td>Альциона</td>
+    </tr>
+    <tr>
+        <td>Виннатрикс</td>
+        <td>Виндемиатрикс</td>
+        <td>Мира</td>
+    </tr>
+    <tr>
+        <td>Витта Прайонис</td>
+        <td></td>
+        <td>Корнефорос</td>
+    </tr>
+    <tr>
+        <td>Гевер</td>
+        <td></td>
+        <td>Бекрукс</td>
+    </tr>
+    <tr>
+        <td>Гралгар</td>
+        <td></td>
+        <td>Хадар</td>
+    </tr>
+    <tr>
+        <td>Диатар</td>
+        <td></td>
+        <td>Толиман</td>
+    </tr>
+    <tr>
+        <td>Завия</td>
+        <td></td>
+        <td>Тиль</td>
+    </tr>
+    <tr>
+        <td>Краа</td>
+        <td></td>
+        <td>Сириус</td>
+    </tr>
+    <tr>
+        <td>Кефрон</td>
+        <td></td>
+        <td>Вега</td>
+    </tr>
+    <tr>
+        <td>Муррац</td>
+        <td></td>
+        <td>Минтака</td>
+    </tr>
+    <tr>
+        <td>Мегрез</td>
+        <td>Мегрец</td>
+        <td>Мегрец</td>
+    </tr>
+    <tr>
+        <td>Миннавер</td>
+        <td></td>
+        <td>Форнацис</td>
+    </tr>
+    <tr>
+        <td>Нифигац</td>
+        <td></td>
+        <td>Ахернар</td>
+    </tr>
+    <tr>
+        <td>Наккар</td>
+        <td></td>
+        <td>Неккар</td>
+    </tr>
+    <tr>
+        <td>Озеум</td>
+        <td></td>
+        <td>Форамен</td>
+    </tr>
+    <tr>
+        <td>Орион</td>
+        <td></td>
+        <td>Хедус</td>
+    </tr>
+    <tr>
+        <td>Поллюкс</td>
+        <td>Поллукс</td>
+        <td>Поллукс</td>
+    </tr>
+    <tr>
+        <td>Регулус</td>
+        <td>Регул</td>
+        <td>Регул</td>
+    </tr>
+    <tr>
+        <td>Рекц</td>
+        <td></td>
+        <td>Тарф</td>
+    </tr>
+    <tr>
+        <td>Сафрона</td>
+        <td></td>
+        <td>Альсефина</td>
+    </tr>
+    <tr>
+        <td>Селиостр</td>
+        <td></td>
+        <td>Синистра</td>
+    </tr>
+    <tr>
+        <td>Сезерк</td>
+        <td></td>
+        <td>Скат</td>
+    </tr>
+    <tr>
+        <td>Сезмен</td>
+        <td></td>
+        <td>Везен</td>
+    </tr>
+    <tr>
+        <td>Пхедок</td>
+        <td></td>
+        <td>Расалас</td>
+    </tr>
+    <tr>
+        <td>Таллот</td>
+        <td></td>
+        <td>Полярная</td>
+    </tr>
+    <tr>
+        <td>Тарон</td>
+        <td></td>
+        <td>Альдебаран</td>
+    </tr>
+    <tr>
+        <td>Тортугац</td>
+        <td></td>
+        <td>Альферац</td>
+    </tr>
+    <tr>
+        <td>Тураис</td>
+        <td>Турайс</td>
+        <td>Турайс</td>
+    </tr>
+    <tr>
+        <td>Укфал</td>
+        <td></td>
+        <td>Нихаль</td>
+    </tr>
+    <tr>
+        <td>Фелгест</td>
+        <td></td>
+        <td>Нембус</td>
+    </tr>
+    <tr>
+        <td>Хемни</td>
+        <td></td>
+        <td>Спика</td>
+    </tr>
+    <tr>
+        <td>Цуфай</td>
+        <td></td>
+        <td>Дубхе</td>
+    </tr>
+    <tr>
+        <td>Шедир</td>
+        <td>Шедар</td>
+        <td>Шедар</td>
+    </tr>
+    <tr>
+        <td>Шомма</td>
+        <td></td>
+        <td>Поррима</td>
+    </tr>
+    <tr>
+        <td>Эйрон</td>
+        <td></td>
+        <td>Алголь</td>
+    </tr>
+    <tr>
+        <td>Элга</td>
+        <td></td>
+        <td>Хара</td>
+    </tr>
+    <tr>
+        <td>Юфалли</td>
+        <td></td>
+        <td>Электра</td>
+    </tr>
+	</table>
+	</div>
+
+	<div id="sectors" class="tab tab-content">
+    <table class="balance" cellspacing=0 cellpadding=0>    
+    <tr>
+        <th style="text-align:left;"><span class="nametop">Оригинал</span></th>
+        <th style="text-align:left;"><span class="nametop">Название<br>в моде</span></th>
+    </tr>
+    <tr>
+        <td>Айла</td>
+        <td>Козерог</td>
+    </tr>
+    <tr>
+        <td>Атланта</td>
+        <td>Лев</td>
+    </tr>
+    <tr>
+        <td>Валгир</td>
+        <td>Ореон</td>
+    </tr>
+    <tr>
+        <td>Гурт</td>
+        <td>Телец</td>
+    </tr>
+    <tr>
+        <td>Денвер</td>
+        <td>Лебедь</td>
+    </tr>
+    <tr>
+        <td>Дицея</td>
+        <td>Щит</td>
+    </tr>
+    <tr>
+        <td>Зондур</td>
+        <td>Стрелец</td>
+    </tr>
+    <tr>
+        <td>Кайо</td>
+        <td>Гидра</td>
+    </tr>
+    <tr>
+        <td>Карагон</td>
+        <td>Дева</td>
+    </tr>
+    <tr>
+        <td>Мергац</td>
+        <td>Пегас</td>
+    </tr>
+    <tr>
+        <td>Нароби</td>
+        <td>Змееносец</td>
+    </tr>
+    <tr>
+        <td>Оника</td>
+        <td>Близнецы</td>
+    </tr>
+    <tr>
+        <td>Перец</td>
+        <td>Дракон</td>
+    </tr>
+    <tr>
+        <td>Реггет</td>
+        <td>Персей</td>
+    </tr>
+    <tr>
+        <td>Таолис</td>
+        <td>Овен</td>
+    </tr>
+    <tr>
+        <td>Тамуто</td>
+        <td>Рыбы</td>
+    </tr>
+    <tr>
+        <td>Фаави</td>
+        <td>Водолей</td>
+    </tr>
+    <tr>
+        <td>Хиша</td>
+        <td>Скорпион</td>
+    </tr>
+    <tr>
+        <td>Хоот</td>
+        <td>Весы</td>
+    </tr>
+    <tr>
+        <td>Эльта</td>
+        <td>Рак</td>
+    </tr>
+    </table>
+	</div>
+	
+	<div id="additionalstarnames" class="tab tab-content">
+	Названия для дополнительных систем: Адара, Акамар, Альнилам, Альхена, Ансер, Веритате, Гельветиос, Гиртаб, Грумиум, Дшубба, Зибаль, Курса, Мейсса, Мерга, Огма, Регор, Сервантес, Садалбари, Саргас, Стеропа, Сухайль, Тайгета, Талита, Унургуните, Фелис, Хатиса, Чалаван, Шератан,  Эльгафар. 
+	</div>
+	</div>
+	</div>
+</div><br>
+
+<div align="center">
+<img src="img/miscellaneous_realstars.jpg" style="width: 100%; max-width: 1280px;">
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=skybg class="tooltip-right" data-tooltip="Автор:&nbsp;SkyComer">SkyBG</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_skybg" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Все фоны звёздных систем кроме Тортугаца заменены на более яркие и насыщенные для создания несколько иной атмосферы игры.<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/miscellaneous_skybg_1.jpg">
+		<img src="img/miscellaneous_skybg_2.jpg">
+		<img src="img/miscellaneous_skybg_3.jpg">
+		<img src="img/miscellaneous_skybg_4.jpg">
+		<img src="img/miscellaneous_skybg_5.jpg">
+		<img src="img/miscellaneous_skybg_6.jpg">
+		<img src="img/miscellaneous_skybg_7.jpg">
+		<img src="img/miscellaneous_skybg_8.jpg">
+		<img src="img/miscellaneous_skybg_9.jpg">
+		<img src="img/miscellaneous_skybg_10.jpg">
+		<img src="img/miscellaneous_skybg_11.jpg">
+		<img src="img/miscellaneous_skybg_12.jpg">
+		<img src="img/miscellaneous_skybg_13.jpg">
+		<img src="img/miscellaneous_skybg_14.jpg">
+		<img src="img/miscellaneous_skybg_15.jpg">
+		<img src="img/miscellaneous_skybg_16.jpg">
+		<img src="img/miscellaneous_skybg_17.jpg">
+		<img src="img/miscellaneous_skybg_18.jpg">
+		<img src="img/miscellaneous_skybg_19.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=shootingstar class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">ShootingStar</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_shootingstar" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+<span class="title-blue">Звездопад (улучшение)</span><br><br>
+<table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/miscellaneous_shootingstar.png" width="31" height="29"></div></td>
+<td width=20px></td>
+<td>Может сгенерироваться на необитаемых планетах в начале игры.<br>
+Является одноразовым и может быть встроен в любой корпус для <span class="beige">повышения количества залпов всех бортовых орудий</span>.<br>
+Повышает массу корабля на 5%.</td>
+</tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=shadepastmusic class="tooltip-right" data-tooltip="Авторы:&nbsp;Shade&nbsp;Past,&nbsp;PurMurTail,&nbsp;Mr&nbsp;Shu,&nbsp;Klaxons,&nbsp;NiKiNiT,&nbsp;Эрджишка,&nbsp;PlanB,&#10;&nbsp;theo,&nbsp;Gregory&nbsp;Semenov,&nbsp;Neon&nbsp;Fever,&nbsp;Fairan,&nbsp;Alexander&nbsp;Shukaev,&nbsp;Nikita,&nbsp;Andrey&nbsp;Erokhin,&nbsp;Craftorrus,&nbsp;Galacys">ShadePastMusic</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_shadepastmusic" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Cборка всех известных автору музыкальных модов и прочей музыки с целью создать единый музыкальный мод, максимально приближенный по духу к игре.<br>
+Ниже приведён полный список использованного материала:<br><br>
+- <a href=#aimmusicpack hidefocus="true">A.I.M. MusicPack</a><br>
+- <a href=universe_evolution.htm#evomusic hidefocus="true">EvoMusic</a><br>
+- <a href=fairansvision.htm#fairanmusic hidefocus="true">FairanMusic</a><br>
+- <a href=universe_tweaks.htm#outermusic hidefocus="true">OuterMusic</a><br>
+- <a href=universe_shusrangers.htm#shumusic hidefocus="true">ShuMusic</a><br>
+- Архив музыки Theo<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sotenoimperial class="tooltip-right" data-tooltip="Автор:&nbsp;Purmurtail">SOTENoImperial</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sotenoimperial" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Убирает музыкальный трек "имперский марш" при полетах на Тени Империи.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sotereplacerfei class="tooltip-right" data-tooltip="Автор:&nbsp;Purmurtail">SOTEReplacerFei</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sotereplacerfei" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Скин корпуса "Тень империи" заменяется на скин фэянского флагмана.<br>
+Заменяется только графика. Никакие характеристики и механики не меняются.<br>
+<table style="margin-top:6px; margin-bottom:14px" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/h/SOTE.png" width="120" height="120"></div></td>
+<td width=6px></td>
+<td>---></td>
+<td width=14px></td>
+<td><div align="center"><img src="img/h/FeiBW.png" width="120" height="120"></div></td>
+</tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sotereplacergaal class="tooltip-right" data-tooltip="Автор:&nbsp;Purmurtail">SOTEReplacerGaal</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sotereplacergaal" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Скин корпуса "Тень империи" заменяется на скин гаальского флагмана.<br>
+Заменяется только графика. Никакие характеристики и механики не меняются.<br>
+<table style="margin-top:8px; margin-bottom:14px" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/h/SOTE.png" width="120" height="120"></div></td>
+<td width=6px></td>
+<td>---></td>
+<td width=14px></td>
+<td><div align="center"><img src="img/h/GaalBW.png" width="120" height="120"></div></td>
+</tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sotereplacerklissan class="tooltip-right" data-tooltip="Автор:&nbsp;Purmurtail">SOTEReplacerKlissan</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sotereplacerklissan" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Скин корпуса "Тень империи" заменяется на скин клисанского "Катаури" из "Космические рейнджеры 1".<br>
+Заменяется только графика. Никакие характеристики и механики не меняются.<br>
+<table style="margin-top:8px; margin-bottom:14px" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/h/SOTE.png" width="120" height="120"></div></td>
+<td width=6px></td>
+<td>---></td>
+<td width=14px></td>
+<td><div align="center"><img src="img/h/miscellaneous_sotereplacer_klissan.png" width="114" height="114"></div></td>
+</tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sotereplacermaloc class="tooltip-right" data-tooltip="Автор:&nbsp;Purmurtail">SOTEReplacerMaloc</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sotereplacermaloc" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Скин корпуса "Тень империи" меняется на скин малокского флагмана.<br>
+Заменяется только графика. Никакие характеристики и механики не меняются.<br>
+<table style="margin-top:8px; margin-bottom:14px" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/h/SOTE.png" width="120" height="120"></div></td>
+<td width=6px></td>
+<td>---></td>
+<td width=14px></td>
+<td><div align="center"><img src="img/h/MalocBW.png" width="132" height="120"></div></td>
+</tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sotereplacerpeleng class="tooltip-right" data-tooltip="Автор:&nbsp;Purmurtail">SOTEReplacerPeleng</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sotereplacerpeleng" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Скин корпуса "Тень империи" меняется на скин пеленгского флагмана.<br>
+Заменяется только графика. Никакие характеристики и механики не меняются.<br>
+<table style="margin-top:8px; margin-bottom:14px" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/h/SOTE.png" width="120" height="120"></div></td>
+<td width=6px></td>
+<td>---></td>
+<td width=14px></td>
+<td><div align="center"><img src="img/h/PelengBW.png" width="120" height="120"></div></td>
+</tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sotereplacerpeople class="tooltip-right" data-tooltip="Автор:&nbsp;Purmurtail">SOTEReplacerPeople</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sotereplacerpeople" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Скин корпуса "Тень империи" меняется на скин флагмана людей.<br>
+Заменяется только графика. Никакие характеристики и механики не меняются.<br>
+<table style="margin-top:8px; margin-bottom:14px" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/h/SOTE.png" width="120" height="120"></div></td>
+<td width=6px></td>
+<td>---></td>
+<td width=14px></td>
+<td><div align="center"><img src="img/h/PeopleBW.png" width="120" height="120"></div></td>
+</tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=straymusic class="tooltip-right" data-tooltip="Автор:&nbsp;Эрджишка,&nbsp;Yann&nbsp;van&nbsp;der&nbsp;Cruyssen">StrayMusic</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_straymusic" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет 24 музыкальных трека из игры "Stray".<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=union class="tooltip-right" data-tooltip="Автор:&nbsp;Сайбер">Union</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_union" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет 3 новых корабля, которые можно покупать многократно.<br><br>
+
+<span class="title-blue">Нубиан J-327</span><br><br>
+<table style="margin-top:0px; margin-bottom:12px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/othermods_union_nubian.webm" type="video/webm"/>
+</video>
+</td>
+<td width=12px></td>
+<td>Условия получения: звание не ниже "Адмирала".<br>
+После этого корабль можно приобрести на бизнес-центре.<br><br>
+-4 cлота оружия.<br><br>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">ГТУ</span></td>
+		<td><span class="nametop">1</span></td>
+		<td><span class="nametop">2</span></td>
+		<td><span class="nametop">3</span></td>
+		<td><span class="nametop">4</span></td>
+		<td><span class="nametop">5</span></td>
+		<td><span class="nametop">6</span></td>
+		<td><span class="nametop">7</span></td>
+		<td><span class="nametop">8</span></td>
+	</tr>	
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Прочность</span></td>
+		<td>230</td>
+		<td>340</td>
+		<td>450</td>
+		<td>560</td>
+		<td>670</td>
+		<td>780</td>
+		<td>890</td>
+		<td>1000</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Броня</span></td>
+		<td>1</td>
+		<td>2</td>
+		<td>3</td>
+		<td>4</td>
+		<td>5</td>
+		<td>6</td>
+		<td>7</td>
+		<td>8</td>
+	</tr>
+</table>
+</div><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Генератор поля:</span></td>
+		<td>+9%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Эффективность дроида:</span></td>
+		<td>+30 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность прыжка:</span></td>
+		<td>+15 пк.</td>
+	</tr>	
+</table>
+</div>
+</td>
+</tr>
+</table>
+<span class="title-blue">Тысячелетний Сокол</span><br><br>
+<table style="margin-top:0px; margin-bottom:12px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/othermods_union_falcon.webm" type="video/webm"/>
+</video>
+</td>
+<td width=12px></td>
+<td>Условия получения: звание не ниже "Атамана".<br>
+После этого корабль можно приобрести на пиратской базе.<br><br>
+-2 cлота оружия.<br><br>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">ГТУ</span></td>
+		<td><span class="nametop">1</span></td>
+		<td><span class="nametop">2</span></td>
+		<td><span class="nametop">3</span></td>
+		<td><span class="nametop">4</span></td>
+		<td><span class="nametop">5</span></td>
+		<td><span class="nametop">6</span></td>
+		<td><span class="nametop">7</span></td>
+		<td><span class="nametop">8</span></td>
+	</tr>	
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Прочность</span></td>
+		<td>450</td>
+		<td>600</td>
+		<td>750</td>
+		<td>900</td>
+		<td>1050</td>
+		<td>1200</td>
+		<td>1350</td>
+		<td>1500</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Броня</span></td>
+		<td>1</td>
+		<td>2</td>
+		<td>3</td>
+		<td>4</td>
+		<td>5</td>
+		<td>6</td>
+		<td>7</td>
+		<td>8</td>
+	</tr>
+</table>
+</div><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Броня корпуса:</span></td>
+		<td>+3 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Генератор поля:</span></td>
+		<td>+6%</td>
+	</tr>	
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность прыжка:</span></td>
+		<td>+25 пк.</td>
+	</tr>	
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык обаяния:</span></td>
+		<td>-3</td>
+	</tr>	
+</table>
+</div>
+</td>
+</tr>
+</table>
+
+<span class="title-blue">Нормандия SR-2</span><br><br>
+<table style="margin-top:0px; margin-bottom:12px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/othermods_union_normandy.webm" type="video/webm"/>
+</video>
+</td>
+<td width=12px></td>
+<td>Условия получения: звание не ниже "Истребителя" и 3 уничтоженных бертора.<br>
+После этого корабль можно приобрести на центре рейнджеров.<br><br>
+В зависимости от окружающей обстановки, бортовой ИИ самостоятельно переключает режим корабля в одну из 2 возможных конфигураций (но не сразу, а спустя время).<br>
+При переключении в боевую конфигурацию слот форсажа отключается.<br><br>
+-2 cлота оружия.<br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">ГТУ</span></td>
+		<td><span class="nametop">1</span></td>
+		<td><span class="nametop">2</span></td>
+		<td><span class="nametop">3</span></td>
+		<td><span class="nametop">4</span></td>
+		<td><span class="nametop">5</span></td>
+		<td><span class="nametop">6</span></td>
+		<td><span class="nametop">7</span></td>
+		<td><span class="nametop">8</span></td>
+	</tr>	
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Прочность</span></td>
+		<td>220</td>
+		<td>360</td>
+		<td>500</td>
+		<td>640</td>
+		<td>780</td>
+		<td>920</td>
+		<td>1060</td>
+		<td>1200</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Броня</span></td>
+		<td>1</td>
+		<td>2</td>
+		<td>3</td>
+		<td>4</td>
+		<td>5</td>
+		<td>6</td>
+		<td>7</td>
+		<td>8</td>
+	</tr>
+</table>
+</div><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык точности:</span></td>
+		<td>-2</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык маневренности:</span></td>
+		<td>-2</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость двигателя:</span></td>
+		<td>+150 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность прыжка:</span></td>
+		<td>+15 пк.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Радиус радара:</span></td>
+		<td>+300</td>
+	</tr>
+</table>
+</div><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык точности:</span></td>
+		<td>+2</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык маневренности:</span></td>
+		<td>+2</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость двигателя:</span></td>
+		<td>-200 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Генератор поля:</span></td>
+		<td>+6%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила энерг. оружия:</span></td>
+		<td>+7 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила оскол. оружия:</span></td>
+		<td>+12 ед.</td>
+	</tr>
+</table>
+</div>
+</td>
+</tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=zeaench class="tooltip-right" data-tooltip="Автор:&nbsp;СНК&nbsp;Games,&nbsp;Elemental&nbsp;games,&nbsp;ZEABLICKESTER,&nbsp;Purmurtail,&nbsp;Klaxons.&nbsp; Тестеры:&nbsp;cyber&nbsp;jerusalem,&nbsp;EksDee">ZeaEnch</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_zeaench" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+<table style="margin-top:6px; margin-bottom:14px" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/quest_pic/pharaon_00_standard.png" width="343" height="392"></div></td>
+<td width=6px></td>
+<td>---></td>
+<td width=14px></td>
+<td><div align="center"><img src="img/quest_pic/pharaon_00_zea.jpg" width="343" height="392"></div></td>
+</tr>
+</table>
+<table style="margin-top:6px; margin-bottom:14px" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/quest_pic/boat_00_standard.jpg" width="343" height="392"></div></td>
+<td width=6px></td>
+<td>---></td>
+<td width=14px></td>
+<td><div align="center"><img src="img/quest_pic/boat_00_zea.jpg" width="343" height="392"></div></td>
+</tr>
+</table>
+Иллюстрации в текстовых квестах заменяются на версии с повышенной чёткостью.<br>
+Это было достигнуто путём повышения их разрешения до 8К и последующей подгонкой под оригинальный размер.<br>
+Художественный замысел остался неизменным и не пострадал в процессе.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=zealostpromoquest class="tooltip-right" data-tooltip="Автор:&nbsp;Elemental&nbsp;Games,&nbsp;Антон&nbsp;Михайлов,&nbsp;Zeablickester">ZeaLostPromoQuest</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_zealostpromoquest" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет новый <span class="beige">текстовый квест</span>: помогите геймдизайнеру Д. Гусарову отметить свой день рождения.<br>
+Ранее данный квест находился на диске вместе с дистрибутивами программ к КР1.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+</td> <!-- Финальная td -->
+</tr> <!-- Финальный tr -->
+</table> <!-- Финальный table -->
+</body></html> <!-- Конец страницы -->

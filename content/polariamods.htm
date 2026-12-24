@@ -1,0 +1,821 @@
+<html><head>
+<script language="Javascript"><!--
+if (self.name=="menu") {location.href="menu.htm"; parent.cont.location="polariamods.htm"}
+//--></script>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<link rel="stylesheet" type="text/css" href="styles.css">
+<SCRIPT language="Javascript"> 
+<!-- 
+if (document.images) 
+{  
+img1on = new Image ;img1off = new Image; 
+img2on = new Image ;img2off = new Image; 
+ 
+img1on.src = "img/back1.gif";img1off.src = "img/back.gif";
+img2on.src = "img/forward1.gif";img2off.src = "img/forward.gif";
+} 
+function img_act(imgName) { 
+if (document.images) 
+{ imgOn = eval (imgName + "on.src"); 
+document [imgName].src = imgOn; } } 
+function img_inact(imgName) { 
+if (document.images) 
+{ imgOff = eval(imgName + "off.src"); 
+document [imgName].src = imgOff; } } 
+//--> 
+</SCRIPT>
+<style type=text/css><!--
+.b  { color:#d00; text-align:center;}
+.g  { color:#da28cb; text-align:center; }
+.place { color: #FFE4C4 }
+//--></style>
+  <!-- jQuery -->
+  <script src="js/jquery-1.10.2.min.js"></script>
+  
+  <!-- checkbox -->
+  <script src="js/checkbox.js"></script>
+
+  <!-- Fotorama -->
+  <link href="fotorama.css" rel="stylesheet">
+  <script src="js/fotorama.js"></script>
+</head>
+
+<body onselectstart="document.selection.empty()" oncontextmenu="return false" bgcolor="#000000" leftmargin="0" topmargin="0" rightmargin="0" bottommargin="0" marginwidth="0" marginheight="0">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr> 
+<td width="15"> </td>
+<td class="topnav"> 
+<div align="left"><a href="beginning.htm" onClick=parent.delay() hidefocus="true">Справочник</a> &gt; Polaria Mods 
+</div>
+</td>
+<td class="topnav" width="20">&nbsp;</td>
+<td class="topnav" width="79" valign="top"><a href="kotyanka.htm" onMouseOver="img_act('img1')" onMouseOut="img_inact('img1')" onClick=parent.delay() hidefocus="true"><img src="img/back.gif" width="79" height="20" name="img1" border="0" alt="Назад"></a></td>
+<td class="topnav" width="79" valign="top"><a href="wiki.htm" onMouseOver="img_act('img2')" onMouseOut="img_inact('img2')" onClick=parent.delay() hidefocus="true"><img src="img/forward.gif" width="79" height="20" name="img2" alt="Вперед" border="0"></a></td>
+<td class="topnav" width="25">&nbsp;</td>
+</tr>
+</table>
+<br><br> <!-- Конец верхней панели -->
+<table width="95%" border="0" cellspacing="0" cellpadding="0"> <!-- Нет информации, почему тег оставлен открытым, но без него отступа слева и справа не будет. Так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<tr> <!-- Нет информации, почему тег оставлен открытым, влияния на функционал не оказывает. Но так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<td width="5%" valign="top"><img src="img/spacer.gif" width="25" height="1"></td> <!-- Регулируем сдвиг колонок вправо -->
+<td><span class="title2">Polaria Mods</span> (2,2 Гб.)<br><br>
+<button id="exportBtn">Экспорт списка выбранных модов</button><br><!-- Начальная td -->
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td><p class="place"></p></td>
+<td><p class="place"></p></td></tr>
+<tr><td valign="top">
+• <a href=#ffportrait hidefocus="true">FFPortrait</a><br>
+• <a href=#gportrait hidefocus="true">GPortrait</a><br>
+• <a href=#hportrait hidefocus="true">HPortrait</a><br>
+• <a href=#mportrait hidefocus="true">MPortrait</a><br>
+• <a href=#polarcoalitionbg hidefocus="true">PolarCoalitionBG</a><br>
+• <a href=#polaremp hidefocus="true">PolarEMP</a><br>
+• <a href=#polareva hidefocus="true">PolarEVA</a><br>
+• <a href=#polargovernment hidefocus="true">PolarGovernment</a><br>
+• <a href=#polargovernmentplus hidefocus="true">PolarGovernmentPlus</a><br>
+</td>
+<td valign="top">
+• <a href=#polarlights hidefocus="true">PolarLights</a><br>
+• <a href=#polarmenu hidefocus="true">PolarMenu</a><br>
+• <a href=#polarpiratebg hidefocus="true">PolarPirateBG</a><br>
+• <a href=#polarportraits hidefocus="true">PolarPortraits</a><br>
+• <a href=#polarstationsbg hidefocus="true">PolarStationsBG</a><br>
+• <a href=#polarstationsplus hidefocus="true">PolarStationsPlus</a><br>
+• <a href=#portraitsplus hidefocus="true">PortraitsPlus</a><br>
+• <a href=#pportrait hidefocus="true">PPortrait</a><br>
+</td></tr>
+</table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9"> <!-- Сепаратор из точек, отделяющий раздел якорей модов от всех прочих ячеек с заголовками и описаниями модов, которые идут ниже -->
+<tr> <!-- Начальный tr НЕ ТРОГАТЬ! -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0"> <!-- Используется как отступ на ячейкой 1, чтобы сепаратор из точек, расположенный на заглавием ячейки 1, не уехал на само заглавие -->
+</table>
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=ffportrait class="tooltip-right" data-tooltip="Автор:&nbsp;Polaria">FFPortrait</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_ffportrait" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Заменяет стандартные фэянские портреты на аниме-спрайты.<br> 
+Портреты не анимированы, доступны игроку и могут случайным образом выдаваться npc:<br><br>
+<div align="left">
+<img class="portrait" src="img/p/polariamods_ffportrait_0.jpg">
+<img class="portrait" src="img/p/polariamods_ffportrait_1.jpg">
+<img class="portrait" src="img/p/polariamods_ffportrait_2.jpg">
+<img class="portrait" src="img/p/polariamods_ffportrait_3.jpg">
+<img class="portrait" src="img/p/polariamods_ffportrait_4.jpg">
+<img class="portrait" src="img/p/polariamods_ffportrait_5.jpg">
+<img class="portrait" src="img/p/polariamods_ffportrait_6.jpg">
+<img class="portrait" src="img/p/polariamods_ffportrait_7.jpg">
+<img class="portrait" src="img/p/polariamods_ffportrait_8.jpg">
+<img class="portrait" src="img/p/polariamods_ffportrait_9.jpg">
+<img class="portrait" src="img/p/polariamods_ffportrait_10.jpg">
+<img class="portrait" src="img/p/polariamods_ffportrait_11.jpg">
+<img class="portrait" src="img/p/polariamods_ffportrait_12.jpg">
+<img class="portrait" src="img/p/polariamods_ffportrait_13.jpg">
+<img class="portrait" src="img/p/polariamods_ffportrait_14.jpg">
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=gportrait class="tooltip-right" data-tooltip="Автор:&nbsp;Polaria">GPortrait</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_gportrait" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет стандартные гаальские портреты на аниме-спрайты.<br> 
+Портреты не анимированы, доступны игроку и могут случайным образом выдаваться npc:<br><br>
+<div align="left">
+<img class="portrait" src="img/p/polariamods_gportrait_0.jpg">
+<img class="portrait" src="img/p/polariamods_gportrait_1.jpg">
+<img class="portrait" src="img/p/polariamods_gportrait_2.jpg">
+<img class="portrait" src="img/p/polariamods_gportrait_3.jpg">
+<img class="portrait" src="img/p/polariamods_gportrait_4.jpg">
+<img class="portrait" src="img/p/polariamods_gportrait_5.jpg">
+<img class="portrait" src="img/p/polariamods_gportrait_6.jpg">
+<img class="portrait" src="img/p/polariamods_gportrait_7.jpg">
+<img class="portrait" src="img/p/polariamods_gportrait_8.jpg">
+<img class="portrait" src="img/p/polariamods_gportrait_9.jpg">
+<img class="portrait" src="img/p/polariamods_gportrait_10.jpg">
+<img class="portrait" src="img/p/polariamods_gportrait_11.jpg">
+<img class="portrait" src="img/p/polariamods_gportrait_12.jpg">
+<img class="portrait" src="img/p/polariamods_gportrait_13.jpg">
+<img class="portrait" src="img/p/polariamods_gportrait_14.jpg">
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=hportrait class="tooltip-right" data-tooltip="Автор:&nbsp;Polaria">HPortrait</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_hportrait" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет стандартные человеческие портреты на аниме-спрайты.<br> 
+Портреты не анимированы, доступны игроку и могут случайным образом выдаваться npc:<br><br>
+<div align="left">
+<img class="portrait" src="img/p/polariamods_hportrait_0.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_1.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_2.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_3.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_4.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_5.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_6.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_7.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_8.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_9.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_10.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_11.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_12.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_13.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_14.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_15.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_16.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_17.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_18.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_19.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_20.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_21.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_22.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_23.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_24.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_25.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_26.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_27.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_28.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_29.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_30.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_31.jpg">
+<img class="portrait" src="img/p/polariamods_hportrait_32.jpg">
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=mportrait class="tooltip-right" data-tooltip="Автор:&nbsp;Polaria">MPortrait</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_mportrait" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет стандартные малокские портреты на аниме-спрайты.<br> 
+Портреты не анимированы, доступны игроку и могут случайным образом выдаваться npc:<br><br>
+<div align="left">
+<img class="portrait" src="img/p/polariamods_mportrait_0.jpg">
+<img class="portrait" src="img/p/polariamods_mportrait_1.jpg">
+<img class="portrait" src="img/p/polariamods_mportrait_2.jpg">
+<img class="portrait" src="img/p/polariamods_mportrait_3.jpg">
+<img class="portrait" src="img/p/polariamods_mportrait_4.jpg">
+<img class="portrait" src="img/p/polariamods_mportrait_5.jpg">
+<img class="portrait" src="img/p/polariamods_mportrait_6.jpg">
+<img class="portrait" src="img/p/polariamods_mportrait_7.jpg">
+<img class="portrait" src="img/p/polariamods_mportrait_8.jpg">
+<img class="portrait" src="img/p/polariamods_mportrait_9.jpg">
+<img class="portrait" src="img/p/polariamods_mportrait_10.jpg">
+<img class="portrait" src="img/p/polariamods_mportrait_11.jpg">
+<img class="portrait" src="img/p/polariamods_mportrait_12.jpg">
+<img class="portrait" src="img/p/polariamods_mportrait_13.jpg">
+<img class="portrait" src="img/p/polariamods_mportrait_14.jpg">
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=polarcoalitionbg class="tooltip-right" data-tooltip="Автор:&nbsp;Polaria">PolarCoalitionBG</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_polarcoalitionbg" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет все фоны планет Коалиции на sci-fi арты.<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/polariamods_polarcoalitionbg_gaal_gov.jpg">
+		<img src="img/polariamods_polarcoalitionbg_gaal_city.jpg">
+		<img src="img/polariamods_polarcoalitionbg_fei_gov.jpg">
+		<img src="img/polariamods_polarcoalitionbg_fei_city.jpg">
+		<img src="img/polariamods_polarcoalitionbg_people_gov.jpg">
+		<img src="img/polariamods_polarcoalitionbg_people_city.jpg">
+		<img src="img/polariamods_polarcoalitionbg_peleng_gov.jpg">
+		<img src="img/polariamods_polarcoalitionbg_peleng_city.jpg">
+		<img src="img/polariamods_polarcoalitionbg_maloc_gov.jpg">
+		<img src="img/polariamods_polarcoalitionbg_maloc_city.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=polaremp class="tooltip-right" data-tooltip="Автор:&nbsp;Polaria">PolarEMP</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_polaremp" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет фон и голограмму офицера на командном мостике "Тени империи" (не анимирована).<br>
+Мод работает правильно лишь на разрешении 1920x1080.<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/polariamods_polaremp.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=polareva class="tooltip-right" data-tooltip="Автор:&nbsp;Polaria">PolarEva</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_polareva" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет стандартный фон экрана генерации галактики и провала на сцены из "Evangelion".
+Музыка при провале также заменяется на саундтрек.<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/polariamods_polareva1.jpg">
+		<img src="img/polariamods_polareva2.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=polargovernment class="tooltip-right" data-tooltip="Автор:&nbsp;Polaria">PolarGovernment</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_polargovernment" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет стандартные анимации правителей планет и станций на аниме-спрайты (статические кадры без анимации).<br>
+Для правильной работы мода необходимо подключить разрешение 1920x1080 и отключить столы правительств.<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/polariamods_polargov_maloc.jpg" data-caption="Малоки">
+		<img src="img/polariamods_polargov_peleng.jpg" data-caption="Пеленги">
+		<img src="img/polariamods_polargov_people_bc.jpg" data-caption="Люди (также бизнес-центр)">
+		<img src="img/polariamods_polargov_fei_rc_sb.jpg" data-caption="Фэяне (также Центр рейнджеров и Научная база)">
+		<img src="img/polariamods_polargov_gaal.jpg" data-caption="Гаальцы">
+		<img src="img/polariamods_polargov_mc.jpg" data-caption="Медицинский центр">
+		<img src="img/polariamods_polargov_pb.jpg" data-caption="Пиратская база">
+		<img src="img/polariamods_polargov_wb.jpg" data-caption="Военная база">
+		<img src="img/polariamods_polargov_cb.jpg" data-caption="Доминион">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=polargovernmentplus class="tooltip-right" data-tooltip="Автор:&nbsp;Polaria">PolarGovernmentPlus</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_polargovernmentplus" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет стандартную анимацию капитана <a href=universe_expansion.htm#exptc hidefocus="true">Технологического центра</a> на аниме-спрайт (статический кадр без анимации).<br>
+Для правильной работы мода необходимо подключить разрешение 1920x1080 и отключить столы правительств.<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/polariamods_polargovplus.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=polarlights class="tooltip-right" data-tooltip="Автор:&nbsp;Polaria">PolarLights</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_polarlights" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет все стандартные фоны систем.<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/polariamods_polarlights_01.jpg">
+		<img src="img/polariamods_polarlights_02.jpg">
+		<img src="img/polariamods_polarlights_03.jpg">
+		<img src="img/polariamods_polarlights_04.jpg">
+		<img src="img/polariamods_polarlights_05.jpg">
+		<img src="img/polariamods_polarlights_06.jpg">
+		<img src="img/polariamods_polarlights_07.jpg">
+		<img src="img/polariamods_polarlights_08.jpg">
+		<img src="img/polariamods_polarlights_09.jpg">
+		<img src="img/polariamods_polarlights_10.jpg">
+		<img src="img/polariamods_polarlights_11.jpg">
+		<img src="img/polariamods_polarlights_12.jpg">
+		<img src="img/polariamods_polarlights_13.jpg">
+		<img src="img/polariamods_polarlights_14.jpg">
+		<img src="img/polariamods_polarlights_15.jpg">
+		<img src="img/polariamods_polarlights_16.jpg">
+		<img src="img/polariamods_polarlights_17.jpg">
+		<img src="img/polariamods_polarlights_18.jpg">
+		<img src="img/polariamods_polarlights_19.jpg">
+		<img src="img/polariamods_polarlights_20.jpg">
+		<img src="img/polariamods_polarlights_21.jpg">
+		<img src="img/polariamods_polarlights_22.jpg">
+		<img src="img/polariamods_polarlights_23.jpg">
+		<img src="img/polariamods_polarlights_24.jpg">
+		<img src="img/polariamods_polarlights_25.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=polarmenu class="tooltip-right" data-tooltip="Автор:&nbsp;Polaria">PolarMenu</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_polarmenu" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет загрузочный экран главного меню, а также экран создания персонажа.<br>
+Для правильной работы мода необходимо включить пункт "Анимация кораблей в главном меню".<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/polariamods_polarmenu1.jpg">
+		<img src="img/polariamods_polarmenu2.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=polarpiratebg class="tooltip-right" data-tooltip="Автор:&nbsp;Polaria">PolarPirateBG</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_polarpiratebg" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет все фоны пиратских планет на sci-fi арты.<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/polariamods_polarpiratebg_gaal_gov.jpg">
+		<img src="img/polariamods_polarpiratebg_gaal_city.jpg">
+		<img src="img/polariamods_polarpiratebg_fei_gov.jpg">
+		<img src="img/polariamods_polarpiratebg_fei_city.jpg">
+		<img src="img/polariamods_polarpiratebg_people_gov.jpg">
+		<img src="img/polariamods_polarpiratebg_people_city.jpg">
+		<img src="img/polariamods_polarpiratebg_peleng_gov.jpg">
+		<img src="img/polariamods_polarpiratebg_peleng_city.jpg">
+		<img src="img/polariamods_polarpiratebg_maloc_gov.jpg">
+		<img src="img/polariamods_polarpiratebg_maloc_city.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=polarportraits class="tooltip-right" data-tooltip="Автор:&nbsp;Polaria">PolarPortraits</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_polarportraits" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет 136 новых портретов в стиле аниме-спрайтов в секции всех рас.<br> 
+Портреты не анимированы, доступны игроку и могут случайным образом выдаваться npc:<br><br>
+<div align="left">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc0.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc1.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc2.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc3.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc4.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc5.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc6.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc7.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc8.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc9.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc10.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc11.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc12.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc13.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc14.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc15.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc16.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc17.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc18.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc19.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_maloc20.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng0.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng1.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng2.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng3.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng4.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng5.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng6.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng7.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng8.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng9.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng10.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng11.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng12.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng13.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng14.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng15.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng16.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng17.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng18.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng19.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_peleng20.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people0.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people1.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people2.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people3.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people4.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people5.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people6.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people7.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people8.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people9.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people10.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people11.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people12.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people13.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people14.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people15.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people16.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people17.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people18.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people19.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people20.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people21.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people22.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people23.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people24.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people25.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people26.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people27.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people28.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people29.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people30.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people31.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people32.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people33.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people34.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people35.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people36.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people37.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people38.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people39.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_people40.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei0.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei1.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei2.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei3.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei4.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei5.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei6.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei7.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei8.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei9.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei10.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei11.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei12.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei13.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei14.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei15.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei16.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei17.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei18.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei19.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei20.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei21.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei22.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei23.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei24.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei25.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei26.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_fei27.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal0.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal1.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal2.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal3.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal4.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal5.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal6.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal7.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal8.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal9.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal10.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal11.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal12.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal13.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal14.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal15.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal16.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal17.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal18.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal19.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal20.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal21.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal22.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal23.jpg">
+<img class="portrait" src="img/p/polariamods_polarportraits_gaal24.jpg">
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=polarstationsbg class="tooltip-right" data-tooltip="Автор:&nbsp;Polaria">PolarStationsBG</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_polarstationsbg" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет фоны стандартных станций на sci-fi арты.<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/polariamods_polarstationsbg_bc.jpg" data-caption="Бизнес-центр">
+		<img src="img/polariamods_polarstationsbg_wb.jpg" data-caption="Военная база">
+		<img src="img/polariamods_polarstationsbg_wb2.jpg" data-caption="Военная база - анабиозная камера">
+		<img src="img/polariamods_polarstationsbg_pb.jpg" data-caption="Пиратская база">
+		<img src="img/polariamods_polarstationsbg_cb.jpg" data-caption="Доминион">
+		<img src="img/polariamods_polarstationsbg_sb.jpg" data-caption="Научная база">
+		<img src="img/polariamods_polarstationsbg_rc.jpg" data-caption="Центр рейнджеров">
+		<img src="img/polariamods_polarstationsbg_mc.jpg" data-caption="Медицинский центр">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=polarstationsplus class="tooltip-right" data-tooltip="Автор:&nbsp;Polaria">PolarStationsPlus</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_polarstationsplus" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет фоны <a href=universe_shusrangers.htm#shumercs hidefocus="true">Центра наемников</a>, <a href=universe_expansion.htm#expblackmarket hidefocus="true">Черного рынка</a>, а также <a href=universe_expansion.htm#exptc hidefocus="true">Технологического центра</a>, обновляет анимацию последнего:<br>
+<div align="left"> 
+<video loop autoplay muted playsinline>
+<source src="webm/polariamods_tc.webm" type="video/webm"/>
+</video>
+</div>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/polariamods_polarstationsplus_shumercs.jpg" data-caption="Фон центра наемников">
+		<img src="img/polariamods_polarstationsplus_exptc.jpg" data-caption="Фон Технологического центра">
+		<img src="img/polariamods_polarstationsplus_expblackmarket.jpg" data-caption="Фон Черного рынка">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=portraitsplus class="tooltip-right" data-tooltip="Автор:&nbsp;Polaria">PortraitsPlus</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_portraitsplus" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет 55 новых портретов в стиле аниме-спрайтов в секции всех рас.<br> 
+Портреты не анимированы, доступны игроку и могут случайным образом выдаваться npc:<br><br>
+<div align="left">
+<img class="portrait" src="img/p/polariamods_portraitsplus_fportrait_15.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_fportrait_16.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_fportrait_17.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_fportrait_18.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_fportrait_19.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_fportrait_20.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_fportrait_21.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_fportrait_22.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_fportrait_23.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_fportrait_24.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_fportrait_25.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_gportrait_15.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_gportrait_16.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_gportrait_17.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_gportrait_18.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_gportrait_19.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_gportrait_20.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_gportrait_21.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_gportrait_22.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_gportrait_23.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_gportrait_24.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_gportrait_25.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_gportrait_26.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_mportrait_15.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_mportrait_16.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_mportrait_17.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_mportrait_18.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_mportrait_19.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_mportrait_20.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_mportrait_21.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_mportrait_22.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_mportrait_23.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_mportrait_24.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_mportrait_25.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_pelportrait_15.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_pelportrait_16.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_pelportrait_17.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_pelportrait_18.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_pelportrait_19.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_pelportrait_20.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_pelportrait_21.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_pelportrait_22.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_pelportrait_23.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_peoportrait_33.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_peoportrait_34.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_peoportrait_35.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_peoportrait_36.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_peoportrait_37.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_peoportrait_38.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_peoportrait_39.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_peoportrait_40.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_peoportrait_41.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_peoportrait_42.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_peoportrait_43.jpg">
+<img class="portrait" src="img/p/polariamods_portraitsplus_peoportrait_44.jpg">
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pportrait class="tooltip-right" data-tooltip="Автор:&nbsp;Polaria">PPortrait</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pportrait" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет стандартные пеленгские портреты на аниме-спрайты.<br> 
+Портреты не анимированы, доступны игроку и могут случайным образом выдаваться npc:<br><br>
+<div align="left">
+<img class="portrait" src="img/p/polariamods_pportrait_0.jpg">
+<img class="portrait" src="img/p/polariamods_pportrait_1.jpg">
+<img class="portrait" src="img/p/polariamods_pportrait_2.jpg">
+<img class="portrait" src="img/p/polariamods_pportrait_3.jpg">
+<img class="portrait" src="img/p/polariamods_pportrait_4.jpg">
+<img class="portrait" src="img/p/polariamods_pportrait_5.jpg">
+<img class="portrait" src="img/p/polariamods_pportrait_6.jpg">
+<img class="portrait" src="img/p/polariamods_pportrait_7.jpg">
+<img class="portrait" src="img/p/polariamods_pportrait_8.jpg">
+<img class="portrait" src="img/p/polariamods_pportrait_9.jpg">
+<img class="portrait" src="img/p/polariamods_pportrait_10.jpg">
+<img class="portrait" src="img/p/polariamods_pportrait_11.jpg">
+<img class="portrait" src="img/p/polariamods_pportrait_12.jpg">
+<img class="portrait" src="img/p/polariamods_pportrait_13.jpg">
+<img class="portrait" src="img/p/polariamods_pportrait_14.jpg">
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+</td> <!-- Финальная td -->
+</tr> <!-- Финальный tr -->
+</table> <!-- Финальный table -->
+</body></html> <!-- Конец страницы -->

@@ -1,0 +1,2535 @@
+<html><head>
+<script language="Javascript"><!--
+if (self.name=="menu") {location.href="menu.htm"; parent.cont.location="universe_tweaks.htm"}
+//--></script>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<link rel="stylesheet" type="text/css" href="styles.css">
+<link rel="stylesheet" type="text/css" href="table.css">
+<SCRIPT language="Javascript"> 
+<!-- 
+if (document.images) 
+{  
+img1on = new Image ;img1off = new Image; 
+img2on = new Image ;img2off = new Image; 
+ 
+img1on.src = "img/back1.gif";img1off.src = "img/back.gif";
+img2on.src = "img/forward1.gif";img2off.src = "img/forward.gif";
+} 
+function img_act(imgName) { 
+if (document.images) 
+{ imgOn = eval (imgName + "on.src"); 
+document [imgName].src = imgOn; } } 
+function img_inact(imgName) { 
+if (document.images) 
+{ imgOff = eval(imgName + "off.src"); 
+document [imgName].src = imgOff; } } 
+//--> 
+</SCRIPT>
+<style type=text/css><!--
+.b  { color:#d00; text-align:center;}
+.g  { color:#da28cb; text-align:center; }
+.place { color: #FFE4C4 }
+//--></style>
+  <!-- jQuery -->
+  <script src="js/jquery-1.10.2.min.js"></script>
+  
+  <!-- TablesButtons -->
+  <script src="js/tables-with-buttons.js"></script>
+  
+    <!-- checkbox -->
+  <script src="js/checkbox.js"></script>  
+
+  <!-- Fotorama -->
+  <link href="fotorama.css" rel="stylesheet">
+  <script src="js/fotorama.js"></script>
+</head>
+
+<body onselectstart="document.selection.empty()" oncontextmenu="return false" bgcolor="#000000" leftmargin="0" topmargin="0" rightmargin="0" bottommargin="0" marginwidth="0" marginheight="0">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr> 
+<td width="15"> </td>
+<td class="topnav"> 
+<div align="left"><a href="beginning.htm" onClick=parent.delay() hidefocus="true">Справочник</a> &gt; 
+<a href="universe.htm" onClick=parent.delay() hidefocus="true">Universe</a> &gt; Твики 
+</div>
+</td>
+<td class="topnav" width="20">&nbsp;</td>
+<td class="topnav" width="79" valign="top"><a href="universe.htm" onMouseOver="img_act('img1')" onMouseOut="img_inact('img1')" onClick=parent.delay() hidefocus="true"><img src="img/back.gif" width="79" height="20" name="img1" border="0" alt="Назад"></a></td>
+<td class="topnav" width="79" valign="top"><a href="universe_expansion.htm" onMouseOver="img_act('img2')" onMouseOut="img_inact('img2')" onClick=parent.delay() hidefocus="true"><img src="img/forward.gif" width="79" height="20" name="img2" alt="Вперед" border="0"></a></td>
+<td class="topnav" width="25">&nbsp;</td>
+</tr>
+</table>
+<br><br> <!-- Конец верхней панели -->
+<table width="95%" border="0" cellspacing="0" cellpadding="0"> <!-- Нет информации, почему тег оставлен открытым, но без него отступа слева и справа не будет. Так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<tr> <!-- Нет информации, почему тег оставлен открытым, влияния на функционал не оказывает. Но так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<td width="5%" valign="top"><img src="img/spacer.gif" width="25" height="1"></td> <!-- Регулируем сдвиг колонок вправо -->
+<td><span class="title2">Твики</span><br><br>
+<button id="exportBtn">Экспорт списка выбранных модов</button><br><!-- Начальная td -->
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td><p class="place"></p></td>
+<td><p class="place"></p></td></tr>
+<tr><td valign="top">
+• <a href=#autobot hidefocus="true">Autobot</a><br>
+• <a href=#blockdshipq hidefocus="true">BlockDShipQ</a><br>
+• <a href=#blockdsystemq hidefocus="true">BlockDSystemQ</a><br>
+• <a href=#blockkillshipq hidefocus="true">BlockKillShipQ</a><br>
+• <a href=#blockmailq hidefocus="true">BlockMailQ</a><br>
+• <a href=#blockpirates hidefocus="true">BlockPirates</a><br>
+• <a href=#blocksote hidefocus="true">BlockSOTE</a><br>
+• <a href=#blocktextq hidefocus="true">BlockTextQ</a><br>
+• <a href=#cheatsoff hidefocus="true">CheatsOff</a><br>
+• <a href=#cheatstitleoff hidefocus="true">CheatsTitleOff</a><br>
+• <a href=#devkit hidefocus="true">DevKit</a><br>
+• <a href=#endlessgame hidefocus="true">EndlessGame</a><br>
+• <a href=#extraartslots hidefocus="true">ExtraArtSlots</a><br>
+• <a href=#galamapbgchange hidefocus="true">GalamapBGChange</a><br>
+• <a href=#klaxonscoalitionbg hidefocus="true">KlaxonsCoalitionBG</a><br>
+• <a href=#klaxonsstationsbg hidefocus="true">KlaxonsStationsBG</a><br>
+• <a href=#klaxonsuninhabitedbg hidefocus="true">KlaxonsUninhabitedBG</a><br>
+• <a href=#modsmanual hidefocus="true">ModsManual</a><br>
+• <a href=#musiccontrol hidefocus="true">MusicControl</a><br>
+</td>
+<td valign="top">
+• <a href=#notsominiicons hidefocus="true">NotSoMiniIcons</a><br>
+• <a href=#notsominimapx1.5 hidefocus="true">NotSoMinimapX1.5</a><br>
+• <a href=#notsominimapx2.0 hidefocus="true">NotSoMinimapX2.0</a><br>
+• <a href=#notsominimapx2.5 hidefocus="true">NotSoMinimapX2.5</a><br>
+• <a href=#outermusic hidefocus="true">OuterMusic</a><br>
+• <a href=#sr2arcadebg hidefocus="true">SR2ArcadeBG</a><br>
+• <a href=#sr2dominators hidefocus="true">SR2Dominators</a><br>
+• <a href=#sr2dominatorsbalance hidefocus="true">SR2DominatorsBalance</a><br>
+• <a href=#sr2dominatorsmenu hidefocus="true">SR2DominatorsMenu</a><br>
+• <a href=#sr2gameoverbg hidefocus="true">SR2GameOverBG</a><br>
+• <a href=#sr2introbg hidefocus="true">SR2IntroBG</a><br>
+• <a href=#sr2intromovie hidefocus="true">SR2IntroMovie</a><br>
+• <a href=#sr2musiclist hidefocus="true">SR2MusicList</a><br>
+• <a href=#sr2reboot hidefocus="true">SR2Reboot</a><br>
+• <a href=#sr2rebootbalance hidefocus="true">SR2RebootBalance</a><br>
+• <a href=#sr2rebootmenu hidefocus="true">SR2RebootMenu</a><br>
+• <a href=#sr2rebootquestsoff hidefocus="true">SR2RebootQuestsOff</a><br>
+• <a href=#utilityfunctionspack hidefocus="true">UtilityFunctionsPack</a><br>
+</td></tr>
+</table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9"> <!-- Сепаратор из точек, отделяющий раздел якорей модов от всех прочих ячеек с заголовками и описаниями модов, которые идут ниже -->
+<tr> <!-- Начальный tr НЕ ТРОГАТЬ! -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0"> <!-- Используется как отступ над ячейкой 1, чтобы сепаратор из точек, расположенный над заглавием ячейки 1, не уехал на само заглавие -->
+</table>
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=autobot class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">Autobot</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_autobot" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Добавляет набор чит-кодов, позволяющих сделать из корабля игрока бота-рейнджера. Читы можно активировать и выключать, находясь на планетах, станциях, либо в космосе.<br>
+Удерживая shift и ctrl, наберите:<br><br>
+<span class="beige">AutoBot</span> - переключает поведение игрока на поведение бота-рейнджера<br>
+<span class="beige">AutoTrader</span> - переключает поведение игрока на поведение бота-рейнджера-торговца<br>
+<span class="beige">AutoPirate</span> - переключает поведение игрока на поведение бота-рейнджера-пирата<br>
+<span class="beige">AutoWarrior</span> - переключает поведение игрока на поведение бота-рейнджера-воина<br><br>
+Повторный ввод выключает соответствующее поведение бота.<br><br>
+Настоятельно рекомендуется использовать данный мод совместно с модом <a href=universe_expansion.htm#exppanel hidefocus="true">ExpPanel</a> (поскольку с ним можно включить автоматический пропуск ходов, и тем самым полностью автоматизировать процесс наблюдения за ботом, не считая необходимости ручного выбора ответов в космических диалогах).<br><br>
+Несмотря на возможность выбора разных моделей поведения, в целом, занятия у ИИ будут примерно одни и те же: сбор хлама в космосе и полеты между планетами.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=blockdshipq class="tooltip-right" data-tooltip="Автор:&nbsp;noname">BlockDShipQ</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_blockdshipq" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Отключение выдачи заданий на охрану корабля.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=blockdsystemq class="tooltip-right" data-tooltip="Автор:&nbsp;noname">BlockDSystemQ</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_blockdsystemq" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Отключение выдачи заданий на охрану системы.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=blockkillshipq class="tooltip-right" data-tooltip="Автор:&nbsp;noname">BlockKillShipQ</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_blockkillshipq" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Отключение выдачи заданий на убийство корабля.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=blockmailq class="tooltip-right" data-tooltip="Автор:&nbsp;noname">BlockMailQ</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_blockmailq" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Отключение выдачи заданий на доставку груза.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=blockpirates class="tooltip-right" data-tooltip="Авторы:&nbsp;noname,&nbsp;Huk,&nbsp;Klaxons">BlockPirates</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_blockpirates" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+<img src="img/sage.gif" width="32" height="28" class="float">
+<div style="padding-left: 52px;">Отключает пиратскую фракцию. Внимание!<br>
+Данный мод отключает в том числе и механики, которые требуют наличия пиратского клана (задания спецагенток, доминионы, оружие и акрин пиратов и так далее).<br>
+Моды, ориентированные на взаимодействие с пиратской фракцией (<a href=universe_expansion.htm#expblackmarket hidefocus="true">ExpBlackMarket</a>, <a href=universe_shusrangers.htm#shuklissan hidefocus="true">ShuKlissan</a> и т.д.), <span class="beige">с данным модом работать не будут!</span><br><br>
+<span class="redbeige">Подключается строго до начала новой игровой партии!</span><br>
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=blocksote class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">BlockSOTE</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_blocksote" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Отключение возможности получения корпуса "Тень Империи".<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=blocktextq class="tooltip-right" data-tooltip="Авторы:&nbsp;Klaxons,&nbsp;noname">BlockTextQ</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_blocktextq" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Отключение выдачи текстовых квестов.<br>
+Квест "Тюрьма" и квесты, необходимые по пиратскому сюжету, отключены не будут.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=cheatsoff class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">CheatsOff</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_cheatsoff" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Отключает возможность использования любых читов в игре и блокирует возможность собственного отключения в уже созданном сейве.<br>
+Помимо блокирования читов, также блокирует использование тестировочного функционала из мода <a href=#devkit hidefocus="true">DevKit</a>, и использование читов в планетарных боях (при наличии подключённого мода <a href=universe_planetarybattles.htm#pbengine hidefocus="true">PBEngine</a>).<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=cheatstitleoff class="tooltip-right" data-tooltip="Автор:&nbsp;noname">CheatsTitleOff</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_cheatstitleoff" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Удаление надписи "Читы" по центру экрана при их активации.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=devkit class="tooltip-right" data-tooltip="Автор:&nbsp;noname">DevKit</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_devkit" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+<img src="img/sage.gif" width="32" height="28" class="float">Инструмент для быстрого тестирования и отладки при разработке модов.<br>
+Не предназначен для обычной партии!<br><br>
+Добавляет новый топик "Devkit" в диалогах с другими кораблями, на станциях и обитаемых планетах, а также на корабельный мостик, который можно вызвать по английской кнопке B (если не подключен мод <a href=universe_expansion.htm#exppilotbridge hidefocus="true">ExpPilotBridge</a>, то мостик будет доступен только на стандартных, т.е. не акриновых кораблях).<br><br>
+Примечания:<br><br>
+- При попытке выбрать через devkit пункт, добавляющий контент из мода, который в данный момент не подключен, произойдет <span class="redbeige">краш</span>.<br>
+- Добавление корпусов доступно лишь на станциях или обитаемых планетах. При попытке добавить их в прочих локациях ничего не произойдет.<br>
+- Удерживая shift и ctrl, можно набрать чит <span class="beige">devkit</span> (это уберет соответствующий топик из всех диалогов). Повторный ввод чита вернет топик назад.<br><br>
+<span class="beige">Новые пункты:</span><br><br>
+<span class="title-blue">Убейся</span> -><br><br>
+- Уничтожает выбранный корабль на следующий ход (пункт доступен только в диалоге с кораблями в космосе).<br><br>
+<span class="title-blue">Получить оружие</span> -><br><br>
+- Мабокит [H] (<a href=universe_evolution.htm#evomabokit hidefocus="true">EvoMabokit</a>).<br><br>
+- Оригинальное (все стандартное оружие H).<br><br>
+Можно выбрать желаемый размер (от 5 до 2000).<br><br>
+<span class="title-blue">Телепортация в другую систему</span> -><br><br>
+Откроется галакарта, на которой можно выбрать систему для мгновенной телепортации. Все закрытые сектора (включая скрытый сектор пиратов) при этом открываются автоматически.<br><br>
+<span class="title-blue">Убить пиратский клан</span> -><br><br>
+Равносильно полной победе над пиратами. Все их системы (включая скрытый сектор) переходят к коалиции.<br><br>
+<span class="title-blue">Получить оборудование</span> -><br><br>
+- Гибридный дроид (добавляется без вставленного ММ "Универс" и в отличие от полученного легальным путем, не способен переключать собственные режимы).<br><br>
+- Получить бак/двигатель/сканер/радар/дроид/захват/ГЗП/корпус. Можно выбрать желаемый размер, (от 5 до 2000) тип и расу.<br><br>
+- Получить все сразу (выдаются все типы оборудования). Можно выбрать размер (от 5 до 2000), расу и ГТУ.<br><br>
+- Корпус <a href=universe_expansion.htm#expscienceranks hidefocus="true">"Клещ"</a>. Добавляется "Клещ" в скоростном режиме. Переключение конфигураций на "Клеще", полученном таким путем, работать не будет.<br><br>
+- Корпус "Тень империи". Добавляется "Тень империи" без расы-производителя.<br><br>
+- Читерный двигатель (скорость 20000, прыжок 4125).<br><br>
+- Читерный радар (дальность 32000).<br><br>
+- Из мода <a href=universe_expansion.htm#expacryn hidefocus="true">ExpAcryn</a>. Добавляет все виды трионного оборудования. Однако, из за устаревших идентификаторов, без расы-производителя.<br><br>
+<span class="title-blue">Получить деньги</span> -><br><br>
+Добавить себе желаемую сумму (до 100 млн.)<br><br>
+<span class="title-blue">Получить артефакты</span> -><br><br>
+- Только транклюкатор.<br><br>
+- Оригинальные (32 стандартных артефакта).<br><br>
+- Голопроектор, Пульсар, Блинкер (из мода <a href=universe_expansion.htm#expssb hidefocus="true">ExpSSB</a>).<br><br>
+- Из мода <a href=universe_expansion.htm#exparts hidefocus="true">ExpArts</a> (добавляет лишь некоторые артефакты оттуда).<br><br>
+<span class="title-blue">Быстрое оборудование для тестинга</span> -><br><br>
+- Повышает размер корпуса игрока до 1200 и экипирует 5 [H] вертиксов, двигатель (скорость 20000, прыжок 4125), топливный бак (вместимость 50000), радар (дальность 32000), сканер (мощность 125%), дроид (починка 60), ГЗП (31%), захват (мощность 500, дальность 200) и зонд "Overseer" (255/255/255). А также начисляет на счет 3000000 cr.<br><br>
+<span class="title-blue">Изменить ГТУ</span> -><br><br>
+- Задать желаемый уровень галактического технического прогресса. Для применения изменений, после изменения уровня, необходимо пропустить 1 ход.<br><br>
+<span class="title-blue">Создать ЧД</span> -><br><br>
+- Создает ЧД в случайном месте системы.<br><br>
+<span class="title-blue">Получить ноды</span> -><br><br>
+- Добавляет ноды Блазера в желаемом количестве (до 5000).<br><br>
+<span class="title-blue">Создать планету</span> -><br><br>
+- Cоздает необитаемую планету "New planet", которая появится в системе с игроком.<br><br>
+<span class="title-blue">Загрузить антидоминатор программы</span> -><br><br>
+Добавляет все особые программы против доминаторских боссов и по 100 шт. всех остальных программ.<br><br>
+<span class="title-blue">Увеличить размер корпуса</span> -><br><br>
+- Изменить значение хп на желаемое (вплоть до 300000).<br><br>
+<span class="title-blue">Починить оборудование</span> -><br><br>
+Чинит все оборудование на корабле.<br><br>
+<span class="title-blue">Консоль</span> -><br><br>
+- Открывает консольное окно, в которое можно вставлять готовые команды из буфера обмена (ctrl+c, ctrl+v) или ввести их вручную. Узнать подробнее про синтаксис, использующийся в игре, можно в <a class=externallowheight href="https://drive.google.com/file/d/13mpa3oIukRc1wTX-iBz1dXUpVsjY4EwD" target="_blank" hidefocus="true">списке функций</a>. Если испытываете трудности, попробуйте посмотреть как похожие команды реализованы в модах или спросить в группе моддинга КР.<br><br>
+<span class="title-blue">Открыть всю карту</span> -><br><br>
+- Открывает все закрытые сектора (включая скрытый пиратский сектор).<br><br>
+<span class="title-blue">Получить микромодули</span> -><br><br>
+- Добавляет все стандартные микромодули, а также микромодули из подключенных модов.<br><br>
+<span class="title-blue">Заправить бак</span> -><br><br>
+- Полностью заправляет бак.<br><br>
+<span class="title-blue">Повысить звание</span> -><br><br>
+- Повысить коалиционное/пиратское звание до следующего. Либо сразу стать адмиралом/бароном.<br><br>
+<span class="title-blue">Создать базы</span> -><br><br>
+- Создает в системе по 1 базе каждого типа (всего 7 баз) из ванильной игры, сверх лимита уже имеющихся.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=endlessgame class="tooltip-right" data-tooltip="Автор:&nbsp;noname">EndlessGame</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_endlessgame" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+После выполнения условий победы, игра не заканчивается при посадках на ЦР или ПБ, позволяя и дальше пользоваться их услугами.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=extraartslots class="tooltip-right" data-tooltip="Авторы:&nbsp;Klaxons,&nbsp;PurMurTail">ExtraArtSlots</a></b> &gt; <a class=external href="https://youtu.be/9J4x_zA2ct8" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_extraartslots" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Расширяет максимально возможное число слотов под артефакты с 4 до <span class="beige">16</span>, при этом все экипированные артефакты работают <span class="greenbeige">одновременно</span>.<br><br>
+Игра не выдает 16 слотов по умолчанию. Однако, корпуса с увеличенным числом слотов можно найти в магазинах или получить в награду.<br>
+Как правило, на них будут открыты 5-8 слотов (но корпуса из модов могут получать и больше, например <a href=universe_expansion.htm#exptc hidefocus="true">Экспериментальный корпус IV</a> получает +8 слотов сверх уже имеющихся).<br>
+"Тень Империи" бонусов к слотам не получает.<br><br>
+Чтобы открыть до 16, можно воспользоваться: артефактором, микромодулями, <a href=universe_expansion.htm#expimplants hidefocus="true">биомодулями</a> и услугами <a href=universe_expansion.htm#exptc hidefocus="true">Технологического центра</a>.<br>
+Микромодули из модов, в которых указано "открывает все слоты", подразумевают +4 слота артефактов при взаимодействии с данным модом.<br>
+Управление дополнительными гнездами артефактов осуществляется через новые кнопки, находящиеся рядом с центром корабля:<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_extraartslots1.jpg">
+		<img src="img/universe_extraartslots2.jpg">
+		<img src="img/universe_extraartslots3.jpg"> 
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=galamapbgchange class="tooltip-right" data-tooltip="Авторы:&nbsp;Klaxons,&nbsp;Обер">GalamapBGChange</a></b> &gt; <a class=external href="https://youtu.be/zfkcuRhWKLM" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_galamapbgchange" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Меняет фоны закрытых и открытых секторов на галактической карте на версии из "Космические рейнджеры 2: Доминаторы".<br><br>
+По желанию вы можете самостоятельно поменять эти фоны на версии из "Космические рейнджеры HD: Революция" или из первой части "Космических рейнджеров", заменив имеющиеся файлы по пути "Mods\Tweaks\GalamapBGChange\DATA\Backgrounds" (путь указан из корневой папки игры) на файлы из соответствующих папок, расположенных там же. Причём менять фоны можно в любых комбинациях. Например, подставить фон открытой карты "OpenedBG.gi" из HD, а закрытой "ClosedBG.png" - из второй части игры.<br><br>
+Если же вы захотите заменить фон закрытой карты на какое-то другое (не из вложенных папок) изображение, то имейте ввиду, что файл обязательно должен иметь размер 800x600 пикселей, формат PNG и альфа-канал (по меньшей мере 1 прозрачный пиксель в любом углу).
+<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_galamapbgchange.jpg">
+		<img src="img/universe_galamapbgchange1.jpg">
+		<img src="img/universe_galamapbgchange2.jpg">
+		<img src="img/universe_galamapbgchange3.jpg" data-caption="Пример кастомного изображения">
+		<img src="img/universe_galamapbgchange4.jpg">
+		<img src="img/universe_galamapbgchange5.jpg">
+		<img src="img/universe_galamapbgchange6.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=klaxonscoalitionbg class="tooltip-right" data-tooltip="Авторы:&nbsp;Klaxons,&nbsp;Обер">KlaxonsCoalitionBG</a></b> &gt; <a class=external href="https://youtu.be/C6uswQSl7z4" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_klaxonscoalitionbg" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет все фоны планет Коалиции на широкоформатные FullHD версии фонов из "КР2: Доминаторы. Перезагрузка".<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_klaxonscoalitionbg_gaal_gov.jpg">
+		<img src="img/universe_klaxonscoalitionbg_gaal_city.jpg">
+		<img src="img/universe_klaxonscoalitionbg_fei_gov.jpg">
+		<img src="img/universe_klaxonscoalitionbg_fei_city.jpg">
+		<img src="img/universe_klaxonscoalitionbg_people_gov.jpg">
+		<img src="img/universe_klaxonscoalitionbg_people_city.jpg">
+		<img src="img/universe_klaxonscoalitionbg_peleng_gov.jpg">
+		<img src="img/universe_klaxonscoalitionbg_peleng_city.jpg">
+		<img src="img/universe_klaxonscoalitionbg_maloc_gov.jpg">
+		<img src="img/universe_klaxonscoalitionbg_maloc_city.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=klaxonsstationsbg class="tooltip-right" data-tooltip="Авторы:&nbsp;Klaxons,&nbsp;Обер">KlaxonsStationsBG</a></b> &gt; <a class=external href="https://youtu.be/6Qb5l33k8Fc" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_klaxonsstationsbg" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет все фоны станций Коалиции широкоформатными FullHD версиями фонов из "КР2: Доминаторы. Перезагрузка".<br><br>
+И возвращает <a class=external href="https://youtu.be/lunOuWq0vGw" target="_blank" hidefocus="true">оригинальный ролик</a>, который проигрывался, если полететь на освобождение системы вместе с военной базой.<br>
+Для того, чтобы он работал, необходимо выставить в настройках игры -> Графика -> Проигрывать фильмы -> Да.<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_klaxonsstationsbg_bc.jpg" data-caption="Бизнес-центр">
+		<img src="img/universe_klaxonsstationsbg_wb.jpg" data-caption="Военная база">
+		<img src="img/universe_klaxonsstationsbg_pb.jpg" data-caption="Пиратская база">
+		<img src="img/universe_klaxonsstationsbg_sb.jpg" data-caption="Научная база">
+		<img src="img/universe_klaxonsstationsbg_rc.jpg" data-caption="Центр рейнджеров">
+		<img src="img/universe_klaxonsstationsbg_mc.jpg" data-caption="Медицинский центр">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=klaxonsuninhabitedbg class="tooltip-right" data-tooltip="Авторы:&nbsp;Klaxons,&nbsp;Обер">KlaxonsUninhabitedBG</a></b> &gt; <a class=external href="https://youtu.be/A0nyXT_8KFk" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_klaxonsuninhabitedbg" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет все 53 стандартных фона незаселённых планет их широкоформатными FullHD версиями в формате 16:9.<br><br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_klaxonsbg1.jpg" data-caption="Некоторые примеры того<br>как выглядят фоны из мода">
+		<img src="img/universe_klaxonsbg2.jpg">
+		<img src="img/universe_klaxonsbg3.jpg">
+		<img src="img/universe_klaxonsbg4.jpg">
+		<img src="img/universe_klaxonsbg5.jpg">
+		<img src="img/universe_klaxonsbg6.jpg">
+		<img src="img/universe_klaxonsbg7.jpg">
+		<img src="img/universe_klaxonsbg8.jpg">
+		<img src="img/universe_klaxonsbg9.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=modsmanual class="tooltip-right" data-tooltip="Автор:&nbsp;PurMurTail,&nbsp;Klaxons">ModsManual</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_modsmanual" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+В главном меню появится новая кнопка "Энциклопедия модификаций".<br>
+При клике, в браузере, назначенном по умолчанию, откроется руководство по модам.<br><br>
+Рекомендуемые для просмотра браузеры: актуальные версии Chrome, Edge, Opera.<br>
+В Firefox могут присутствовать баги при прокрутке или навигации. На Internet Explorer - работать не будет.<br><br>
+Поддерживаемые ОС: Windows.<br>
+Поддерживаемые разрешения: от 1024x768 до 2560x1440.<br><br>
+На некоторых скриншотах можно найти в правом верхнем углу значок двойной стрелки: клик по нему позволяет просмотреть скриншот в полный экран.<br>
+Наведя курсор на название мода, можно узнать об его авторах.<br><br>
+<input style="vertical-align: middle; margin-top:0px; margin-left:-1px;" type="checkbox" id="checkbox_begin1" class="checkbox"> - <span class="beige">cправа от названия каждого мода есть чекбокс (квадрат). Нажмите по квадрату - и мод добавится в "избранное"</span>.<br><br>
+Отметки на "избранное" сохраняются даже после закрытия браузера и перезапуска компьютера (кроме просмотра в "режиме инкогнито"). Стоит учесть, что все отметки будут стерты, если вы очистите кэш. Важно: отметки хранятся в том браузере, где вы их поставили.<br><br>
+Большая часть энциклопедии доступна локально. Интернет требуется только для просмотра google-таблиц, внешних ссылок или объемных видеороликов (на ссылках, для просмотра которых требуется интернет, есть значок стрелки в правом верхнем углу).<br>
+<div align="center"><br>
+<img src="img/universe_modsmanual.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=musiccontrol class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">MusicControl</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_musiccontrol" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет панель управления игровой музыкой, разворачиваемую отдельной кнопкой:<br><br>
+- На панели вы сможете выбрать желаемый игровой плейлист, а также переключить трек или поставить воспроизведение на паузу<br><br>
+- Для быстрого переключения трека можно использовать горячую клавишу "<span class="beige">,</span>" а для постановки на паузу "<span class="beige">.</span>"<br>
+<div align="left"><br>
+<img src="img/universe_musiccontrol.jpg" style="width: 100%; max-width: 316px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=notsominiicons class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">NotSoMiniIcons</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_notsominiicons" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Увеличивает размер иконок на миникарте в космосе примерно в <span class="beige">1.5</span> раза относительно их оригинального размера (некоторые иконки были видоизменены в целях улучшения читабельности), и может без проблем подключаться/отключаться во время уже идущей партии. Настоятельно не рекомендуется использовать данный мод отдельно от модов <a href=#notsominimapx1.5 hidefocus="true">NotSoMinimapX1.5</a>, <a href=#notsominimapx2.0 hidefocus="true">NotSoMinimapX2.0</a> или <a href=#notsominimapx2.5 hidefocus="true">NotSoMinimapX2.5</a>.<br>
+<br>
+<div align="left"><br>
+<img src="img/universe_notsominiicons.jpg" width="338" height="206"><br>
+</div><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=notsominimapx1.5 class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">NotSoMinimapX1.5</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_notsominimapx1.5" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Увеличивает размер миникарты в космосе в <span class="beige">1.5</span> раза по длине её сторон, и может без проблем подключаться/отключаться во время уже идущей партии. Совместим со всеми модами, добавляющими новые элементы интерфейса вокруг игровой миникарты.<br>
+<br>
+<div align="left"><br>
+<img src="img/universe_notsominimapx1.5.jpg" width="242" height="281"><br>
+</div><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=notsominimapx2.0 class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">NotSoMinimapX2.0</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_notsominimapx2.0" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Увеличивает размер миникарты в космосе в <span class="beige">2.0</span> раза по длине её сторон, и может без проблем подключаться/отключаться во время уже идущей партии. Совместим со всеми модами, добавляющими новые элементы интерфейса вокруг игровой миникарты.<br>
+<br>
+<div align="left"><br>
+<img src="img/universe_notsominimapx2.0.jpg" width="318" height="355"><br>
+</div><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=notsominimapx2.5 class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">NotSoMinimapX2.5</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_notsominimapx2.5" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Увеличивает размер миникарты в космосе в <span class="beige">2.5</span> раза по длине её сторон, и может без проблем подключаться/отключаться во время уже идущей партии. Совместим со всеми модами, добавляющими новые элементы интерфейса вокруг игровой миникарты.<br>
+<br>
+<div align="left"><br>
+<img src="img/universe_notsominimapx2.5.jpg" width="392" height="427"><br>
+</div><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=outermusic class="tooltip-right" data-tooltip="Авторы:&nbsp;Alexander&nbsp;Shukaev,&nbsp;Nikita,&nbsp;Andrey&nbsp;Erokhin,&nbsp;Klaxons,&nbsp;Owring">OuterMusic</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_outermusic" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет в игру <a class=external href="https://youtu.be/jOhQf-V-3Fk" target="_blank" hidefocus="true">музыку</a><div style="display: inline-block; margin-right:1px;"></div> из "Код доступа: РАЙ", "Паркан: Хроника Империи", "Тайна третьей планеты".
+<table style="margin-top:10px; margin-bottom:10px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=22px></td>
+<td>Внимание! Трек "Sky_Town_5" может быть <span class="beige">с авторским правом</span>.<br>
+Будьте осмотрительны, включая его на стримах или размещая в видеороликах.</td>
+</tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr2arcadebg class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">SR2ArcadeBG</a></b> &gt; <a class=external href="https://youtu.be/S0teeVSfreE" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr2arcadebg" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет фоны в аркадных боях на оригинальные версии из "КР2: Доминаторы. Перезагрузка".<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_sr2arcadebg1.jpg">
+		<img src="img/universe_sr2arcadebg2.jpg">
+		<img src="img/universe_sr2arcadebg3.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr2dominators class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">SR2Dominators</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr2dominators" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Приближает "КР:HD" к состоянию "КР2: Доминаторы" настолько точно, насколько это только возможно в модах:<br><br>
+- Отключаются все новые механики, включая пиратскую фракцию и новый сюжет.<br>
+- Возвращаются старые особенности артефактов и микромодулей, отключаются все акрины.<br>
+- Отключаются все новые правительственные задания, квесты и планетарные битвы, добавленные в "КР2: Доминаторы. Перезагрузка" и "КР:HD".<br>
+- Возвращаются почти все графические интерфейсные элементы из оригинальной версии игры (урезания возможностей управления трюмом, поиском, а также отключения корабельных комплектаций данный мод <span class="beige">не</span> производит).<br> 
+- Возвращается старый баланс и читы в планетарных боях.<br><br>
+Все тонкие настройки при этом выставляются автоматически при старте игровой партии (соответственно особенностям оригинальной версии), поэтому выбрать их вручную вы не сможете.<br>
+Для наиболее правильной работы мода, отключите все активные модификации, после чего подключите только этот мод. Все необходимые связанные моды будут выбраны автоматически.<br><br>
+<table style="margin-top:7px; margin-bottom:10px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=20px></td>
+<td>Нормальная работоспособность всех прочих не связанных модов при подключении SR2Dominators <span class="beige">не гарантируется</span>.</td>
+</tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr2dominatorsbalance class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">SR2DominatorsBalance</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr2dominatorsbalance" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Возвращает характеристики всего оборудования, оружия, ММ и серий корпусов из оригинальной версии игры "Космические рейнджеры 2: Доминаторы".<br><br>
+Также он убирает новые ММ и отключает акрины, которые были добавлены в "КР2: Доминаторы. Перезагрузка" и "КР:HD".<br><br>
+Кроме того, данный мод полностью отключает механику "восприимчивости" у всех корпусов. С ним все корабли будут получать <span class="beige">100%</span> урона в любых ситуациях.<br><br>
+Обратите внимание, что данный мод распространяется только на оригинальные игровые элементы, и никак не затронет оборудование, ММ и прочие нововведения из других подключённых модов. Также данный мод не сможет отключить выдачу различных акринов из пиратской сюжетной ветки "КР:HD", для этого необходимо использовать мод <a href=universe_tweaks.htm#blockpirates hidefocus="true">BlockPirates</a>, который отключает всю пиратскую ветку целиком.<br>
+<br>
+<div class="tab-container" id="sr2dbalancetables">
+	<div>
+		<div class="tab-button active" onclick="showTab('armor', event, 'sr2dbalancetables')">Броня</div>
+		<div class="tab-button" onclick="showTab('equipment', event, 'sr2dbalancetables')">Оборудование</div>
+		<div class="tab-button" onclick="showTab('weapons', event, 'sr2dbalancetables')">Оружие</div>
+	</div>
+	<div id="armor" class="tab tab-content" style="display: block;">
+	<table class="balance" cellspacing=0 cellpadding=0>
+    <tr>
+        <th></th>
+        <th></th>
+        <th><span class="nametop">КР2: Доминаторы<br>и "Перезагрузка"</span></th>
+        <th><span class="nametop">КР HD</span></th>
+    </tr>
+    <tr>
+        <td rowspan=9>Стандартные<br>корпуса</td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>1</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td><span class="greenbeige">3</span></td>
+        <td>2</td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td><span class="greenbeige">5</span></td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td><span class="greenbeige">7</span></td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td><span class="greenbeige">9</span></td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td><span class="greenbeige">11</span></td>
+        <td>6</td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td><span class="greenbeige">13</span></td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td><span class="greenbeige">15</span></td>
+        <td>8</td>
+    </tr>
+	</table>
+	</div>
+	
+	<div id="equipment" class="tab tab-content">
+	<table class="balance" cellspacing=0 cellpadding=0>
+    <tr>
+        <th><span class="nametop">Оборудование</span></th>
+        <th></th>
+        <th><span class="nametop">КР2: Доминаторы<br>и "Перезагрузка"</span></th>
+        <th><span class="nametop">КР HD</span></th>
+    </tr>
+    <tr>
+        <td rowspan=9>Генераторы<br>защитного<br>поля</td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>5%</td>
+        <td><span class="greenbeige">10%</span></td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>10%</td>
+        <td><span class="greenbeige">13%</span></td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>15%</td>
+        <td><span class="greenbeige">16%</span></td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td><span class="greenbeige">20%</span></td>
+        <td>19%</td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td><span class="greenbeige">25%</span></td>
+        <td>22%</td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td><span class="greenbeige">30%</span></td>
+        <td>25%</td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td><span class="greenbeige">35%</span></td>
+        <td>28%</td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td><span class="greenbeige">40%</span></td>
+        <td>31%</td>
+    </tr>
+    <tr>
+        <td colspan=4 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=9>Радары</td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>1200</td>
+        <td>1200</td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td><span class="greenbeige">1500</span></td>
+        <td>1400</td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td><span class="greenbeige">1800</span></td>
+        <td>1600</td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td><span class="greenbeige">2400</span></td>
+        <td>1800</td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td><span class="greenbeige">2700</span></td>
+        <td>2100</td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td><span class="greenbeige">3100</span></td>
+        <td>2400</td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td><span class="greenbeige">3500</span></td>
+        <td>2700</td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td><span class="greenbeige">4000</span></td>
+        <td>3000</td>
+    </tr>
+    <tr>
+        <td colspan=4 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=8>Дроиды</td>
+        <td>[A]</td>
+        <td>5</td>
+        <td><span class="greenbeige">10</span></td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>10</td>
+        <td><span class="greenbeige">15</span></td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>15</td>
+        <td><span class="greenbeige">20</span></td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td>20</td>
+        <td><span class="greenbeige">25</span></td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td>30</td>
+        <td>30</td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td>40</td>
+        <td>40</td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td>50</td>
+        <td>50</td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td>60</td>
+        <td>60</td>
+    </tr>
+    <tr>
+        <td colspan=4 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=8>Двигатели</td>
+        <td>[A]</td>
+        <td>400/17</td>
+        <td>400/17</td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>450/19</td>
+        <td>450/19</td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>500/21</td>
+        <td>500/21</td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td>600/25</td>
+        <td>600/25</td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td>700/29</td>
+        <td>700/29</td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td>800/33</td>
+        <td>800/33</td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td>900/37</td>
+        <td>900/37</td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td>1000/41</td>
+        <td>1000/41</td>
+    </tr>
+    <tr>
+        <td colspan=4 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=8>Сканеры</td>
+        <td>[A]</td>
+        <td>6%</td>
+        <td><span class="greenbeige">11%</span></td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>11%</td>
+        <td><span class="greenbeige">14%</span></td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>16%</td>
+        <td><span class="greenbeige">17%</span></td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td><span class="greenbeige">21%</span></td>
+        <td>20%</td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td><span class="greenbeige">26%</span></td>
+        <td>23%</td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td><span class="greenbeige">31%</span></td>
+        <td>26%</td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td><span class="greenbeige">36%</span></td>
+        <td>29%</td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td><span class="greenbeige">41%</span></td>
+        <td>32%</td>
+    </tr>
+    <tr>
+        <td colspan=4 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=8>Захваты</td>
+        <td>[A]</td>
+        <td>40/100</td>
+        <td>40/100</td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>50/110</td>
+        <td>50/110</td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>60/120</td>
+        <td>60/120</td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td>80/130</td>
+        <td>80/130</td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td>90/140</td>
+        <td>90/140</td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td>100/150</td>
+        <td>100/150</td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td>150/175</td>
+        <td>150/175</td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td>500/200</td>
+        <td>500/200</td>
+    </tr>
+	</table>
+	</div>
+	
+	<div id="weapons" class="tab tab-content">
+	<table class="balance" cellspacing=0 cellpadding=0>
+    <tr>
+        <th></th>
+        <th colspan=4><span class="nametop">КР2: Доминаторы<br>и "Перезагрузка"</span></th>
+        <th colspan=3><span class="nametop">КР HD</span></th>
+    </tr>
+    <tr>
+        <td rowspan=9>Пром.<br>лазер</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>10-15</td>
+        <td>270</td>
+        <td></td>
+        <td>10-15</td>
+        <td>270</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>11-16</td>
+        <td>285</td>
+        <td></td>
+        <td>11-16</td>
+        <td>285</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>12-17</td>
+        <td>285</td>
+        <td></td>
+        <td><span class="greenbeige">12-18</span></td>
+        <td>285</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td>12-18</td>
+        <td>300</td>
+        <td></td>
+        <td><span class="greenbeige">13-20</span></td>
+        <td>300</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td>14-21</td>
+        <td>300</td>
+        <td></td>
+        <td>14-21</td>
+        <td>300</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td>16-24</td>
+        <td>315</td>
+        <td></td>
+        <td>16-24</td>
+        <td>315</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td>19-28</td>
+        <td>315</td>
+        <td></td>
+        <td>19-28</td>
+        <td>315</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td>23-34</td>
+        <td>330</td>
+        <td></td>
+        <td>23-34</td>
+        <td>330</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan=8 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=9>Осколочное<br>орудие</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>15-25</td>
+        <td>216</td>
+        <td></td>
+        <td>15-25</td>
+        <td>216</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>18-30</td>
+        <td>228</td>
+        <td></td>
+        <td>18-30</td>
+        <td>228</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>21-35</td>
+        <td>228</td>
+        <td></td>
+        <td>21-35</td>
+        <td>228</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td>24-40</td>
+        <td>240</td>
+        <td></td>
+        <td>24-40</td>
+        <td>240</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td>27-45</td>
+        <td>240</td>
+        <td></td>
+        <td>27-45</td>
+        <td>240</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td>30-50</td>
+        <td>252</td>
+        <td></td>
+        <td>30-50</td>
+        <td>252</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td>33-55</td>
+        <td>252</td>
+        <td></td>
+        <td>33-55</td>
+        <td>252</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td>36-60</td>
+        <td>264</td>
+        <td></td>
+        <td>36-60</td>
+        <td>264</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan=8 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=9>Лезка</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>8-24</td>
+        <td>315</td>
+        <td></td>
+        <td>8-24</td>
+        <td>315</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>9-26</td>
+        <td>332</td>
+        <td></td>
+        <td>9-26</td>
+        <td>332</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>9-28</td>
+        <td>332</td>
+        <td></td>
+        <td>9-28</td>
+        <td>332</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td>10-29</td>
+        <td>350</td>
+        <td></td>
+        <td>10-29</td>
+        <td>350</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td>10-30</td>
+        <td>350</td>
+        <td></td>
+        <td>10-30</td>
+        <td>350</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td>10-31</td>
+        <td>367</td>
+        <td></td>
+        <td>10-31</td>
+        <td>367</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td>12-36</td>
+        <td>367</td>
+        <td></td>
+        <td>12-36</td>
+        <td>367</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td>16-48</td>
+        <td>385</td>
+        <td></td>
+        <td>16-48</td>
+        <td>385</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan=8 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=10>Третон</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>5-10</td>
+        <td>342</td>
+        <td></td>
+        <td>5-10</td>
+        <td>342</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>6-11</td>
+        <td>361</td>
+        <td></td>
+        <td>6-11</td>
+        <td>361</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>6-12</td>
+        <td>361</td>
+        <td></td>
+        <td>6-12</td>
+        <td>361</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td>6-12</td>
+        <td>380</td>
+        <td></td>
+        <td>6-12</td>
+        <td>380</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td>6-12</td>
+        <td>380</td>
+        <td></td>
+        <td>6-12</td>
+        <td>380</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td>6-13</td>
+        <td>399</td>
+        <td></td>
+        <td>6-13</td>
+        <td>399</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td>7-14</td>
+        <td>399</td>
+        <td></td>
+        <td>7-14</td>
+        <td>399</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td>8-15</td>
+        <td>418</td>
+        <td></td>
+        <td>8-15</td>
+        <td>418</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan=4 style="text-align:center;">Нет эффекта<br>вампиризма</td>
+        <td colspan=3 style="text-align:center;"><span class="greenbeige">Есть эффект<br>вампиризма</span></td>
+    </tr>
+    <tr>
+        <td colspan=8 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=9>Ракетомет</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td>Боезап.</td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td>Боезап.</td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>3x(10-12)</td>
+        <td>1000</td>
+        <td>30</td>
+        <td>3x(10-12)</td>
+        <td>1000</td>
+        <td>30</td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>3x(12-14)</td>
+        <td></td>
+        <td>35</td>
+        <td>3x(12-14)</td>
+        <td></td>
+        <td>35</td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td><span class="greenbeige">3x(14-17)</span></td>
+        <td></td>
+        <td>40</td>
+        <td>3x(13-16)</td>
+        <td></td>
+        <td>40</td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td><span class="greenbeige">3x(16-19)</span></td>
+        <td></td>
+        <td>45</td>
+        <td>3x(14-17)</td>
+        <td></td>
+        <td>45</td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td><span class="greenbeige">3x(18-22)</span></td>
+        <td></td>
+        <td>50</td>
+        <td>3x(16-19)</td>
+        <td></td>
+        <td>50</td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td><span class="greenbeige">3x(21-25)</span></td>
+        <td></td>
+        <td>55</td>
+        <td>3x(18-21)</td>
+        <td></td>
+        <td>55</td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td><span class="greenbeige">3x(25-30)</span></td>
+        <td></td>
+        <td>60</td>
+        <td>3x(19-23)</td>
+        <td></td>
+        <td>60</td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td><span class="greenbeige">3x(30-36)</span></td>
+        <td></td>
+        <td>65</td>
+        <td>3x(20-25)</td>
+        <td></td>
+        <td>65</td>
+    </tr>
+    <tr>
+        <td colspan=8 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=9>Потоковый<br>бластер</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>10-40</td>
+        <td>306</td>
+        <td></td>
+        <td>10-40</td>
+        <td>306</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>11-44</td>
+        <td>323</td>
+        <td></td>
+        <td>11-44</td>
+        <td>323</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>12-46</td>
+        <td>323</td>
+        <td></td>
+        <td>12-46</td>
+        <td>323</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td>12-48</td>
+        <td>340</td>
+        <td></td>
+        <td>12-48</td>
+        <td>340</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td>12-50</td>
+        <td>340</td>
+        <td></td>
+        <td>12-50</td>
+        <td>340</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td>13-52</td>
+        <td>357</td>
+        <td></td>
+        <td>13-52</td>
+        <td>357</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td>15-60</td>
+        <td>357</td>
+        <td></td>
+        <td>15-60</td>
+        <td>357</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td>17-68</td>
+        <td>374</td>
+        <td></td>
+        <td>17-68</td>
+        <td>374</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan=8 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=10>Волновой<br>фазер</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>20-30</td>
+        <td>216</td>
+        <td></td>
+        <td>20-30</td>
+        <td>216</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>22-33</td>
+        <td>228</td>
+        <td></td>
+        <td>22-33</td>
+        <td>228</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>23-34</td>
+        <td>228</td>
+        <td></td>
+        <td>23-34</td>
+        <td>228</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td>24-36</td>
+        <td>240</td>
+        <td></td>
+        <td>24-36</td>
+        <td>240</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td>25-38</td>
+        <td>240</td>
+        <td></td>
+        <td>25-38</td>
+        <td>240</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td>26-39</td>
+        <td>252</td>
+        <td></td>
+        <td>26-39</td>
+        <td>252</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td>30-45</td>
+        <td>252</td>
+        <td></td>
+        <td>30-45</td>
+        <td>252</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td>36-54</td>
+        <td>264</td>
+        <td></td>
+        <td>36-54</td>
+        <td>264</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan=4 style="text-align:center;">Нет урона 150%<br>в 1 цель</td>
+        <td colspan=3 style="text-align:center;"><span class="greenbeige">Урон 150% если<br>цель одна</span></td>
+    </tr>
+    <tr>
+        <td colspan=8 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=9>Электронный<br>резак</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>5-35</td>
+        <td>297</td>
+        <td></td>
+        <td>5-35</td>
+        <td>297</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>6-38</td>
+        <td>314</td>
+        <td></td>
+        <td>6-38</td>
+        <td>314</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>6-42</td>
+        <td>314</td>
+        <td></td>
+        <td>6-42</td>
+        <td>314</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td>6-46</td>
+        <td>330</td>
+        <td></td>
+        <td>6-46</td>
+        <td>330</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td>7-49</td>
+        <td>330</td>
+        <td></td>
+        <td>7-49</td>
+        <td>330</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td>8-52</td>
+        <td>346</td>
+        <td></td>
+        <td>8-52</td>
+        <td>346</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td>8-56</td>
+        <td>346</td>
+        <td></td>
+        <td>8-56</td>
+        <td>346</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td>8-60</td>
+        <td>363</td>
+        <td></td>
+        <td>8-60</td>
+        <td>363</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan=8 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=9>Мультирезонатор</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>20-45</td>
+        <td>270</td>
+        <td></td>
+        <td>20-45</td>
+        <td>270</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>22-50</td>
+        <td>285</td>
+        <td></td>
+        <td>22-50</td>
+        <td>285</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>23-52</td>
+        <td>285</td>
+        <td></td>
+        <td>23-52</td>
+        <td>285</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td>24-54</td>
+        <td>300</td>
+        <td></td>
+        <td>24-54</td>
+        <td>300</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td>25-56</td>
+        <td>300</td>
+        <td></td>
+        <td>25-56</td>
+        <td>300</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td>26-58</td>
+        <td>315</td>
+        <td></td>
+        <td>26-58</td>
+        <td>315</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td>27-61</td>
+        <td>315</td>
+        <td></td>
+        <td>27-61</td>
+        <td>315</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td>28-63</td>
+        <td>330</td>
+        <td></td>
+        <td>28-63</td>
+        <td>330</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan=8 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=9>Атомный<br>визион</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>30-45</td>
+        <td>288</td>
+        <td></td>
+        <td>30-45</td>
+        <td>288</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>33-50</td>
+        <td>304</td>
+        <td></td>
+        <td>33-50</td>
+        <td>304</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>34-52</td>
+        <td>304</td>
+        <td></td>
+        <td>34-52</td>
+        <td>304</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td>36-54</td>
+        <td>320</td>
+        <td></td>
+        <td>36-54</td>
+        <td>320</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td>38-56</td>
+        <td>320</td>
+        <td></td>
+        <td>38-56</td>
+        <td>320</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td>39-58</td>
+        <td>336</td>
+        <td></td>
+        <td>39-58</td>
+        <td>336</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td>40-61</td>
+        <td>336</td>
+        <td></td>
+        <td>40-61</td>
+        <td>336</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td>42-63</td>
+        <td>352</td>
+        <td></td>
+        <td>42-63</td>
+        <td>352</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan=8 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=9>Дезинтегратор</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>25-50</td>
+        <td>342</td>
+        <td></td>
+        <td>25-50</td>
+        <td>342</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>28-55</td>
+        <td>361</td>
+        <td></td>
+        <td>28-55</td>
+        <td>361</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>29-58</td>
+        <td>361</td>
+        <td></td>
+        <td>29-58</td>
+        <td>361</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td>30-60</td>
+        <td>380</td>
+        <td></td>
+        <td>30-60</td>
+        <td>380</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td>31-62</td>
+        <td>380</td>
+        <td></td>
+        <td>31-62</td>
+        <td>380</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td>32-65</td>
+        <td>399</td>
+        <td></td>
+        <td>32-65</td>
+        <td>399</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td><span class="greenbeige">34-68</span></td>
+        <td>399</td>
+        <td></td>
+        <td>34-67</td>
+        <td>399</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td>35-70</td>
+        <td>418</td>
+        <td></td>
+        <td>35-70</td>
+        <td>418</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan=8 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=10>Турбогравир</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>40-60</td>
+        <td>288</td>
+        <td></td>
+        <td>40-60</td>
+        <td>288</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>44-66</td>
+        <td>304</td>
+        <td></td>
+        <td>44-66</td>
+        <td>304</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>46-69</td>
+        <td>304</td>
+        <td></td>
+        <td>46-69</td>
+        <td>304</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td>48-72</td>
+        <td>320</td>
+        <td></td>
+        <td>48-72</td>
+        <td>320</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td>50-75</td>
+        <td>320</td>
+        <td></td>
+        <td>50-75</td>
+        <td>320</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td>52-78</td>
+        <td>336</td>
+        <td></td>
+        <td>52-78</td>
+        <td>336</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td>54-81</td>
+        <td>336</td>
+        <td></td>
+        <td>54-81</td>
+        <td>336</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td>56-84</td>
+        <td>352</td>
+        <td></td>
+        <td>56-84</td>
+        <td>352</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan=4 style="text-align:center;">Не может вызвать<br>цепную реакцию</td>
+        <td colspan=3 style="text-align:center;"><span class="greenbeige">Может вызвать<br>цепную реакцию</span></td>
+    </tr>
+    <tr>
+        <td colspan=8 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=10>ИМХО-9000</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>20-30</td>
+        <td>270</td>
+        <td></td>
+        <td>20-30</td>
+        <td>270</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>22-33</td>
+        <td>285</td>
+        <td></td>
+        <td>22-33</td>
+        <td>285</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>25-38</td>
+        <td>285</td>
+        <td></td>
+        <td>25-38</td>
+        <td>285</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td>28-42</td>
+        <td>300</td>
+        <td></td>
+        <td>28-42</td>
+        <td>300</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td>36-54</td>
+        <td>300</td>
+        <td></td>
+        <td>36-54</td>
+        <td>300</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td>44-66</td>
+        <td>315</td>
+        <td></td>
+        <td>44-66</td>
+        <td>315</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td>52-78</td>
+        <td>315</td>
+        <td></td>
+        <td>52-78</td>
+        <td>315</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td>60-90</td>
+        <td>330</td>
+        <td></td>
+        <td>60-90</td>
+        <td>330</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan=4 style="text-align:center;"><span class="greenbeige">Ломает оборуд.<br>цели как обычно</span></td>
+        <td colspan=3 style="text-align:center;">Сильнее ломает<br>оборудование цели</td>
+    </tr>
+    <tr>
+        <td colspan=8 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=9>Вертикс</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>18-40</td>
+        <td>297</td>
+        <td></td>
+        <td>18-40</td>
+        <td>297</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>20-44</td>
+        <td>314</td>
+        <td></td>
+        <td>20-44</td>
+        <td>314</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>22-50</td>
+        <td>314</td>
+        <td></td>
+        <td>22-50</td>
+        <td>314</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td>25-56</td>
+        <td>330</td>
+        <td></td>
+        <td>25-56</td>
+        <td>330</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td>32-72</td>
+        <td>330</td>
+        <td></td>
+        <td>32-72</td>
+        <td>330</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td>40-88</td>
+        <td>346</td>
+        <td></td>
+        <td>40-88</td>
+        <td>346</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td>47-104</td>
+        <td>346</td>
+        <td></td>
+        <td>47-104</td>
+        <td>346</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td>54-120</td>
+        <td>363</td>
+        <td></td>
+        <td>54-120</td>
+        <td>363</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan=8 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=10>Торпедный<br>аппарат</td>
+        <td></td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td>Боезап.</td>
+        <td>Урон</td>
+        <td>Дальн.</td>
+        <td>Боезап.</td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>25-30</td>
+        <td>1200</td>
+        <td>30</td>
+        <td>25-30</td>
+        <td>1200</td>
+        <td>30</td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>28-33</td>
+        <td></td>
+        <td>35</td>
+        <td><span class="greenbeige">30-36</span></td>
+        <td></td>
+        <td>35</td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>31-38</td>
+        <td></td>
+        <td>40</td>
+        <td><span class="greenbeige">35-42</span></td>
+        <td></td>
+        <td>40</td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td>35-42</td>
+        <td></td>
+        <td>45</td>
+        <td><span class="greenbeige">42-51</span></td>
+        <td></td>
+        <td>45</td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td>45-54</td>
+        <td></td>
+        <td>50</td>
+        <td><span class="greenbeige">50-60</span></td>
+        <td></td>
+        <td>50</td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td>55-66</td>
+        <td></td>
+        <td>55</td>
+        <td><span class="greenbeige">60-72</span></td>
+        <td></td>
+        <td>55</td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td>65-78</td>
+        <td></td>
+        <td>60</td>
+        <td><span class="greenbeige">70-84</span></td>
+        <td></td>
+        <td>60</td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td>75-90</td>
+        <td></td>
+        <td>65</td>
+        <td><span class="greenbeige">80-96</span></td>
+        <td></td>
+        <td>65</td>
+    </tr>
+    <tr>
+        <td colspan=4 style="text-align:center;">Торпеды сталкиваются с<br>контейнерами в космосе</td>
+        <td colspan=3 style="text-align:center;"><span class="greenbeige">Торпеды не сталкиваются с<br>контейнерами в космосе</span></td>
+    </tr>
+	</table>
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr2dominatorsmenu class="tooltip-right" data-tooltip="Авторы:&nbsp;Klaxons,&nbsp;PurMurTail,&nbsp;LEOPARD,&nbsp;Fairan">SR2DominatorsMenu</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr2dominatorsmenu" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Меняет вид главного меню игры, делая его максимально похожим на меню из оригинальной версии 2004 года - "Космические рейнджеры 2: Доминаторы".<br>
+Бонусом, кнопка "Достижения" в центре игрового меню теперь также имеет оригинальный вид (из тех времён, когда она ещё не являлась кнопкой).<br><br>
+Поддерживаются разрешения 1024x768-1920x1200. Для работы на разрешении 2K см. мод <a href=fairansvision.htm#fairansr2dominatorsmenu hidefocus="true">FairanSR2DominatorsMenu</a><br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_sr2dominatorsmenu1.jpg">
+		<img src="img/universe_sr2rebootmenu2.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr2gameoverbg class="tooltip-right" data-tooltip="Автор:&nbsp;Purmurtail">SR2GameOverBG</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr2gameoverbg" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Изменяет фон экрана провала игры, делая его более похожим на версию из "Космические рейнджеры 2: Доминаторы".<br><br>
+<div align="center"><br>
+<img src="img/universe_sr2gameoverbg.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr2introbg class="tooltip-right" data-tooltip="Автор:&nbsp;Fairan">SR2IntroBG</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr2introbg" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Изменяет фон экрана генерации новой игры, делая его более похожим на версию из "Космические рейнджеры 2: Доминаторы".<br>
+<br>
+<div align="center"><br>
+<img src="img/universe_sr2introbg.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr2intromovie class="tooltip-right" data-tooltip="Авторы:&nbsp;Elemental&nbsp;Games,&nbsp;Cubium">SR2IntroMovie</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr2intromovie" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Возвращает <a class=external href="https://youtu.be/IMx6DUZLgyg" target="_blank" hidefocus="true">вступительный ролик</a> из "Космические рейнджеры 2: Доминаторы".<br>
+Ролик проигрывается при каждом старте игры. Для того, чтобы он работал, необходимо выставить в настройках игры -> Графика -> Проигрывать заставки -> Да.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr2musiclist class="tooltip-right" data-tooltip="Автор:&nbsp;noname">SR2MusicList</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr2musiclist" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Возвращает в игру музыкальные плейлисты из "КР2: Доминаторы. Перезагрузка" (в том числе песню "Мы улетим" Ксении Ларионовой). Новой музыки не добавляет.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr2reboot class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">SR2Reboot</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr2reboot" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Превращает игру в "КР2: Доминаторы. Перезагрузка" (настолько точно, насколько это только возможно в модах).<br><br>
+Отключаются все новые механики, включая пиратскую фракцию и новый сюжет. Возвращаются старые особенности артефактов, микромодулей и акринов.<br>
+Отключаются все новые правительственные задания, квесты и планетарные битвы, добавленные в "КР:HD".<br>
+Возвращаются почти все графические интерфейсные элементы из "Перезагрузки".<br><br>
+Возвращается старый баланс и читы в планетарных боях.<br>
+Все тонкие настройки при этом выставляются автоматически при старте игровой партии (соответственно особенностям "Перезагрузки"), поэтому выбрать их вручную вы не сможете.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr2rebootbalance class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">SR2RebootBalance</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr2rebootbalance" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Возвращает <a href=#sr2dominatorsbalance hidefocus="true">характеристики</a> оборудования, ММ, акринов и серий корпусов из "КР2: Доминаторы. Перезагрузка".<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr2rebootmenu class="tooltip-right" data-tooltip="Авторы:&nbsp;Klaxons,&nbsp;PurMurTail">SR2RebootMenu</a></b> &gt; <a class=external href="https://youtu.be/dapWr-dzAdo" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr2rebootmenu" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Возвращает главное меню из "КР2: Доминаторы. Перезагрузка". Ускоряет запуск игры в 3 раза.<br>
+Бонусом, кнопка "Достижения" в центре игрового меню теперь также имеет оригинальный вид (из тех времён, когда она ещё не являлась кнопкой).<br>
+Поддерживаются разрешения 1024x768-1920x1200. Для работы на разрешении 2K см. мод <a href=fairansvision.htm#fairansr2rebootmenu hidefocus="true">Fairan SR2RebootMenu</a><br><br>
+Чтобы меню корректно отображалось на разрешениях с высотой более 1080 пикселей (формат 16:10), необходимо вручную переименовать два файла в папке мода: "Main (for Nx1200 resolutions).dat" в "Main.dat" и "2bg (for Nx1200 resolutions).png" в "2bg.png" соответственно.<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_sr2rebootmenu1.jpg">
+		<img src="img/universe_sr2rebootmenu2.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr2rebootquestsoff class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">SR2RebootQuestsOff</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr2rebootquestsoff" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Отключает возможность получения всех "новых" квестов, добавленных в игру аддоном "КР2: Доминаторы. Перезагрузка".<br>
+Может быть интересен для игроков, желающих максимально приблизиться к оригинальному геймплею "Космические рейнджеры 2: Доминаторы".<br><br>
+Краткий перечень отключаемых модом квестов:<br><br>
+- 17 заданий на доставку<br>
+- 17 заданий на уничтожение корабля<br>
+- 14 заданий на охрану корабля<br>
+- 13 заданий на охрану системы<br>
+- 21 текстовый квест<br>
+- 27 планетарных битв.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=utilityfunctionspack class="tooltip-right" data-tooltip="Авторы:&nbsp;Klaxons,&nbsp;denball">UtilityFunctionsPack</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_utilityfunctionspack" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Библиотека, необходимая для работы некоторых модов.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+</td> <!-- Финальная td -->
+</tr> <!-- Финальный tr -->
+</table> <!-- Финальный table -->
+</body></html> <!-- Конец страницы -->

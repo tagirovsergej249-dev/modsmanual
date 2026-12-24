@@ -1,0 +1,118 @@
+div.param { text-align:center }
+
+table.param, table.param td { border:1px solid rgba(1,66,128,0.5); /* Обводка слева и сверху, создает рельефность */
+}
+
+table.shiprow td { /*Специально таблица без стилей, нужна для кораблей из КР1, чтобы над ними отображались заголовки на фоне "кнопки", так красивее, чем простой заголовок */
+	text-align:center;
+}
+
+table.klissan td { /*Таблица без стилей для клисан, чтобы отступы между кнопками не формировались на малых разрешениях */
+	text-align:center;
+	padding:0px;
+}
+
+table.param { /*На всякий случай */
+	font-family:ms sans serif,sans-serif;
+	font-size:80%;
+	border-style:solid none none solid;
+}
+
+table.param td { /*Настройка основных ячеек таблицы */
+	background-image: linear-gradient(0.5deg,rgba(1,67,125,0.3),rgba(2,12,22,0.5) 3px,rgba(0,0,0,0.3) 30px),linear-gradient(88deg,rgba(1,67,125,1),rgba(15,26,36,1) 3px,rgba(0,0,0,0) 31px);
+    padding:5px 10px 5px; /*Отступ сверху, по бокам, снизу*/
+	border: 1px solid black !important;
+	text-align:center;
+	vertical-align:middle;
+}
+
+table.param td:has(img) { /*если в таблице этого класса есть изображение*/
+    padding-left: 1px;
+    padding-right: 1px;
+}
+
+table.param span.nametop { font-size:90%; color:#CCFFFF; font-weight:normal; text-align:left; margin-top:3px; margin-bottom:7px } /*Шрифт в шапке таблиц */
+table.param span.nameleft { font-size:100%; font-weight:normal; text-align:left; margin-top:3px; margin-bottom:3px } /*Шрифт в левых столбцах таблиц */
+
+img {  left:0px; top:0px; border:none; }
+
+table.micromodule, table.micromodule td { border:1px solid rgba(1,66,128,0.5); /* Только для таблиц микромодулей. Обводка слева и сверху, создает рельефность */
+}
+
+table.micromodule { /*На всякий случай */
+	font-family:ms sans serif,sans-serif;
+	font-size:80%;
+	border-style:solid none none solid;
+}
+
+table.micromodule td { /*Настройка основных ячеек таблицы микромодулей */
+	background-image: linear-gradient(0.5deg,rgba(1,67,125,0.3),rgba(2,12,22,0.5) 3px,rgba(0,0,0,0.3) 30px),linear-gradient(88deg,rgba(1,67,125,1),rgba(15,26,36,1) 3px,rgba(0,0,0,0) 31px);
+    padding:5px 0px 5px; /*Отступ сверху, по бокам, снизу*/
+	border: 1px solid black !important;
+	text-align:center;
+	vertical-align:middle;
+}
+
+table.micromodule span.nametop { font-size:90%; color:#CCFFFF; font-weight:normal; text-align:center; margin-top:3px; margin-bottom:7px } /*Шрифт в шапке таблиц микромодулей */
+
+table.balance, table.balance td { border:1px solid rgba(1,66,128,0.5); /* Для таблиц с минимумом отступа. Обводка слева и сверху, создает рельефность */
+}
+
+table.balance { /*На всякий случай */
+	font-family:ms sans serif,sans-serif;
+	font-size:80%;
+	border-style:solid none none solid;
+}
+
+table.balance td { /*Настройка основных ячеек таблицы микромодулей */
+	background-image: linear-gradient(0.5deg,rgba(1,67,125,0.3),rgba(2,12,22,0.5) 3px,rgba(0,0,0,0.3) 30px),linear-gradient(88deg,rgba(1,67,125,1),rgba(15,26,36,1) 3px,rgba(0,0,0,0) 31px);
+    padding:5px 8px 5px; /*Отступ сверху, по бокам, снизу*/
+	border: 1px solid black !important;
+	text-align:left;
+	vertical-align:middle;
+}
+
+table.balance span.nametop { font-size:90%; color:#CCFFFF; font-weight:normal; text-align:left; margin-top:3px; margin-bottom:7px } /*Шрифт в шапке таблиц микромодулей */
+
+table.hullserie td { /*Настройка основных ячеек таблицы серий корпусов */
+	background-image: linear-gradient(0.5deg,rgba(1,67,125,0.3),rgba(2,12,22,0.5) 3px,rgba(0,0,0,0.3) 30px),linear-gradient(88deg,rgba(1,67,125,1),rgba(15,26,36,1) 3px,rgba(0,0,0,0) 31px);
+    padding:5px 5px 5px; /*Отступ сверху, по бокам, снизу*/
+	border: 1px solid black !important;
+	text-align:left;
+	vertical-align:middle;
+}
+
+table.biomodule, table.biomodule td { border:1px solid rgba(1,66,128,0.5); /* Для таблиц биомодулей. Обводка слева и сверху, создает рельефность */
+}
+
+table.biomodule { /*На всякий случай */
+	font-family:ms sans serif,sans-serif;
+	font-size:80%;
+	border-style:solid none none solid;
+}
+
+table.biomodule td { /*Настройка основных ячеек таблицы биомодулей */
+	background-image: linear-gradient(0.5deg,rgba(1,67,125,0.3),rgba(2,12,22,0.5) 3px,rgba(0,0,0,0.3) 30px),linear-gradient(88deg,rgba(1,67,125,1),rgba(15,26,36,1) 3px,rgba(0,0,0,0) 31px);
+    padding:5px 6px 5px; /*Отступ сверху, по бокам, снизу*/
+	border: 1px solid black !important;
+	text-align:center;
+	vertical-align:middle;
+}
+
+.biomodule tr td:first-child {
+    text-align: left;
+}
+
+table.biomodule span.nametop { font-size:90%; color:#CCFFFF; font-weight:normal; text-align:left; margin-top:3px; margin-bottom:7px } /*Шрифт в шапке таблиц биомодулей */
+
+th { /*"Липучий" заголовок. Задействуется в PBNewMaps, ShuBounty, таблицах микромодулей, корпусов */
+	position: sticky;
+	padding:5px 10px 5px; /*Отступ сверху, по бокам, снизу*/
+	top: 0px;  /* 0px if you don't have a navbar, but something is required */
+	background: black;
+	background-image: linear-gradient(0.5deg,rgba(1,67,125,0.3),rgba(2,12,22,0.5) 3px,rgba(0,0,0,0.3) 30px),linear-gradient(88deg,rgba(1,67,125,1),rgba(15,26,36,1) 3px,rgba(0,0,0,0) 31px);
+	border: 1px solid black !important;
+	text-align:center;
+	vertical-align:middle;
+	font-size:125%;
+}

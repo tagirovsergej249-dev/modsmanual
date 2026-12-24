@@ -1,0 +1,1149 @@
+<html><head>
+<script language="Javascript"><!--
+if (self.name=="menu") {location.href="menu.htm"; parent.cont.location="universe_othermods.htm"}
+//--></script>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<link rel="stylesheet" type="text/css" href="styles.css">
+<link rel="stylesheet" type="text/css" href="table.css">
+<SCRIPT language="Javascript"> 
+<!-- 
+if (document.images) 
+{  
+img1on = new Image ;img1off = new Image; 
+img2on = new Image ;img2off = new Image; 
+ 
+img1on.src = "img/back1.gif";img1off.src = "img/back.gif";
+img2on.src = "img/forward1.gif";img2off.src = "img/forward.gif";
+} 
+function img_act(imgName) { 
+if (document.images) 
+{ imgOn = eval (imgName + "on.src"); 
+document [imgName].src = imgOn; } } 
+function img_inact(imgName) { 
+if (document.images) 
+{ imgOff = eval(imgName + "off.src"); 
+document [imgName].src = imgOff; } } 
+//--> 
+</SCRIPT>
+<style type=text/css><!--
+.b  { color:#d00; text-align:center;}
+.g  { color:#da28cb; text-align:center; }
+.place { color: #FFE4C4 }
+//--></style>
+  <!-- jQuery -->
+  <script src="js/jquery-1.10.2.min.js"></script>
+  
+  <!-- checkbox -->
+  <script src="js/checkbox.js"></script>
+
+  <!-- Fotorama -->
+  <link href="fotorama.css" rel="stylesheet">
+  <script src="js/fotorama.js"></script>
+</head>
+
+<body onselectstart="document.selection.empty()" oncontextmenu="return false" bgcolor="#000000" leftmargin="0" topmargin="0" rightmargin="0" bottommargin="0" marginwidth="0" marginheight="0">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr> 
+<td width="15"> </td>
+<td class="topnav"> 
+<div align="left"><a href="beginning.htm" onClick=parent.delay() hidefocus="true">Справочник</a> &gt; 
+<a href="universe.htm" onClick=parent.delay() hidefocus="true">Universe</a> &gt; Прочие моды 
+</div>
+</td>
+<td class="topnav" width="20">&nbsp;</td>
+<td class="topnav" width="79" valign="top"><a href="universe_revolution.htm" onMouseOver="img_act('img1')" onMouseOut="img_inact('img1')" onClick=parent.delay() hidefocus="true"><img src="img/back.gif" width="79" height="20" name="img1" border="0" alt="Назад"></a></td>
+<td class="topnav" width="79" valign="top"><a href="solyanka.htm" onMouseOver="img_act('img2')" onMouseOut="img_inact('img2')" onClick=parent.delay() hidefocus="true"><img src="img/forward.gif" width="79" height="20" name="img2" alt="Вперед" border="0"></a></td>
+<td class="topnav" width="25">&nbsp;</td>
+</tr>
+</table>
+<br><br> <!-- Конец верхней панели -->
+<table width="95%" border="0" cellspacing="0" cellpadding="0"> <!-- Нет информации, почему тег оставлен открытым, но без него отступа слева и справа не будет. Так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<tr> <!-- Нет информации, почему тег оставлен открытым, влияния на функционал не оказывает. Но так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<td width="5%" valign="top"><img src="img/spacer.gif" width="25" height="1"></td> <!-- Регулируем сдвиг колонок вправо -->
+<td><span class="title2">Прочие моды</span><br><br>
+<button id="exportBtn">Экспорт списка выбранных модов</button><br><!-- Начальная td -->
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td><p class="place"></p></td>
+<td><p class="place"></p></td></tr>
+<tr><td valign="top">
+• <a href=#assistant hidefocus="true">Assistant</a><br>
+• <a href=#sr1abmaps hidefocus="true">SR1ABMaps</a><br>
+• <a href=#sr1bg hidefocus="true">SR1BG</a><br>
+• <a href=#sr1doublestar hidefocus="true">SR1DoubleStar</a><br>
+• <a href=#sr1epidemy hidefocus="true">SR1Epidemy</a><br>
+• <a href=#sr1equipment hidefocus="true">SR1Equipment</a><br>
+• <a href=#sr1faces hidefocus="true">SR1Faces</a><br>
+</td>
+<td valign="top">
+• <a href=#sr1gaals&pirates hidefocus="true">SR1Gaals&Pirates</a><br>
+• <a href=#sr1governmentquests hidefocus="true">SR1GovernmentQuests</a><br>
+• <a href=#sr1malocs&traders hidefocus="true">SR1Malocs&Traders</a><br>
+• <a href=#sr1pelengzond hidefocus="true">SR1PelengZond</a><br>
+• <a href=#sr1redskull hidefocus="true">SR1RedSkull</a><br>
+• <a href=#sr1textquests hidefocus="true">SR1TextQuests</a><br>
+</td></tr>
+</table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9"> <!-- Сепаратор из точек, отделяющий раздел якорей модов от всех прочих ячеек с заголовками и описаниями модов, которые идут ниже -->
+<tr> <!-- Начальный tr НЕ ТРОГАТЬ! -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0"> <!-- Используется как отступ на ячейкой 1, чтобы сепаратор из точек, расположенный на заглавием ячейки 1, не уехал на само заглавие -->
+</table>
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=assistant class="tooltip-right" data-tooltip="Авторы:&nbsp;Huk,&nbsp;Обер,&nbsp;Klaxons">Assistant</a></b> &gt; <a class=external href="https://youtu.be/e_bKKdymi64" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_assistant" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Добавляет в игру ряд удобных кнопок, значительно облегчающих жизнь, но в то же время, никак не влияющих на баланс.<br><br>
+Новые кнопки:<br><br>
+- Позволяет просматривать на центре рейнджеров <span class="beige">основную</span> цепочку готовящихся к выдаче микромодулей, а в космосе - <span class="beige">альтернативную</span> цепочку по конкретному ЦР. При нажатии в космосе или на планете/станции (кроме ЦР) работает как кнопка просмотра цепочек во всех ЦР в галактике либо в определенном ЦР.<br><br>
+<script>
+$(document).on('click','.spoiler-trigger',function(e){e.preventDefault();$(this).toggleClass('active');$(this).parent().find('.spoiler-block').first().slideToggle(300);})
+</script> <!--  код спойлера, можно вставить однократно в любом месте страницы, слишком короткий, чтобы подключать в js //--> 
+<div>
+	<a href="#" class="spoiler-trigger"><span>Что такое "цепочки микромодулей" и как они работают:</span></a>
+	<div class="spoiler-block">
+	Игровая механика предусматривает выдачу ММ строго по списку, однако также она учитывает содержимое корабля игрока. Если на корабле игрока имеется оборудование, в которое можно вставить очередной ММ в цепочке (начиная с нулевого), а также данного ММ на его корабле ещё нет (уже вставленные ММ не в счёт), то к покупке будет предложен именно он.<br>
+	В противном случае игра переходит к следующему ММ в цепочке и повторяет проверку. Никакой "истории покупок" у игры нет, благодаря чему можно бесконечно получать один и тот же ММ в цепочке, просто перекладывая только что купленный ММ на склад (не работает, если включен мод <a href=universe_expansion.htm#exprc hidefocus="true">ExpRC</a>).<br><br>
+	В случае если игрок за раз скупил все ММ в цепочке (либо проверка не обнаружила на его корабле подходящего оборудования и прокрутила цепочку в конец списка), то ему будет до бесконечности предлагаться последний ММ в цепочке (оборудование с уже установленным ММ считается неподходящим).<br><br>
+	Все цепочки ММ для всех станций в галактике обновляются одновременно, раз в 57 дней.<br><br>
+	<span class="beige">Альтернативная</span> цепочка - это такая цепочка, в которой указан список микромодулей 1 уровня с редким шансом появления, вроде "Универса" или "Иикебанита".<br>
+	В отличие от основной цепочки, этот список актуален не все время, а срабатывает только в особые дни. То есть, когда наступит особый день X, то этот самый редкий микромодуль из альтернативной цепочки появится в выдаче и ровно на день заменит собой красный ММ из цепочки основной.<br><br>
+	Всего таких дней X в году бывает примерно 12, но число может отличаться. Дни случайны, это полный рандом, который может меняться от того, что происходит в галактике и от действий игрока в том числе.
+	</div>
+</div>
+<br>
+- В меню корабля (трюм) добавлены 2 кнопки, позволяющие просматривать <span class="greenbeige">статистику</span> игрока (торговый опыт, текущий ГТУ и многое другое) и вызывать всплывающие <span class="greenbeige">окна со всем установленным оборудованием</span> (при этом кнопка показа оборудования работает и в меню просмотра всех кораблей, которые игрок может просканировать).<br><br>
+- Добавлена кнопка <span class="greenbeige">быстрой перемотки времени</span>, доступная игроку на всех планетах и базах (промотка останавливается, если систему атакуют, но не будет прерываться, если пропускать ходы на необитаемой планете). Рекомендуется пропускать на более 2000 дней за раз, во избежание зависания. В космосе перемотка времени через данный мод недоступна. Однако, это возможно в моде <a href=universe_expansion.htm#exppanel hidefocus="true">ExpPanel</a>.<br><br>
+- Добавлена кнопка <span class="greenbeige">поиска оборудования</span> на всех кораблях в галактике по заданным критериям (доступна в космосе).<br><br>
+- Добавлена кнопка <span class="greenbeige">поиска корабля по имени</span>, доступная игроку в космосе (можно найти в том числе и доминаторов).<br><br>
+- Добавлена кнопка <span class="greenbeige">"Режим ассистента"</span>, доступная игроку в космосе (в системном меню при нажатии Esc). При ее активации, в правой части интерфейса появятся кнопки для прокрутки экрана, центровки камеры, и включения/выключения форсажа, позволяющие использовать эти функции без клавиатуры.<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_othermods_assistant1.jpg">
+		<img src="img/universe_othermods_assistant2.jpg">
+		<img src="img/universe_othermods_assistant3.jpg">
+		<img src="img/universe_othermods_assistant4.jpg">
+		<img src="img/universe_othermods_assistant5.jpg">  
+		<img src="img/universe_othermods_assistant6.jpg">
+		<img src="img/universe_othermods_assistant7.jpg"> 		
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr1abmaps class="tooltip-right" data-tooltip="Авторы:&nbsp;Elemental&nbsp;Games,&nbsp;Klisan&nbsp;-&nbsp;57&nbsp;-">SR1ABMaps</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr1abmaps" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет <span class="beige">4</span> карты для аркадного боя из игры "Космические рейнджеры 1":<br><br>
+- "Кегельбан"<br>
+- "Псевдошар"<br>
+- "Синева"<br>
+- "Тор"<br><br>
+На данных картах присутствуют разрушаемые барьеры, преграждающие путь к точке выхода из ЧД (небольшой треугольник в круге). Если пробиться к точке выхода досрочно - ЧД можно покинуть, не уничтожая врагов (но и награды при этом не будет).<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_othermods_sr1abmaps_kegelban.jpg" data-caption="Кегельбан">
+		<img src="img/universe_othermods_sr1abmaps_pseudoshar.jpg" data-caption="Псевдошар">
+		<img src="img/universe_othermods_sr1abmaps_sineva.jpg" data-caption="Синева">
+		<img src="img/universe_othermods_sr1abmaps_tor.jpg" data-caption="Тор"> 
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr1bg class="tooltip-right" data-tooltip="Автор:&nbsp;Elemental&nbsp;Games">SR1BG</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr1bg" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет <span class="beige">6</span> фонов из КР1 для звёздных систем: Арракис, Арц, Вакхар, Велес, Гевер, Капелла.<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_othermods_sr1bg1.jpg">
+		<img src="img/universe_othermods_sr1bg2.jpg">
+		<img src="img/universe_othermods_sr1bg3.jpg">
+		<img src="img/universe_othermods_sr1bg4.jpg">
+		<img src="img/universe_othermods_sr1bg5.jpg">
+		<img src="img/universe_othermods_sr1bg6.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr1doublestar class="tooltip-right" data-tooltip="Автор:&nbsp;Elemental&nbsp;Games">SR1DoubleStar</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr1doublestar" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет двойную звезду из КР1 в системы: Аркабе, Гевер, Мегрез.<br><br>
+<div align="center"> 
+<video loop autoplay muted playsinline style="width: 100%; max-width: 768px;">
+<source src="webm/universe_othermods_sr1doublestar.webm" type="video/webm"/>
+</video>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr1epidemy class="tooltip-right" data-tooltip="Автор:&nbsp;Elemental&nbsp;Games">SR1Epidemy</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr1epidemy" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Игровая ситуация в космосе, где игрок может помочь попавшему в беду лайнеру, на борту которого началась эпидемия.<br>
+Награда - небольшое денежное вознаграждение.<br>
+Условие начала скрипта: первая коалиционная звёздная система, в которую игрок совершит прыжок после ~3302 г.<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"	
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_othermods_sr1epidemy.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr1equipment class="tooltip-right" data-tooltip="Автор:&nbsp;Elemental&nbsp;Games">SR1Equipment</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr1equipment" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет:<br><br>
+- <span class="beige">5</span> корпусов рейнджеров из КР1 (продаются на любых планетах и не имеют особых свойств):<br><br>
+<table class="shiprow" cellpadding=8 style="margin-top:6px; margin-bottom:16px;">
+<tr>
+<td><div class="title-button"><span class="title-blue">Миротворец</span></div></td>
+<td><div class="title-button"><span class="title-blue">Рационалист</span></div></td>
+<td><div class="title-button"><span class="title-blue">Смельчак</span></div></td>
+<td><div class="title-button"><span class="title-blue">Хитрец</span></div></td>
+<td><div class="title-button"><span class="title-blue">Воитель</span></div></td>
+</tr>
+<tr>
+<td><video loop autoplay muted playsinline style="width: 100%; max-width: 96px;"> <!-- При webm, помещенных в ячейки таблиц, обязательно следует указать свойства ширины (иначе ломается скалирование при уменьшении/увеличении размеров окна). -->
+<source src="webm/universe_othermods_sr1equipment_hull_gaal.webm" type="video/webm"/>
+</video></td>
+<td><video loop autoplay muted playsinline style="width: 100%; max-width: 96px;">
+<source src="webm/universe_othermods_sr1equipment_hull_fei.webm" type="video/webm"/>
+</video></td>
+<td><video loop autoplay muted playsinline style="width: 100%; max-width: 96px;">
+<source src="webm/universe_othermods_sr1equipment_hull_people.webm" type="video/webm"/>
+</video></td>
+<td><video loop autoplay muted playsinline style="width: 100%; max-width: 96px;">
+<source src="webm/universe_othermods_sr1equipment_hull_peleng.webm" type="video/webm"/>
+</video></td>
+<td><video loop autoplay muted playsinline style="width: 100%; max-width: 96px;">
+<source src="webm/universe_othermods_sr1equipment_hull_maloc.webm" type="video/webm"/>
+</video></td>
+</tr>
+</table>
+<br>
+- Всю линейку оборудования из КР1 (по уровням, продается на всех планетах):<br><br><br>
+<span class="title-blue">Ремастивный двигатель I-VIII</span><br><br>
+<div class="div-video" div align="left"> <!-- Объявлен класс в css, чтобы отдельные блоки с видео не переносились при уменьшении окна браузера -->
+<video loop autoplay muted playsinline>
+<source src="webm/universe_shumm_microgenic_engine.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_engine_B.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_engine_С.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_engine_D.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_engine_E.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_engine_F.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_engine_G.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_engine_H.webm" type="video/webm"/>
+</video>
+</div><br>
+Обычный двигатель. Аналогичен коалиционным [A]-[H], никаких бонусов не имеет.
+<br><br><br>
+<span class="title-blue">Ремастивный топливный бак I-VIII</span><br><br>
+<div class="div-video" div align="left"> <!-- Объявлен класс в css, чтобы отдельные блоки с видео не переносились при уменьшении окна браузера -->
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_fueltank_A.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_fueltank_B.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_fueltank_C.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_fueltank_D.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_fueltank_E.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_fueltank_F.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_fueltank_G.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_fueltank_H.webm" type="video/webm"/>
+</video>
+</div><br>
+Обычный топливный бак. Аналогичен коалиционным [A]-[H], никаких бонусов не имеет.
+<br><br><br>
+<span class="title-blue">Ремастивный дроид I-VIII</span><br><br>
+<div class="div-video" div align="left"> <!-- Объявлен класс в css, чтобы отдельные блоки с видео не переносились при уменьшении окна браузера -->
+<video loop autoplay muted playsinline>
+<source src="webm/universe_shumm_pneumatic_droid.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_droid_B.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_droid_C.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_droid_D.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_droid_E.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_droid_F.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_droid_G.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_droid_H.webm" type="video/webm"/>
+</video>
+</div><br>
+Обычный дроид. Аналогичен коалиционным [A]-[H], никаких бонусов не имеет.
+<br><br><br>
+<span class="title-blue">Ремастивный захват I-VIII</span><br><br>
+<div class="div-video" div align="left"> <!-- Объявлен класс в css, чтобы отдельные блоки с видео не переносились при уменьшении окна браузера -->
+<video loop autoplay muted playsinline>
+<source src="webm/universe_shumm_microgenic_hook.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_cargohook_B.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_cargohook_C.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_cargohook_D.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_cargohook_E.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_cargohook_F.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_cargohook_G.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_cargohook_H.webm" type="video/webm"/>
+</video>
+</div><br>
+Обычный захват. Аналогичен коалиционным [A]-[H], никаких бонусов не имеет.
+<br><br><br>
+<span class="title-blue">Ремастивный генератор защиты I-VIII</span><br><br>
+<div class="div-video" div align="left"> <!-- Объявлен класс в css, чтобы отдельные блоки с видео не переносились при уменьшении окна браузера -->
+<video loop autoplay muted playsinline>
+<source src="webm/universe_shumm_microgenic_defgen.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_defgen_B.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_defgen_C.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_defgen_D.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_defgen_E.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_defgen_F.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_defgen_G.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_defgen_H.webm" type="video/webm"/>
+</video>
+</div><br>
+Обычный генератор защитного поля. Аналогичен коалиционным [A]-[H], никаких бонусов не имеет.
+<br><br><br>
+<span class="title-blue">Ремастивный сканер I-VIII</span><br><br>
+<div class="div-video" div align="left"> <!-- Объявлен класс в css, чтобы отдельные блоки с видео не переносились при уменьшении окна браузера -->
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_scaner_A.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_shumm_microgenic_scaner.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_scaner_C.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_scaner_D.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_scaner_E.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_scaner_F.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_scaner_G.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_scaner_H.webm" type="video/webm"/>
+</video>
+</div><br>
+Обычный сканер. Аналогичен коалиционным [A]-[H], никаких бонусов не имеет.
+<br><br><br>
+<span class="title-blue">Ремастивный радар I-VIII</span><br><br>
+<div class="div-video" div align="left"> <!-- Объявлен класс в css, чтобы отдельные блоки с видео не переносились при уменьшении окна браузера -->
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_radar_A.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_shumm_microgenic_radar.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_radar_C.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_radar_D.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_radar_E.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_radar_F.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_radar_G.webm" type="video/webm"/>
+</video>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_othermods_sr1equipment_radar_H.webm" type="video/webm"/>
+</video>
+</div><br>
+Обычный радар. Аналогичен коалиционным [A]-[H], никаких бонусов не имеет.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr1faces class="tooltip-right" data-tooltip="Авторы:&nbsp;SINIGR,&nbsp;Klaxons,&nbsp;Elemental&nbsp;Games">SR1Faces</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr1faces" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет все портреты пилотов из "Космические рейнджеры 1" (портреты анимированы, доступны игроку, и могут случайным образом выдаваться npc):<br><br>
+<div align="left">
+<img class="portrait" src="img/p/universe_sr1faces_gaal15.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_gaal16.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_gaal17.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_gaal18.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_gaal19.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_gaal20.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_gaal21.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_gaal22.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_gaal23.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_gaal24.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_gaal25.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_gaal26.jpg">
+</div>
+<div align="left">
+<img class="portrait" src="img/p/universe_sr1faces_fei15.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_fei16.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_fei17.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_fei18.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_fei19.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_fei20.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_fei21.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_fei22.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_fei23.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_fei24.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_fei25.jpg">
+</div>
+<div align="left">
+<img class="portrait" src="img/p/universe_sr1faces_peoplefem_45.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_people_25.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_people_26.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_people_27.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_people_28.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_people_29.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_people_30.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_people_31.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_people_32.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_people_33.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_people_34.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_people_35.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_people_36.jpg">
+</div>
+<div align="left">
+<img class="portrait" src="img/p/universe_sr1faces_peleng15.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_peleng16.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_peleng17.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_peleng18.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_peleng19.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_peleng20.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_peleng21.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_peleng22.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_peleng23.jpg">
+</div>
+<div align="left">
+<img class="portrait" src="img/p/universe_sr1faces_maloc15.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_maloc16.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_maloc17.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_maloc18.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_maloc19.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_maloc20.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_maloc21.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_maloc22.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_maloc23.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_maloc24.jpg">
+<img class="portrait" src="img/p/universe_sr1faces_maloc25.jpg">
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr1gaals&pirates class="tooltip-right" data-tooltip="Автор:&nbsp;Elemental&nbsp;Games">SR1Gaals&Pirates</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr1gaals&pirates" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Игровая ситуация из КР1 "Гаальцы ненавидят пиратов".<br><br>
+Если игрок имеет статус пирата и плохие или враждебные отношения с гаальцами, то при посещении системы, в которой есть гаальская планета, с нее взлетает дипломат в сопровождении военных.<br>
+Он предлагает игроку возможность получить реабилитацию (за некоторую сумму). Согласие - повышает отношения с гаальскими планетами до "нормального".<br>
+Можно отказаться, но при этом, военные и дипломат будут вас преследовать.<br><br>
+Условие начала скрипта: после ~3301 г.<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_sr1gaals&pirates.jpg"><br>
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr1governmentquests class="tooltip-right" data-tooltip="Авторы:&nbsp;Elemental&nbsp;Games,&nbsp;КовбойБилл,&nbsp;Proudwing">SR1GovernmentQuests</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr1governmentquests" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет правительственные задания из КР1, с адаптацией текста под особенности КР2.<br><br>
+- 30 заданий на защиту корабля<br>
+- 30 заданий на защиту системы<br>
+- 30 заданий на уничтожение корабля<br>
+- 29 заданий на доставку<br><br>
+<div>
+	<a href="#" class="spoiler-trigger"><span>Список предметов:</span></a>
+	<div class="spoiler-block">
+	<table class=param cellspacing=0 cellpadding=0>
+		<tr>
+			<th><span class="nametop"></span></th>
+			<th style="text-align:left"><span class="nametop">Предмет</span></th>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL101.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Бадуба</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL88.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Жучки</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL77.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Захват-взрыватель</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL91.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Калкит</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL99.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Канцероген</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL84.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Кассета</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL87.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Кейс</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL83.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Контейнер</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL92.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Маленький шар</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL90.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Меч</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL95.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Микродиски</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL81.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Огнемет "Грон-ДоРМ"</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL102.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Открытка</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL76.png" class="u24p"></td>
+			<td rowspan="2" style="text-align:left"><span class="nameleft">Послание</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL78.png" class="u24p"></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL80.png" class="u24p"></td>
+			<td rowspan="4" style="text-align:left"><span class="nameleft">Посылки</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL93.png" class="u24p"></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL98.png" class="u24p"></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL103.png" class="u24p"></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL97.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Посылочка</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL96.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Прах</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL86.png" class="u24p"></td>
+			<td rowspan="2" style="text-align:left"><span class="nameleft">Прибор</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL100.png" class="u24p"></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL104.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Стимулятор</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL85.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Точилка ножей</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL89.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Трубка мира</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL94.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Чип</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL82.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Чхаша</span></td>
+		</tr>
+		<tr>
+			<td><img src="img/usl/USL79.png" class="u24p"></td>
+			<td style="text-align:left"><span class="nameleft">Ящик</span></td>
+		</tr>
+	</table>
+	</div>
+</div><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr1malocs&traders class="tooltip-right" data-tooltip="Автор:&nbsp;Elemental&nbsp;Games">SR1Malocs&Traders</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr1malocs&traders" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Игровая ситуация из КР1 "Малоки не любят торговцев".<br>
+Если игрок имеет статус торговца, то при посещении системы, в которой есть малокская планета, с нее могут взлететь враждебно настроенные военные (хорошее отношение планеты не препятствует).<br><br>
+От них можно откупиться , заплатив некоторую сумму (впрочем, это не повлияет ни на что, кроме их собственного отношения к игроку).<br>
+Можно отказаться, но при этом, они будут вас преследовать.<br>
+Условие начала скрипта: после ~3301 г.<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_othermods_sr1malocs&traders.jpg"><br>
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr1pelengzond class="tooltip-right" data-tooltip="Автор:&nbsp;Elemental&nbsp;Games">SR1PelengZond</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr1pelengzond" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Игровая ситуация из КР1 про пеленга, выполняющего задание Дзухаллага по краже технологических разработок с НБ, применяя специальный зонд. Игрок может забрать зонд с собой и нейтрализовать данного пеленга. Награда - небольшое денежное вознаграждение.<br><br>
+<div>
+	<a href="#" class="spoiler-trigger"><span>Спойлер:</span></a>
+	<div class="spoiler-block">
+	Скрипт выдает пеленгу оптоволновой захват [G]. Это захват возможно выбить.
+	</div>
+</div><br>
+Условие начала скрипта: после ~3301 г.<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+	<img src="img/universe_othermods_sr1pelengzond.jpg"><br>
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr1redskull class="tooltip-right" data-tooltip="Автор:&nbsp;Elemental&nbsp;Games">SR1RedSkull</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr1redskull" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Скрипт-задание из КР1 про пирата с именем "Красный Череп".<br>
+Условие начала скрипта: получить статус пирата.<br><br>
+<div>
+	<a href="#" class="spoiler-trigger"><span>2 варианта прохождения:</span></a>
+	<div class="spoiler-block">
+	1) C вами встретится корсар Шерлок, принимающий вас за пирата Красного черепа. Можно честно признаться ему, что это не вы и он улетит. Через некоторое время, вас найдет настоящий пират Красный череп и нападет на вас. Уничтожаем его.<br><br>
+	2) Можно представиться Шерлоку Красным черепом. Он улетит. После этого, вас найдет рейнджер Киттон, который нападет на вас вместе с транклюкатором (принимая вас за настоящего Красного черепа). Уничтожаем.<br><br>
+	Наград ни в том, ни в другом случае - никаких (кроме выпавшего дропа), т.е. эта ситуация только ради атмосферы.
+	</div>
+</div><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_othermods_sr1redskull.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr1textquests class="tooltip-right" data-tooltip="Авторы:&nbsp;Elemental&nbsp;Games,&nbsp;КовбойБилл,&nbsp;Proudwing">SR1TextQuests</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr1textquests" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Полное собрание текстовых квестов из КР1 с адаптацией текста и исправлением ошибок.<br><br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/bank.jpg" border="0" height="137" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="bank">Банк</a></span> &gt; <a class=external href="https://youtu.be/NW7DBq1_B9Y" target="_blank" hidefocus="true">Прохождение</a><br>
+<br>
+<small>Жанр:</small> <span class="beige">шпионаж</span><br>
+<br>
+У нас есть для вас очень важное задание.<br>
+Наши агенты вышли на след мощной пеленгской пиратской сети, но для окончательного завершения операции им нужна ваша помощь. Вы должны прибыть в столицу планеты. После этого вы придете в светло-зеленую квартиру дома номер 14 по Мутновонючему проспекту. Там вас встретит наш агент. Пароль: "Я привез письмо от ректора университета, которое он обещал отправить месяц назад". Отзыв: "Ну наконец-то, а то мы уже стали беспокоиться о здоровье ректора". Дальнейшие подробности узнаете на месте..</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/bondiana.jpg" border="0" height="138" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="bondiana">Бондиана</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">бродилка-стрелялка</span><br>
+<br>
+Правительство хочет поручить вам, рейнджер, весьма ответственное задание! Правда, оно несколько щепетильное, но это не должно вас остановить, не правда ли? 
+Дальнейшие инструкции вы получите, прибыв на планету. Найдите там дом Тассила, и он вам расскажет подробности вашего задания.</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/diamond.jpg" border="0" height="137" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="diamonds">Бриллиант</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">симулятор взлома сейфа</span><br>
+<br>
+Наш президент - страстный коллекционер, и он желает заполучить себе в коллекцию знаменитый бриллиант Софиты. Единственный способ это сделать - ограбить малокский банк. Конечно, это незаконно, но ведь вас, судя по вашей репутации, это не должно беспокоить, разве не так?
+Вся команда уже в сборе, не хватает только взломщика сейфов. И еще - в случае успеха вам никто не мешает почистить деньгохранилища банка..</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/galaxy.jpg" border="0" height="137" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="galaxy">Галактика</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">шпионаж, азартные игры</span><br>
+<br>
+У службы безопасности планеты есть разовая работа для человека вроде вас. Задание деликатное и небезопасное, но за его выполнение вы получите круглую сумму. 
+Обратитесь в Управление надзора; Верховный Надзиратель Куакиш объяснит вам суть дела.
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/gladiator.jpg" border="0" height="137" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="gladiator">Гладиатор</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">менеджмент</span><br>
+<br>
+Мы знаем, что вы прославленный воин и нам нужна ваша помощь. На малокской планете традиционно проходят галактические соревнования по борьбе гладиаторов. Вы можете принять участие в соревнованиях, в качестве наставника нашего бойца Йцохена.</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/gobsaur.jpg" border="0" height="138" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="gobsaur">Гобзавр</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">симулятор укрощения дикого гобзавра</span><br>
+<br>
+Несколько дней назад на необитаемой планете при загадочных обстоятельствах пропали два наших исследователя, изучавших местную фауну.<br>
+Неожиданно связь с ними оборвалась, и мы можем только теряться в догадках, что с ними произошло. Мы предлагаем вам отправиться в место их последней стоянки и выяснить, живы ли они. Если нет, то ваша задача - найти диск, на котором ученые фиксировали свои наблюдения.</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/rush.jpg" border="0" height="138" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="rush">Гонки</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">гонки на древних машинах</span><br>
+<br>
+На планете люди устраивают ежегодные гонки. Туда съезжаются спортсмены всех рас, чтобы помериться своим мастерством. В разные годы чемпионами становились малоки, пеленги, гаальцы и люди, но нашей расе никогда не удавалось занять даже третьего места. Из-за этого возник дипломатический конфликт с людьми: они объявили нас отстающей расой в области наземного транспорта, что сильно влияет на нашу репутацию и рынки сбыта. Вот почему нам нужно во что бы то ни стало занять первое место на этом чемпионате. 
+Нам известно, что в прошлом вы были известным гонщиком и даже выиграли пару гран-при. Поэтому мы предлагаем участвовать в чемпионате именно вам; в случае победы мы обязуемся выплатить вам персональную премию. 
+На планете уже нанят механик и куплена машина, так что вам остается лишь выиграть гонку. Но торопитесь!</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/tomb.jpg" border="0" height="138" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="massacri">Гробница</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">головоломка</span><br>
+<br>
+Мы нуждаемся в вашей помощи. На планете нашими учеными обнаружен саркофаг. Это чрезвычайно важная находка для археологии, но для дальнейшего исследования нам необходим специалист по языкам Гоши. Вы, как представитель гаальской расы, в достаточной степени знакомы с рунами этой культуры и можете помочь нам в исследованиях.</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/ikebana.jpg" border="0" height="137" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="massacri">Иикэ-Баана</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">логическая головоломка</span><br>
+<br>
+У нас есть для вас интересное задание. В ближайшее время состоится грандиозное мероприятие - Чемпионат Галактики по Иикэ-Баане. Мы предлагаем вам отправиться туда и принять в нем участие от имени нашей планеты. Если вы сумеете достойно представить нас на этом Чемпионате, то по возвращении, сможете получить премию. Удачи!</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/casino.jpg" border="0" height="138" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="casino">Казино</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">азартная игра</span><br>
+<br>
+Как вы, наверное, знаете, Верховный Лякуша планеты является также владельцем крупнейшего в нашей системе казино. Он по праву гордится тем, что в его казино самый разнообразный в Галактике выбор азартных игр, игровых автоматов и прочих развлечений, позволяющих клиенту быстро расстаться с деньгами.<br>
+Недавно один парень по имени Глыдл придумал новую необычную игру. Надо ли говорить, что Верховный Лякуша желает, чтобы она украсила ассортимент игр в его казино? Но есть одна загвоздка: этот Глыдл соглашается продать права на свою игру только тому, кто сумеет его в неё обыграть. Мы уже посылали к нему нескольких игроков, но всё тщетно - Глыдл играет чертовски хорошо. Если вы согласны попытать счастья, то мы дадим вам составленный нашими юристами контракт на передачу авторских прав.<br> Если вы сможете обыграть Глыдла, то он, как и обещал, поставит на нём свою подпись.</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/commando.jpg" border="0" height="138" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="commando">Коммандо</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">штурм</span><br>
+<br>
+Задание, которое мы имеем вам предложить, связано с большим риском для жизни. На планете было проведено три террористических акта с использованием одного и того же взрывчатого вещества - фиброгена. За этими актами стоят малокские преступные организации, которые добиваются в основном политических целей. Фиброген - вещество крайне разрушительной силы, взрывчатка на его основе требует очень высокотехнологичного производства. Наша разведка установила, что малокам удалось организовать такое производство. При помощи систем дальнего слежения мы определили точное местоположение и приблизительное устройство завода.<br>
+К сожалению, малокские органы правопорядка не оказали нам содействия по ликвидации этого завода. Поэтому, в целях безопасности гаальских граждан, мы вынуждены сделать это в одностороннем порядке. Как вы понимаете, мы не можем подвергнуть планету бомбардировке, и потому нам нужен специалист - коммандо, который проникнет на территорию завода и подорвет склады с фиброгеном. Если вы готовы, желаем удачи. Наши резиденты встретят вас по прибытии.</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/boat.jpg" border="0" height="137" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="boat">Лодка</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">головоломка</span><br>
+<br>
+У экспедиции наших археологов и этнографов на незаселённой планете возникла небольшая проблема. Для её решения нужны смекалка, ум и сообразительность.</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/menzols.jpg" border="0" height="138" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="menzols">Мензолы</a></span> &gt; <a class=external href="https://www.youtube.com/watch?v=UN2laFGpF28" target="_blank" hidefocus="true">Прохождение</a><br>
+<br>
+<small>Жанр:</small> <span class="beige">торговля</span><br>
+<br>
+Вы опытный бизнесмен со стажем предпринимательской деятельности - именно такой агент нужен НИИ этнографии и космоархеологии имени Грега Рафмана. Наш институт имеет научную станцию на планете, которая занимается изучением местных низкоразвитых племен - мензолов.<br>
+Для исследований нам необходимо получить у этих племен ценный артефакт - медного идола. Получить его возможно только одним способом - купить. Мы пытались это сделать, но потерпели неудачу. По прибытии на станцию вас встретят наши научные сотрудники, которые ознакомят вас с деталями.</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/newflora.jpg" border="0" height="137" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="newflora">Неофлора</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">шпионаж</span><br>
+<br>
+Как вам должно быть известно, огромные исследовательские силы брошены на разработку новых методов получения неоноорганической пищи для нашего народа. На одной из наших научных баз в открытом космосе ученым удалось разработать весьма перспективную технологию адаптации неонофлоры к новым условиям. Было получено растение, которое затем в специальном контейнере было отправлено на одну из планет для продолжения исследований. Но, к несчастью, связь с транспортом была потеряна. Есть данные, что это может быть делом рук пеленгских пиратов. Судьба эксперимента под угрозой, ведь без правильного ухода уникальная форма неоники просто погибнет. Постарайтесь найти и доставить пропажу. На месте назначения вас будет ждать наш техник, оснащенный маскирующим экраном, подпитывающей установкой и запасом аккумуляторов.<br>
+От него вы также получите небольшой аванс на проведение данной операции.</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/siege.jpg" border="0" height="138" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="siege">Осада</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">защита крепости</span><br>
+<br>
+Цитадели на планете звездной системы на несколько дней нужен командир. Нынешнего командующего, подполковника Грихура, судя по пришедшим бумагам, срочно вызывает главное командование. А замену ему на месте подыскать не удалось - слишком мало там у них солдат с выраженными лидерскими качествами. Поэтому, пока подполковник будет в командировке, заменять его мы предлагаем вам.</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/penetrator.jpg" border="0" height="137" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="penetrator">Пенетратор</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">испытание оружия</span><br>
+<br>
+Вам выпала честь протестировать недавно разработанное нами оружие. Заодно у вас будет возможность получить малокский сертификат качества. Что, вы никогда не слышали о таком сертификате? Этот документ удостоверяет, что вы полностью соответствуете высшему малокскому стандарту храбрости, и отныне каждый малок должен будет приветствовать вас тремя, а не двумя пальцами, как простых смертных. Поэтому, отправляйтесь на планету и пройдите там эксклюзивное испытание с использованием нового оружия.</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/poroda.jpg" border="0" height="138" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="poroda">Порода</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">симулятор выведения пенчекряка</span><br>
+<br>
+Высочайший Аргот оказал нашей планете великую честь. Именно у нас пройдет следующий всемалокский конкурс боевых пенчекряков. Как рартан-организатор, мы имеем право выставить своего пенчекряка на конкурс. К сожалению, наша планета никогда не занималась их разведением. Поэтому вам придется полететь на планету, где расположен лучший центр по разведению боевых пенчекряков. Вы должны воспитать и привезти сюда идеального пенчекряка до открытия конкурса. Мы дадим вам удостоверение главного заводчика пенчекряков нашей планеты и официальное письмо нашего рартана с просьбой о содействии.</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/fishing.jpg" border="0" height="138" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="fishing">Рыбалка</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">симулятор рыбалки</span><br>
+<br>
+Мы представляем Гуманитарное медицинское бюро, которое занимается помощью отсталым народам. В данное время мы разрабатываем лекарство от опасного заболевания - графенного мезотита, которым болеют только представители пеленгской расы. Для продолжения исследований нам нужны ткани и генетические структуры пеленгов; точнее, не столько пеленгов, сколько вообще лепрасовых видов - родственников пеленгов, так как все они имеют идентичное строение. Мы уже договорились с правительством одной из пеленгских планет, и они обещают предоставить нам для экспериментов несколько лепрасовых рыб-мертиний. Рейнджер, ваша задача - в качестве нашего представителя получить их на планете и доставить нам.</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/diehard.jpg" border="0" height="138" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="diehard">Страшная смерть</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">симулятор "подопытной крысы"</span><br>
+<br>
+Послушайте, окажите нам услугу. На планете, мы проводим эксперимент по изучению воздействия разных химических веществ на человеческий организм. Все, что нам нужно, это здоровый человек для эксперимента. Мы платим огромные деньги - 250 000 cr! Не упустите такую возможность.</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/build.jpg" border="0" height="138" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="build">Стройка</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">менеджмент</span><br>
+<br>
+Мы нуждаемся в ваших услугах. На планете наше правительство планирует возвести форпост. Для управления строительством нам нужен дерзкий и смелый рейнджер с задатками менеджера.<br>
+Ваша задача - возвести и отделать базу до прибытия комиссии.</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/murder.jpg" border="0" height="138" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="murder">Убийство</a></span> &gt; <a class=external href="https://youtu.be/_nR1AbRuwCw" target="_blank" hidefocus="true">Прохождение</a><br>
+<br>
+<small>Жанр:</small> <span class="beige">детектив</span><br>
+<br>
+На планете произошло убийство журналиста одной из наших центральных газет. Так как преступление произошло на территории человеческого представительства, то расследовать его должен наш шериф. Однако у нас есть некоторые сомнения в том, что тамошний шериф - Джон Бэнкс - способен провести расследование столь громкого преступления на должном уровне. Поэтому мы хотим нанять для поимки убийцы вас. Буду говорить прямо: мы надеемся, что ваши связи в преступном мире помогут вам осуществить правосудие, как бы парадоксально это ни звучало.</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/hachball.jpg" border="0" height="137" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="hachball">Хэчбол</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">спорт-менеджер</span><br>
+<br>
+Главный тренер нашей хэчбольной сборной неожиданно погиб в автокатастрофе. По странному совпадению, это произошло прямо перед решающим матчем против пеленгов! Никто не соглашается заменить собой погибшего тренера... Вы единственный, кто может нам помочь! Если вы согласны, то вам следует сейчас же лететь на планету для участия в матче последнего тура чемпионата Галактики по хэчболу. Команда уже там. Сейчас сборная пеленгов занимает в таблице первое место, опережая нас на одно очко. Поэтому нам нужна только победа!</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/spy.jpg" border="0" height="138" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="spy">Шпион</a></span> &gt; <a class=external href="https://youtu.be/ngUGKmMFPiY" target="_blank" hidefocus="true">Прохождение</a><br>
+<br>
+<small>Жанр:</small> <span class="beige">шпионаж, установка жучков</span><br>
+<br>
+По причинам, знать которые вам не обязательно, наша планета заинтересована в получении достоверной информации от правящих кругов. Ваша задача заключается в том, чтобы обеспечить нам получение этой информации, установив жучки не менее чем в 75% помещений президентского дворца. Вот вам 36 жучков. Обратите внимание, что во дворец вы можете попасть лишь в качестве туриста, причем вы будете иметь право лишь на одно посещение. Вы должны будете установить по жучку в каждую из комнат. Насколько нам известно, туристам запрещается проходить через одну и ту же комнату дважды, так что это задание сложнее, чем кажется на первый взгляд.</td>
+</tr>
+</tbody></table>
+<br> <!-- Конец ячейки -->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"> <!-- Начало ячейки -->
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/sr1/examen.jpg" border="0" height="137" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="massexamenacri">Экзамен</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">сдача вступительных экзаменов</span><br>
+<br>
+Мы предлагаем вам почётнейшую миссию. Дело в том, что наследный принц нашей планеты проявил блестящие способности во всех областях науки и хотел бы продолжить своё обучение в знаменитом Гаальском Университете. К сожалению, принц не может сдавать вступительные экзамены, так как по древней традиции нашей планеты никто не имеет права задавать вопросов членам королевской фамилии. Поскольку ваша сила, ум и находчивость широко известны, мы предлагаем вам полететь на планету и от имени принца сдать вступительные экзамены в Гаальский Университет.</td>
+</tr>
+</tbody></table>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+</td> <!-- Финальная td -->
+</tr> <!-- Финальный tr -->
+</table> <!-- Финальный table -->
+</body></html> <!-- Конец страницы -->

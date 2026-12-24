@@ -1,0 +1,2739 @@
+<html><head>
+<script language="Javascript"><!--
+if (self.name=="menu") {location.href="menu.htm"; parent.cont.location="universe_planetarybattles.htm"}
+//--></script>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<link rel="stylesheet" type="text/css" href="styles.css">
+<link rel="stylesheet" type="text/css" href="table.css">
+<SCRIPT language="Javascript"> 
+<!-- 
+if (document.images) 
+{  
+img1on = new Image ;img1off = new Image; 
+img2on = new Image ;img2off = new Image; 
+ 
+img1on.src = "img/back1.gif";img1off.src = "img/back.gif";
+img2on.src = "img/forward1.gif";img2off.src = "img/forward.gif";
+} 
+function img_act(imgName) { 
+if (document.images) 
+{ imgOn = eval (imgName + "on.src"); 
+document [imgName].src = imgOn; } } 
+function img_inact(imgName) { 
+if (document.images) 
+{ imgOff = eval(imgName + "off.src"); 
+document [imgName].src = imgOff; } } 
+//--> 
+</SCRIPT>
+<style type=text/css><!--
+.b  { color:#d00; text-align:center;}
+.g  { color:#da28cb; text-align:center; }
+.place { color: #FFE4C4 }
+//--></style>
+  <!-- jQuery -->
+  <script src="js/jquery-1.10.2.min.js"></script>
+  
+  <!-- checkbox -->
+  <script src="js/checkbox.js"></script>
+
+  <!-- Fotorama -->
+  <link href="fotorama.css" rel="stylesheet">
+  <script src="js/fotorama.js"></script>
+  
+   <!-- table -->
+  <link href="table.css" rel="stylesheet">
+</head>
+
+<body onselectstart="document.selection.empty()" oncontextmenu="return false" bgcolor="#000000" leftmargin="0" topmargin="0" rightmargin="0" bottommargin="0" marginwidth="0" marginheight="0">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr> 
+<td width="15"> </td>
+<td class="topnav"> 
+<div align="left"><a href="beginning.htm" onClick=parent.delay() hidefocus="true">Справочник</a> &gt; 
+<a href="universe.htm" onClick=parent.delay() hidefocus="true">Universe</a> &gt; Планетарные бои 
+</div>
+</td>
+<td class="topnav" width="20">&nbsp;</td>
+<td class="topnav" width="79" valign="top"><a href="universe_shusrangers.htm" onMouseOver="img_act('img1')" onMouseOut="img_inact('img1')" onClick=parent.delay() hidefocus="true"><img src="img/back.gif" width="79" height="20" name="img1" border="0" alt="Назад"></a></td>
+<td class="topnav" width="79" valign="top"><a href="universe_revolution.htm" onMouseOver="img_act('img2')" onMouseOut="img_inact('img2')" onClick=parent.delay() hidefocus="true"><img src="img/forward.gif" width="79" height="20" name="img2" alt="Вперед" border="0"></a></td>
+<td class="topnav" width="25">&nbsp;</td>
+</tr>
+</table>
+<br><br> <!-- Конец верхней панели -->
+<table width="95%" border="0" cellspacing="0" cellpadding="0"> <!-- Нет информации, почему тег оставлен открытым, но без него отступа слева и справа не будет. Так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<tr> <!-- Нет информации, почему тег оставлен открытым, влияния на функционал не оказывает. Но так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<td width="5%" valign="top"><img src="img/spacer.gif" width="25" height="1"></td> <!-- Регулируем сдвиг колонок вправо -->
+<td><span class="title2">Планетарные бои</span><br><br>
+<button id="exportBtn">Экспорт списка выбранных модов</button><br><!-- Начальная td -->
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td><p class="place"></p></td>
+<td><p class="place"></p></td></tr>
+<tr><td valign="top">
+• <a href=#pbengine hidefocus="true">PBEngine</a><br>
+• <a href=#pbfirstperson hidefocus="true">PBFirstPerson</a><br>
+• <a href=#pbhelpfromabove hidefocus="true">PBHelpFromAbove</a><br>
+• <a href=#pbhomingmissiles hidefocus="true">PBHomingMissiles</a><br>
+• <a href=#pbmydesigns hidefocus="true">PBMyDesigns</a><br>
+• <a href=#pbnewcolorblack hidefocus="true">PBNewColorBlack</a><br>
+• <a href=#pbnewcolorblue hidefocus="true">PBNewColorBlue</a><br>
+• <a href=#pbnewcolorcyan hidefocus="true">PBNewColorCyan</a><br>
+• <a href=#pbnewcolordomblue hidefocus="true">PBNewColorDomBlue</a><br>
+• <a href=#pbnewcolordomgreen hidefocus="true">PBNewColorDomGreen</a><br>
+• <a href=#pbnewcolordomred hidefocus="true">PBNewColorDomRed</a><br>
+</td>
+<td valign="top">
+• <a href=#pbnewcolormix hidefocus="true">PBNewColorMix</a><br>
+• <a href=#pbnewcolorpink hidefocus="true">PBNewColorPink</a><br>
+• <a href=#pbnewcolorsov hidefocus="true">PBNewColorSov</a><br>
+• <a href=#pbnewcolorviolet hidefocus="true">PBNewColorViolet</a><br>
+• <a href=#pbnewcolorwhite hidefocus="true">PBNewColorWhite</a><br>
+• <a href=#pbnewmaps hidefocus="true">PBNewMaps</a><br>
+• <a href=#pbnewsky hidefocus="true">PBNewSky</a><br>
+• <a href=#pbrobotsautoboom hidefocus="true">PBRobotsAutoBoom</a><br>
+• <a href=#pbsmartturrets hidefocus="true">PBSmartTurrets</a><br>
+• <a href=#pbsr2balance hidefocus="true">PBSR2Balance</a><br>
+• <a href=#pbuniquetemplates hidefocus="true">PBUniqueTemplates</a><br>
+</td></tr>
+</table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9"> <!-- Сепаратор из точек, отделяющий раздел якорей модов от всех прочих ячеек с заголовками и описаниями модов, которые идут ниже -->
+<tr> <!-- Начальный tr НЕ ТРОГАТЬ! -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0"> <!-- Используется как отступ на ячейкой 1, чтобы сепаратор из точек, расположенный на заглавием ячейки 1, не уехал на само заглавие -->
+</table>
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbengine class="tooltip-right" data-tooltip="Авторы:&nbsp;Обер,&nbsp;Klaxons,&nbsp;LORKI,&nbsp<empty>,&nbsp;Blurred&nbsp;Dev,&nbsp;l3c9ll3uk">PBEngine</a></b> &gt; <a class=external href="https://youtu.be/uE_JotpVl3g" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbengine" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Обновляет оригинальный движок, на котором работают планетарные бои в игре. Включает в себя массу исправлений старых ошибок, некоторые из которых присутствуют в игре ещё с самого релиза "Космические рейнджеры 2: Доминаторы" от 2004 года.<br><br>
+Список исправлений относительно последней оригинальной версии:<br><br>
+<span class="title-blue">Ремонтный завод</span>
+<table style="margin-top:5px; margin-bottom:26px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><video loop autoplay muted playsinline style="width: 100%; max-width: 173px;">
+<source src="webm/universe_pbengine_repair_factory.webm" type="video/webm"/>
+</video></td>
+<td width=51px></td>
+<td>Теперь ему добавлена анимация и он будет <span class="greenbeige">ремонтировать</span> окружающих завод союзных роботов.</td>
+</tr>
+</table>
+<span class="title-blue">Новая анимация бомбы</span>
+<table style="margin-top:5px; margin-bottom:16px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><video loop autoplay muted playsinline style="width: 100%; max-width: 200px;">
+<source src="webm/universe_pbengine_bomb.webm" type="video/webm"/>
+</video></td>
+<td width=24px></td>
+<td>Теперь она раскрывается перед взрывом.</td>
+</tr>
+</table>
+<span class="title-blue">Стоп!</span>
+<table style="margin-top:5px; margin-bottom:16px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/universe_pbengine_stop.jpg" width="200" height="200"></div></td>
+<td width=24px></td>
+<td>Теперь по команде <span class="greenbeige">"Стоп"</span> роботы будут всегда останавливаться на месте сразу, не пытаясь сбежать в ближайший квадрат путевой сетки.</td>
+</tr>
+</table>
+<span class="title-blue">Миномет</span>
+<table style="margin-top:5px; margin-bottom:16px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><video loop autoplay muted playsinline style="width: 100%; max-width: 200px;">
+<source src="webm/universe_pbengine_mortar.webm" type="video/webm"/>
+</video></td>
+<td width=24px></td>
+<td>Исправлена ошибка, из-за которой миномётные снаряды могли зависать в воздухе, при падении с большой высоты.</td>
+</tr>
+</table>
+<span class="title-blue">Отображение хп на разрушаемых объектах</span>
+<table style="margin-top:5px; margin-bottom:16px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/universe_pbengine_hpbar.jpg" width="200" height="200"></div></td>
+<td width=24px></td>
+<td>Для ключевых объектов, уничтожение которых требуется для выполнения миссии, добавлено отображение количества хит-поинтов после получения ими любого урона (как у Террона).</td>
+</tr>
+</table>
+<span class="title-blue">Новый курсор для миникарты</span>
+<table style="margin-top:5px; margin-bottom:16px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/universe_pbengine_cursor.jpg" width="298" height="148"></div></td>
+<td width=24px></td>
+<td>Добавлен отдельный вид курсора при наведении на миникарту (так было в одной из ранних версий ПБ, но к релизу от идеи отказались).<br>
+Слева - без мода. Справа - с модом.</td>
+</tr>
+</table>
+<span class="title-blue">Улучшение лазерных туррелей</span>
+<table style="margin-top:5px; margin-bottom:16px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/universe_pbengine_laser_turret.jpg" width="298" height="140"></div></td>
+<td width=24px></td>
+<td>Восстановлен <span class="greenbeige">эффект свечения на конце ствола лазерной турели</span>, который был изначально запланирован, но не внедрён разработчиками игры (потому что был сломан). Слева - без мода. Справа - с модом.</td>
+</tr>
+</table>
+<span class="title-blue">Стрейфы</span>
+<table style="margin-top:5px; margin-bottom:16px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><video loop autoplay muted playsinline style="width: 100%; min-width: 458px;">
+<source src="webm/universe_pbengine_strafe.webm" type="video/webm"/>
+</video></td>
+<td width=24px></td>
+<td>Добавлена возможность отдавать роботу приказы на <span class="greenbeige">стрейфы</span> из режима ручного контроля юнита (по умолчанию клавиши <span class="greenbeige">Q</span> и <span class="greenbeige">E</span>).<br>
+Эта функция позволяет поворачивать шасси влево и вправо без поворота всем корпусом. Таким образом, вы не только лучше уклоняетесь от атак, но и сохраняете текущее направление прицела для стрельбы.<br><br>
+Особая анимация стрейфа реализована для колесных и гусеничных шасси, хотя также доступна и для других типов.</td>
+</tr>
+</table><br>
+<span class="title-blue">Замедление/ускорение времени</span>
+<table style="margin-top:5px; margin-bottom:16px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><video loop autoplay muted playsinline style="width: 100%; min-width: 458px;">
+<source src="webm/universe_pbengine_game_speed.webm" type="video/webm"/>
+</video></td>
+<td width=24px></td>
+<td><p class=sheet-spacing>Добавлена возможность <span class="greenbeige">изменять скорость игры</span> (по умолчанию клавиши <span class="greenbeige">F7, F8</span>).<br>
+Минимальная скорость: 10%. Максимальная: 200%.<br><br>
+Это работает не только на скорость перемещения или стрельбы, но и на приход ресурсов.</td>
+</tr>
+</table><br>
+<span class="title-blue">Новая анимация шасси</span>
+<table style="margin-top:5px; margin-bottom:16px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><video loop autoplay muted playsinline style="width: 100%; min-width: 458px;">
+<source src="webm/universe_pbengine_chassis.webm" type="video/webm"/>
+</video></td>
+<td width=24px></td>
+<td><p class=sheet-spacing>Добавлена анимация заднего хода для колёсных и гусеничных шасси.</p></td>
+</tr>
+</table><br>
+<span class="title-blue">Быстрое переключение заднего вида</span>
+<table style="margin-top:5px; margin-bottom:16px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><video loop autoplay muted playsinline style="width: 100%; min-width: 458px;">
+<source src="webm/universe_pbengine_backview.webm" type="video/webm"/>
+</video></td>
+<td width=24px></td>
+<td><p class=sheet-spacing>Добавлена <span class="greenbeige">кнопка быстрого переключения заднего вида</span> из режима ручного контроля юнита (по умолчанию клавиша <span class="greenbeige">X</span>).</p></td>
+</tr>
+</table>
+<p class=sheet-spacing><span class="title-blue">Прочие исправления</span></p>
+<p class=sheet-spacing style="margin-top:-1px;">- <span class="greenbeige">Расчёт взрыва бомбы</span> теперь происходит корректно, из центра взрывающегося робота (раньше Z-координата находилась в другом месте). Отныне взрывы на высокогорье и над водной поверхностью обрабатываются игрой корректно.</p>
+<p class=sheet-spacing>- Кнопка подрыва бомбы в ручном режиме перенесена на клавишу <span class="greenbeige">F</span>.</p>
+<p class=sheet-spacing>- Исправлена ошибка, из-за которой модуль <span class="greenbeige">"Фаервол"</span> никак не защищал робота от взрыва бомбы (раньше его защита срабатывала только для миномётных снарядов, имеющих системное имя "Bomb").</p>
+<p class=sheet-spacing>- На дальность струи <span class="greenbeige">огнемёта</span> теперь влияет оригинальное значение из игрового конфига (дальность уменьшается), а также распространяется действие модуля <span class="greenbeige">"Локатор"</span>.</p>
+<p class=sheet-spacing>- В ручном режиме управления роботом, радар теперь показывает обстановку вокруг относительно положения робота, а не камеры.</p>
+<p class=sheet-spacing>- Добавлено <span class="greenbeige">ускорение движения камеры</span> в стратегическом режиме по нажатию клавиши <span class="greenbeige">Shift</span>.</p>
+<p class=sheet-spacing>- Лимит числа объектов в кадре увеличен в 3 раза (до 3200 объектов), что позволит реже наблюдать модели, исчезающие прямо на глазах.</p>
+<p class=sheet-spacing>- Лимит числа эффектов в кадре увеличен в 3 раза (до 1600 эффектов), что, в теории, должно полностью устранить пропадающие на глазах эффекты.</p>
+<p class=sheet-spacing>- Лимит дистанции отрисовки теней увеличен в 2 раза (возможно "мигание" удалённых от центра камеры теней, причина пока не установлена).</p>
+<p class=sheet-spacing>- Дальность прорисовки эффектов увеличена в соответствии с дальностью прорисовки всех прочих объектов.</p>
+<p class=sheet-spacing>- Исправлена ошибка с самоуничтожением роботов в процессе попытки захвата базы.</p>
+<p class=sheet-spacing>- Исправлены различные ошибки, связанные с уничтожением ключевых объектов (вроде Террона), которые могли приводить к провалу, либо наоборот, невозможности провала миссии, проблемам с громкостью звука и т.д.</p>
+<p class=sheet-spacing>- Исправлена ошибка, из-за которой после рестарта миссии на последних секундах перед выводом сообщения о её провале/победе, провал/победа миссии наступала сразу же после рестарта.</p>
+<p class=sheet-spacing>- Исправлена недоработка, из-за которой в ручном режиме управления юнитом невозможно было навестись на небо и удалённую от берега воду.</p>
+<p class=sheet-spacing>- Добавлена возможность назначать в <span class="greenbeige">быстрые Ctrl-группы</span> базы и заводы (раньше можно было назначать только роботов).</p>
+<p class=sheet-spacing>- Добавлена возможность установки <span class="greenbeige">точки сбора</span> для баз, установка точки сбора производится клавишей <span class="greenbeige">G</span>, либо правым кликом мыши (сперва необходимо выделить союзную базу).</p>
+<p class=sheet-spacing>- Добавлены <span class="greenbeige">кнопки включения/выключения определённых орудий</span> из режима ручного контроля юнита (по умолчанию клавиши <span class="greenbeige">1-5</span>, каждая цифра соответствует номеру слота орудия в конструкторе).</p>
+<p class=sheet-spacing>- Добавлены удобные кнопки управления в меню конструктора роботов: <span class="greenbeige">стрелки</span> отвечают за переключение количества роботов и выбор шаблона, а клавиша Enter запускает постройку.</p>
+<p class=sheet-spacing>- Добавлено <span class="greenbeige">быстрое выделение всех роботов игрока</span> на карте (вообще всех) по клавише <span class="greenbeige">F2</span>.</p>
+<p class=sheet-spacing>- Добавлена возможность закрывать диалоговые окна перед и после завершения боя по нажатию клавиши Esc.</p>
+<p class=sheet-spacing>- Изменена масса обработчиков оружия и модулей роботов, многие настройки оружия и модулей вынесены в конфиги для возможности удобного редактирования через моды.</p>
+<p class=sheet-spacing>- Добавлено отображение авторов карт планетарных боев в моде <a href=#pbnewmaps hidefocus="true">PBNewMaps</a> <span class="greenbeige">под описанием карты при запуске из меню</span> (для тех карт, авторы которых известны).</p>
+<p class=sheet-spacing>- Добавлен <span class="greenbeige">новый чит-код ROCKEFELLER</span>, который включает и отключает режим бесконечных ресурсов для игрока.</p>
+<p class=sheet-spacing>- Добавлена удобная возможность <span class="greenbeige">переназначать привязки клавиш</span> для большинства игровых действий. Конфигурационный txt-файл "RobotsCFG" лежит в общей игровой папке "SpaceRangersHD" в документах пользователя (для появления файла необходимо хотя бы раз запустить планетарное сражение с подключённым модом).</p>
+<script>
+$(document).on('click','.spoiler-trigger',function(e){e.preventDefault();$(this).toggleClass('active');$(this).parent().find('.spoiler-block').first().slideToggle(300);})
+</script> <!--  код спойлера, можно вставить однократно в любом месте страницы, слишком короткий, чтобы подключать в js //-->
+<div>
+	<a href="#" class="spoiler-trigger"><span>Расшифровка значений:</span></a>
+	<div class="spoiler-block">
+	<table class="balance" cellspacing=0 cellpadding=0>
+		<tr>
+			<th style="text-align:left"><span class="nametop">Параметр<br>AssignKeys:</span></th>
+			<th style="text-align:left"><span class="nametop">Значение:</span></th>
+		</tr>	
+		<tr>
+			<td>CamMoveUp</td>
+			<td rowspan="4">Прокрутка камеры.<br>По умолчанию - стрелки клавиатуры</td>
+		</tr>
+		<tr>
+			<td>CamMoveDown</td>
+		</tr>
+		<tr>
+			<td>CamMoveLeft</td>
+		</tr>
+		<tr>
+			<td>CamMoveRight</td>
+		</tr>
+		<tr>
+			<td>CamMoveUpAlt</td>
+			<td rowspan="4">Альт. кнопки для прокрутки камеры</td>
+		</tr>
+		<tr>
+			<td>CamMoveDownAlt</td>
+		</tr>
+		<tr>
+			<td>CamMoveLeftAlt</td>
+		</tr>
+		<tr>
+			<td>CamMoveRightAlt</td>
+		</tr>
+		<tr>
+			<td>CamRotateUp</td>
+			<td rowspan="4">Кнопки поворота угла обзора камеры</td>
+		</tr>
+		<tr>
+			<td>CamRotateDown</td>
+		</tr>
+		<tr>
+			<td>CamRotateLeft</td>
+		</tr>
+		<tr>
+			<td>CamRotateRight</td>
+		</tr>
+		<tr>
+			<td>CamRotateLeftAlt</td>
+			<td rowspan="2">Альт. кнопки поворота<br>угла обзора камеры влево/вправо</td>
+		</tr>
+		<tr>
+			<td>CamRotateRightAlt</td>
+		</tr>
+		<tr>
+			<td>CamSpeedUp</td>
+			<td>Зажимается для ускоренной<br>прокрутки камеры</td>
+		</tr>
+		<tr>
+			<td>CamDefaultPos</td>
+			<td>Cброс обзора камеры в станд. положение</td>
+		</tr>
+		<tr>
+			<td>MinimapZoomIn</td>
+			<td>Увеличение миникарты</td>
+		</tr>
+		<tr>
+			<td>MinimapZoomOut</td>
+			<td>Уменьшение миникарты</td>
+		</tr>
+		<tr>
+			<td>BaseSetGatheringPoint</td>
+			<td>Назначить точку сбора<br>для строящихся роботов</td>
+		</tr>
+		<tr>
+			<td>BaseConstMenuEnter</td>
+			<td>Открыть меню постройки роботов<br>на выделенной базе</td>
+		</tr>
+		<tr>
+			<td>BaseConstMenuLunch</td>
+			<td>Подтвердить постройку робота</td>
+		</tr>
+		<tr>
+			<td>BaseConstMenuIncrease</td>
+			<td>Увеличить число роботов для постройки</td>
+		</tr>
+		<tr>
+			<td>BaseConstMenuDecrease</td>
+			<td>Уменьшить число роботов для постройки</td>
+		</tr>
+		<tr>
+			<td>BaseConstMenuChooseLeft</td>
+			<td>Переключиться не след. шаблон робота</td>
+		</tr>
+		<tr>
+			<td>BaseConstMenuChooseRight</td>
+			<td>Переключиться не пред. шаблон робота</td>
+		</tr>
+		<tr>
+			<td>BuildTurrMenuEnter</td>
+			<td>Меню постройки турелей</td>
+		</tr>
+		<tr>
+			<td>BuildTurrMenuLightCannon</td>
+			<td>Построить легкую пушку</td>
+		</tr>
+		<tr>
+			<td>BuildTurrMenuHeavyCannon</td>
+			<td>Построить тяжелую пушку</td>
+		</tr>
+		<tr>
+			<td>BuildTurrMenuLaserCannon</td>
+			<td>Построить лазерную турель</td>
+		</tr>
+		<tr>
+			<td>BuildTurrMenuMissileCannon</td>
+			<td>Построить ракетную турель</td>
+		</tr>
+		<tr>
+			<td>CallForReinforcements</td>
+			<td>Вызов подкрепления</td>
+		</tr>
+		<tr>
+			<td>UnitInGroupSelect</td>
+			<td>Выбрать юнит из группы на панели<br>справа снизу, зажав данную кнопку<br>и кликая ЛКМ</td>
+		</tr>
+		<tr>
+			<td>SetCtrlGroup</td>
+			<td>Кнопка которую нужно зажать вместе<br>с цифрой для добавления здания в бинд</td>
+		</tr>
+		<tr>
+			<td>UnitSelectPrev</td>
+			<td>Перекл. на собственного робота<br>на карте (в обратном порядке)</td>
+		</tr>
+		<tr>
+			<td>UnitSelectNext</td>
+			<td>Перекл. на собственного робота на карте</td>
+		</tr>
+		<tr>
+			<td>UnitSelectAll</td>
+			<td>Выделить всех собственных роботов на карте</td>
+		</tr>
+		<tr>
+			<td>UnitSetMoveOrder</td>
+			<td>Следовать</td>
+		</tr>
+		<tr>
+			<td>UnitSetStopOrder</td>
+			<td>Остановиться</td>
+		</tr>
+		<tr>
+			<td>UnitSetAttackOrder</td>
+			<td>Атаковать</td>
+		</tr>
+		<tr>
+			<td>UnitSetCaptureOrder</td>
+			<td>Захватить здание</td>
+		</tr>
+		<tr>
+			<td>UnitSetPatrolOrder</td>
+			<td>Патруль</td>
+		</tr>
+		<tr>
+			<td>UnitSetExplodeOrder</td>
+			<td>Подрыв бомбы</td>
+		</tr>
+		<tr>
+			<td>UnitSetRepairOrder</td>
+			<td>Починить</td>
+		</tr>
+		<tr>
+			<td>ChoosedOrderCancel</td>
+			<td>Отмена выбранного приказа</td>
+		</tr>
+		<tr>
+			<td>UnitSetAgressiveBehavior</td>
+			<td>Активировать программу атаки</td>
+		</tr>
+		<tr>
+			<td>UnitSetCaptureBehavior</td>
+			<td>Активировать программу захвата</td>
+		</tr>
+		<tr>
+			<td>UnitSetDefensiveBehavior</td>
+			<td>Активировать программу защиты</td>
+		</tr>
+		<tr>
+			<td>ManualControlEnter</td>
+			<td>Включить ручной режим</td>
+		</tr>
+		<tr>
+			<td>ManualControlEnterAlt</td>
+			<td>Альт. клавиша перехода в ручной режим</td>
+		</tr>
+		<tr>
+			<td>ManualControlFire</td>
+			<td>Кнопка стрельбы в ручном режиме</td>
+		</tr>
+		<tr>
+			<td>ManualControlAutopilot</td>
+			<td>Ручное управление наведением ракет<br>в ручного режиме управления роботом<br>(работает при подключенном моде <a href=#pbhomingmissiles hidefocus="true">PBHomingMissiles</a>)</td>
+		</tr>
+		<tr>
+			<td>ManualControlExplode</td>
+			<td>Подрыв бомбы в ручном режиме</td>
+		</tr>
+		<tr>
+			<td>ManualControlMoveForward</td>
+			<td>Ручной режим, движение вперед</td>
+		</tr>
+		<tr>
+			<td>ManualControlMoveBackward</td>
+			<td>Ручной режим, движение назад</td>
+		</tr>
+		<tr>
+			<td>ManualControlMoveLeft</td>
+			<td>Ручной режим, движение влево</td>
+		</tr>
+		<tr>
+			<td>ManualControlMoveRight</td>
+			<td>Ручной режим, движение вправо</td>
+		</tr>
+		<tr>
+			<td>ManualControlRotateLeft</td>
+			<td>Поворот камеры влево в ручном режиме</td>
+		</tr>
+		<tr>
+			<td>ManualControlRotateRight</td>
+			<td>Поворот камеры вправо в ручном режиме</td>
+		</tr>
+		<tr>
+			<td>ManualControlClimbUp</td>
+			<td>Ручной режим, вид "из за левого плеча"</td>
+		</tr>
+		<tr>
+			<td>ManualControlClimbDown</td>
+			<td>Ручной режим, вид "из за правого плеча"</td>
+		</tr>
+		<tr>
+			<td>ManualControlMoveForwardAlt</td>
+			<td>Ручной режим, движение вперед (альт.)</td>
+		</tr>
+		<tr>
+			<td>ManualControlMoveBackwardAlt</td>
+			<td>Ручной режим, движение назад (альт.)</td>
+		</tr>
+		<tr>
+			<td>ManualControlMoveLeftAlt</td>
+			<td>Ручной режим, движение влево (альт.)</td>
+		</tr>
+		<tr>
+			<td>ManualControlMoveRightAlt</td>
+			<td>Ручной режим, движение вправо (альт.)</td>
+		</tr>
+		<tr>
+			<td>ManualControlRotateLeftAlt</td>
+			<td>Ручной режим, поворот камеры влево (альт.)</td>
+		</tr>
+		<tr>
+			<td>ManualControlRotateRightAlt</td>
+			<td>Ручной режим, поворот камеры вправо (альт.)</td>
+		</tr>
+		<tr>
+			<td>ManualControlClimbUpAlt</td>
+			<td>Ручной режим, поворот камеры вверх (альт.)</td>
+		</tr>
+		<tr>
+			<td>ManualControlClimbDownAlt</td>
+			<td>Ручной режим, поворот камеры вниз (альт.)</td>
+		</tr>
+		<tr>
+			<td>ManualControlSetGun1</td>
+			<td rowspan="5">Ручной режим<br>Вкл./выкл. оружие в слоте 1/2/3/4/5</td>
+		</tr>
+		<tr>
+			<td>ManualControlSetGun2</td>
+		</tr>
+		<tr>
+			<td>ManualControlSetGun3</td>
+		</tr>
+		<tr>
+			<td>ManualControlSetGun4</td>
+		</tr>
+		<tr>
+			<td>ManualControlSetGun5</td>
+		</tr>
+		<tr>
+			<td>ManualControlRearView</td>
+			<td>Ручной режим, вид сзади<br>(работает при зажатии кнопки)</td>
+		</tr>
+		<tr>
+			<td>TakeScreenShot</td>
+			<td>Cохранить скриншот в буфер обмена</td>
+		</tr>
+		<tr>
+			<td>SaveScreenShot</td>
+			<td>Cохранить скриншот в файл</td>
+		</tr>
+		<tr>
+			<td>PauseTheGame</td>
+			<td>Пауза</td>
+		</tr>
+		<tr>
+			<td>DismantleTurret</td>
+			<td>Демонтаж выделенной турели<br>(работает при подключенном моде <a href=#pbsmartturrets hidefocus="true">PBSmartTurrets</a>)</td>
+		</tr>
+		<tr>
+			<td>ManualControlRobotMoveLeft</td>
+			<td>Ручной режим, стрейф влево</td>
+		</tr>
+		<tr>
+			<td>ManualControlRobotMoveRight</td>
+			<td>Ручной режим, стрейф вправо</td>
+		</tr>
+		<tr>
+			<td>ManualControlRobotRotateLeft</td>
+			<td>Ручной режим, поворот влево</td>
+		</tr>
+		<tr>
+			<td>ManualControlRobotRotateRight</td>
+			<td>Ручной режим, поворот вправо</td>
+		</tr>
+		<tr>
+			<td>ManualControlHeliMoveLeft</td>
+			<td rowspan="4">Кнопки для управления вертолетом<br>(юнитом, а не вертолетом подкрепления).<br><br>Вызвать его возможно в тестовом билде</td>
+		</tr>
+		<tr>
+			<td>ManualControlHeliMoveRight</td>
+		</tr>
+		<tr>
+			<td>ManualControlHeliClimbUp</td>
+		</tr>
+		<tr>
+			<td>ManualControlHeliClimbDown</td>
+		</tr>
+		<tr>
+			<td>ManualControlRobotMoveLeftAlt</td>
+			<td rowspan="4">Ручной режим, альт. кнопки движения</td>
+		</tr>
+		<tr>
+			<td>ManualControlRobotMoveRightAlt</td>
+		</tr>
+		<tr>
+			<td>ManualControlRobotRotateLeftAlt</td>
+		</tr>
+		<tr>
+			<td>ManualControlRobotRotateRightAlt</td>
+		</tr>
+		<tr>
+			<td>ManualControlHeliMoveLeftAlt</td>
+			<td rowspan="4">Ручной режим.<br>Альт. клавиши управления вертолетом<br>(юнитом, а не вертолетом подкрепления)</td>
+		</tr>
+		<tr>
+			<td>ManualControlHeliMoveRightAlt</td>
+		</tr>
+		<tr>
+			<td>ManualControlHeliClimbUpAlt</td>
+		</tr>
+		<tr>
+			<td>ManualControlHeliClimbDownAlt</td>
+		</tr>
+		<tr>
+			<td>GameSpeedUp</td>
+			<td>Ускорить игру</td>
+		</tr>
+		<tr>
+			<td>GameSpeedDown</td>
+			<td>Замедлить игру</td>
+		</tr>
+		<tr>
+			<td>GamePause</td>
+			<td>Пауза</td>
+		</tr>
+	</table>
+	</div>
+</div>
+<p class=sheet-spacing>- Возвращены <span class="greenbeige">читы</span>.</p>
+<div>
+	<a href="#" class="spoiler-trigger"><span>Cписок читов:</span></a>
+	<div class="spoiler-block">
+	Для ввода нужно только ввести эти последовательности символов (никаких дополнительных клавиш зажимать не нужно):<br><br>
+	SHOWFPS - отобразить FPS<br>
+	BABKI - ресурсы сторон<br>
+	BUBUBU  (с <span class="beige">пробелом</span> в конце) - список создалелей ПБ<br>
+	INFO  (с <span class="beige">пробелом</span> в конце) - статистика для отладки (число видимых объектов в кадре, источники звука и т.д.)<br>
+	VIDEO - статистика некоторых параметров графики для отладки<br>
+	IAMLOOSER - мгновенная победа<br>
+	AUTO - автобой для игрока (как в демобое)<br>
+	FLYCAM - камера станет управляться автоматически (как в демобое)<br>
+	CRAZYBOT - с базы игрока строится робот с огромным количеством хп, не различающий своих и чужих, не берется под управление<br>
+	HURRY -  мгновенно завершает обратный отсчет до вызова подкрепления<br>
+	MEGABUST - удваивает ХП всех роботов игрока, повторный ввод взорвет всех роботов игрока<br>
+	STATS - открывает окно статистики (как в конце боя)<br>
+	CRASH - крашит ПБ<br>
+	ROCKEFELLER - бесконечные ресурсы для игрока (в том числе работает для логики бота при вводе чита AUTO)<br>
+	</div>
+</div><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbfirstperson class="tooltip-right" data-tooltip="Авторы:&nbsp;Klaxons,&nbsp;Обер">PBFirstPerson</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbfirstperson" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Меняет настройки камеры, позволяя использовать вид "от первого лица". Вид "от первого лица" будет доступен при максимальном приближении камеры в режиме ручного управления юнитом.<br><br>
+<div align="center"> 
+<video loop autoplay muted playsinline style="width: 100%; max-width: 864px;">
+<source src="webm/universe_pbfirstperson.webm" type="video/webm"/>
+</video>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbhelpfromabove class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">PBHelpFromAbove</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbhelpfromabove" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Повышает количество и качество роботов, получаемых игроком при вызове подкрепления.<br>
+Шаблоны доставляемых роботов в нём пересмотрены, а лимит "очков подкрепления" увеличен примерно в полтора раза.<br><br>
+Кроме того, мод добавляет новые головы <span class="beige">"Репаратор"</span>, автоматически восстанавливающие роботу 3% хп/сек.<br>
+Они выдаются только ремонтникам игрока из вызванных подкреплений (выбрать их при постройке нельзя).<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="324/164"
+		data-maxwidth="324"
+		data-maxheight="100%"
+		div align="left"
+		data-nav="thumbs">
+		<img src="img/universe_pbhelpfromabove1.jpg">
+		<img src="img/universe_pbhelpfromabove2.jpg">
+		<img src="img/universe_pbhelpfromabove3.jpg">
+		<img src="img/universe_pbhelpfromabove13.jpg">
+		<img src="img/universe_pbhelpfromabove4.jpg">
+		<img src="img/universe_pbhelpfromabove5.jpg">
+		<img src="img/universe_pbhelpfromabove6.jpg">
+		<img src="img/universe_pbhelpfromabove10.jpg" data-caption="Автоматически чинит себя на 3% хп/сек">
+		<img src="img/universe_pbhelpfromabove8.jpg" data-caption="Автоматически чинит себя на 3% хп/сек">
+		<img src="img/universe_pbhelpfromabove9.jpg" data-caption="Автоматически чинит себя на 3% хп/сек">
+		<img src="img/universe_pbhelpfromabove7.jpg">
+		<img src="img/universe_pbhelpfromabove11.jpg">
+		<img src="img/universe_pbhelpfromabove12.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbhomingmissiles class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">PBHomingMissiles</a></b> &gt; <a class=external href="https://youtu.be/xVPpDea9l08" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbhomingmissiles" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет самонаведение ракетницам, которые используют роботы, и стационарным ракетным турелям. Ракетные турели обладают лучшим самонаведением, а потому становятся значительно опаснее, что также сказывается и на их стоимости. Кроме того, нажатием <span class="beige">ПКМ</span> можно активировать режим ручного управления наведением ракет из ручного режима управления роботом.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbmydesigns class="tooltip-right" data-tooltip="Авторы:&nbsp;Klaxons,&nbsp;Обер">PBMyDesigns</a></b> &gt; <a class=external href="https://youtu.be/XLKQJVQkog0" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbmydesigns" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Теперь последние <span class="beige">10</span> чертежей из списка постройки завода будут автоматически сохраняться в файл "RobotsCFG.txt", который находится в игровой папке в "Документах" пользователя. Чертежи сохраняются при каждом завершении планетарного боя, включая экстренное закрытие игры через Alt+F4.<br><br>
+В момент запуска планетарного боя все сохранённые чертежи будут автоматически загружены в память завода, а в качестве активного будет выбран последний использованный в предыдущем бою чертёж.
+Изменить максимальное число сохраняемых чертежей можно в файле "data.txt", который находится в папке "CFG\Rus\Robots" данного мода.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbnewcolorblack class="tooltip-right" data-tooltip="Автор:&nbsp;PurMurTail">PBNewColorBlack</a></b> &gt; <a class=external href="https://youtu.be/O8_VH0ac-Pk" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbnewcolorblack" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет цвет роботов и зданий игрока на черный.<br>
+<div align="left"><br>
+<img src="img/universe_pbnewcolor_black.jpg" width="376" height="276" style="margin-left:-5px;"><br>
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbnewcolorblue class="tooltip-right" data-tooltip="Автор:&nbsp;PurMurTail">PBNewColorBlue</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbnewcolorblue" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет цвет роботов и зданий игрока на лазурный.<br>
+<div align="left"><br>
+<img src="img/universe_pbnewcolor_blue.jpg" width="376" height="276" style="margin-left:-5px;"><br>
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbnewcolorcyan class="tooltip-right" data-tooltip="Автор:&nbsp;PurMurTail">PBNewColorCyan</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbnewcolorcyan" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет цвет роботов и зданий игрока на светло-голубой.<br>
+<div align="left"><br>
+<img src="img/universe_pbnewcolor_cyan.jpg" width="376" height="276" style="margin-left:-5px;"><br>
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbnewcolordomblue class="tooltip-right" data-tooltip="Автор:&nbsp;PurMurTail">PBNewColorDomBlue</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbnewcolordomblue" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет цвет роботов и зданий игрока на синий. Можно использовать для карт, где нет келлероидов в качестве противников. В других случаях включать не рекомендуется.<br>
+<div align="left"><br>
+<img src="img/universe_pbnewcolor_domblue.jpg" width="376" height="276" style="margin-left:-5px;"><br>
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbnewcolordomgreen class="tooltip-right" data-tooltip="Автор:&nbsp;PurMurTail">PBNewColorDomGreen</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbnewcolordomgreen" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет цвет роботов и зданий игрока на зеленый. Можно использовать для карт, где нет терроноидов в качестве противников. В других случаях включать не рекомендуется.<br>
+<div align="left"><br>
+<img src="img/universe_pbnewcolor_domgreen.jpg" width="376" height="276" style="margin-left:-5px;"><br>
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbnewcolordomred class="tooltip-right" data-tooltip="Автор:&nbsp;PurMurTail">PBNewColorDomRed</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbnewcolordomred" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет цвет роботов и зданий игрока на красный. Можно использовать для карт, где нет блазероидов в качестве противников. В других случаях включать не рекомендуется.<br>
+<div align="left"><br>
+<img src="img/universe_pbnewcolor_domred.jpg" width="376" height="276" style="margin-left:-5px;"><br>
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbnewcolormix class="tooltip-right" data-tooltip="Автор:&nbsp;PurMurTail">PBNewColorMix</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbnewcolormix" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет цвет роботов и зданий игрока на смешанный. Корпуса будут белого цвета, а шасси и некоторое оружие - синего. Это пример того, как можно использовать расцветки из разных папок.
+<div align="left"><br>
+<img src="img/universe_pbnewcolor_colormix.jpg" width="376" height="276" style="margin-left:-5px;"><br>
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbnewcolorpink class="tooltip-right" data-tooltip="Автор:&nbsp;PurMurTail">PBNewColorPink</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbnewcolorpink" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет цвет роботов и зданий игрока на розовый.<br>
+<div align="left"><br>
+<img src="img/universe_pbnewcolor_pink.jpg" width="376" height="276" style="margin-left:-5px;"><br>
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbnewcolorsov class="tooltip-right" data-tooltip="Автор:&nbsp;PurMurTail">PBNewColorSov</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbnewcolorsov" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет цвет роботов и зданий игрока на оливковый.<br>
+<div align="left"><br>
+<img src="img/universe_pbnewcolor_sov.jpg" width="376" height="276" style="margin-left:-5px;"><br>
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbnewcolorviolet class="tooltip-right" data-tooltip="Автор:&nbsp;PurMurTail">PBNewColorViolet</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbnewcolorviolet" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет цвет роботов и зданий игрока на фиолетовый.<br>
+<div align="left"><br>
+<img src="img/universe_pbnewcolor_violet.jpg" width="376" height="276" style="margin-left:-5px;"><br>
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbnewcolorwhite class="tooltip-right" data-tooltip="Автор:&nbsp;PurMurTail">PBNewColorWhite</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbnewcolorwhite" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Заменяет цвет роботов и зданий игрока на белый. Добавляет на корпуса эмблему пиратского клана.<br>
+<div align="left"><br>
+<img src="img/universe_pbnewcolor_white.jpg" width="376" height="276"><br>
+</div>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbnewmaps class="tooltip-right" data-tooltip="Авторы:&nbsp;DoctorM,&nbsp;mivulf,&nbsp;Данила,&nbsp;Автовор,&nbsp;ReXaN,&nbsp;Hater,&nbsp;кнопочник&nbsp;4,&nbsp;Danila015,&nbsp;Karanelus,&nbsp; Elemental&nbsp;Games&nbsp;Community">PBNewMaps</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbnewmaps" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет в игру <span class="beige">58</span> новых карт планетарных боев, включая те, что были добавлены в "Космические рейнджеры HD: Революция" изначально, но по различным причинам не вошли в финальную версию.<br><br>
+Также мод включает несколько оригинальных, но переработанных для лучшей играбельности планетарных карт:<br><br>
+- Холодный синтез<br>
+- Пляжи Мауна-Роа<br>
+- Мусор<br><br>
+<!-- 
+<img src="img/emb/peleng.png" width="21">
+<img src="img/emb/maloc.png" width="21">
+<img src="img/emb/people.png" width="21">
+<img src="img/emb/fei.png" width="21">
+<img src="img/emb/gaal.png" width="21">
+<img src="emb/pitateclan.png" width="21">
+ -->
+<table class=param cellspacing=0 cellpadding=0>
+	 <tr>
+	 	 <th style="text-align:left"><span class="nametop">Название</span></th>
+	 	 <th><span class="nametop">Заказчик</span></th>
+	 	 <th><span class="nametop">Раса игрока</span></th>
+	 	 <th><span class="nametop">Статус игрока</span></th>
+	 	 <th><span class="nametop">Мин. побед нужно</span></th>
+	 	 <th><span class="nametop">После освобождения</span></th>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Артобстрел</td>
+	 	 <td><img src="img/emb/peleng.png" width="21"><img src="img/emb/maloc.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>2</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Архипелаг Сеазилос</td>
+	 	 <td><img src="img/emb/gaal.png" width="21"><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>14</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Биатлон</td>
+	 	 <td><img src="img/emb/maloc.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>23</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Битва на болотах</td>
+	 	 <td><img src="img/emb/fei.png" width="21"><img src="img/emb/peleng.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>22</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Бой в сумерках</td>
+	 	 <td><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>53</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Болото призраков</td>
+	 	 <td><img src="img/emb/people.png" width="21"><img src="img/emb/peleng.png" width="21"></td>
+	 	 <td><img src="img/emb/gaal.png" width="21"><img src="img/emb/people.png" width="21"><img src="img/emb/peleng.png" width="21"></td>
+	 	 <td>Любой</td>
+	 	 <td>2</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Великий суп</td>
+	 	 <td><img src="img/emb/maloc.png" width="21"></td>
+	 	 <td>Любая, кроме<img src="img/emb/maloc.png" width="21" style="vertical-align:middle; margin-left:3px;"></td>
+	 	 <td>Всем, кроме пиратов</td>
+	 	 <td>3</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Горные чертоги</td>
+	 	 <td><img src="img/emb/gaal.png" width="21"><img src="img/emb/fei.png" width="21"><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>15</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Дендропарк</td>
+	 	 <td><img src="img/emb/gaal.png" width="21"><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>6</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Дюна</td>
+	 	 <td><img src="img/emb/people.png" width="21"><img src="img/emb/peleng.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Торговец, воин</td>
+	 	 <td>14</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Железные племена</td>
+	 	 <td><img src="img/emb/fei.png" width="21"><img src="img/emb/peleng.png" width="21"></td>
+	 	 <td>Любая, кроме <img src="img/emb/people.png" width="21" style="vertical-align:middle; margin-left:3px;"></td>
+	 	 <td>Любой</td>
+	 	 <td>3</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Заброшенный тоннель</td>
+	 	 <td><img src="img/emb/gaal.png" width="21"><img src="img/emb/fei.png" width="21"><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Воин</td>
+	 	 <td>12</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Заброшка</td>
+	 	 <td>Любой, кроме<img src="img/emb/people.png" width="21" style="vertical-align:middle; margin-left:3px;"></td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>12</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Завод "Матрица"</td>
+	 	 <td><img src="img/emb/peleng.png" width="21"></td>
+	 	 <td><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Пират</td>
+	 	 <td>15</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Запределье</td>
+	 	 <td><img src="img/emb/gaal.png" width="21"><img src="img/emb/fei.png" width="21"><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>22</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Затопленный карьер</td>
+	 	 <td><img src="img/emb/people.png" width="21"><img src="img/emb/peleng.png" width="21"><img src="img/emb/maloc.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>13</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Зона дуэлей</td>
+	 	 <td><img src="img/emb/peleng.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>8</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Игра в домики</td>
+	 	 <td><img src="img/emb/fei.png" width="21"><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Пират, торговец</td>
+	 	 <td>3</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Испорченный отдых</td>
+	 	 <td><img src="img/emb/peleng.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Воин, торговец</td>
+	 	 <td>14</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Карантинная зона</td>
+	 	 <td><img src="img/emb/fei.png" width="21"><img src="img/emb/peleng.png" width="21"><img src="img/emb/maloc.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>21</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Катаклизм</td>
+	 	 <td>Любой</td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>35</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Кимберлит</td>
+	 	 <td><img src="img/emb/fei.png" width="21"><img src="img/emb/people.png" width="21"></td>
+	 	 <td><img src="img/emb/gaal.png" width="21"><img src="img/emb/people.png" width="21"><img src="img/emb/maloc.png" width="21"></td>
+	 	 <td>Любой</td>
+	 	 <td>11</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Колумбия</td>
+	 	 <td><img src="img/emb/peleng.png" width="21"></td>
+	 	 <td>Любая, кроме <img src="img/emb/gaal.png" width="21" style="vertical-align:middle; margin-left:3px;"></td>
+	 	 <td>Пират</td>
+	 	 <td>43</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Коммандо</td>
+	 	 <td>Любой</td>
+	 	 <td>Любая</td>
+	 	 <td>Воин</td>
+	 	 <td>56</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Комплекс</td>
+	 	 <td><img src="img/emb/fei.png" width="21"></td>
+	 	 <td><img src="img/emb/gaal.png" width="21"><img src="img/emb/fei.png" width="21"><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Торговец, воин</td>
+	 	 <td>5</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Комплекс "Армата"</td>
+	 	 <td><img src="img/emb/gaal.png" width="21"><img src="img/emb/fei.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>17</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Кродат</td>
+	 	 <td>Любой</td>
+	 	 <td>Любая</td>
+	 	 <td>Пират</td>
+	 	 <td>18</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Курганы</td>
+	 	 <td><img src="img/emb/peleng.png" width="21"></td>
+	 	 <td>Любая, кроме <img src="img/emb/gaal.png" width="21" style="vertical-align:middle; margin-left:3px;"></td>
+	 	 <td>Пират</td>
+	 	 <td>5</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Лазурные берега</td>
+	 	 <td><img src="img/emb/gaal.png" width="21"><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая, кроме <img src="img/emb/peleng.png" width="21" style="vertical-align:middle; margin-left:3px;"></td>
+	 	 <td>Любой</td>
+	 	 <td>6</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Легкая прогулка</td>
+	 	 <td>Любой</td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>2</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Ледяная жила</td>
+	 	 <td>Любой</td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>18</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Операция "Античип"</td> 
+	 	 <td><img src="img/emb/gaal.png" width="21"></td>
+	 	 <td><img src="img/emb/gaal.png" width="21"><img src="img/emb/fei.png" width="21"><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Торговец, воин</td>
+	 	 <td>12</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Операция "Сволочь"</td>
+	 	 <td><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Воин</td>
+	 	 <td>24</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Операция "Слон"</td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>Воин</td>
+	 	 <td>33</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Операция "Хруст"</td>
+	 	 <td><img src="img/emb/fei.png" width="21"><img src="img/emb/people.png" width="21"><img src="img/emb/peleng.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>2</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Островные войны</td>
+	 	 <td><img src="img/emb/peleng.png" width="21"></td>
+	 	 <td>Любая, кроме <img src="img/emb/peleng.png" width="21" style="vertical-align:middle; margin-left:3px;"></td>
+	 	 <td>Торговец, воин</td>
+	 	 <td>15</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+		<td style="text-align:left">Остров Доманский</td>
+	 	 <td><img src="img/emb/peleng.png" width="21"></td>
+	 	 <td>Любая, кроме <img src="img/emb/fei.png" width="21" style="vertical-align:middle; margin-left:3px;"></td>
+	 	 <td>Торговец, воин</td>
+	 	 <td>10</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Остров доминаторов</td>
+	 	 <td><img src="img/emb/fei.png" width="21"><img src="img/emb/peleng.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Воин</td>
+	 	 <td>11</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Пещерные войны</td>
+	 	 <td><img src="img/emb/fei.png" width="21"><img src="img/emb/people.png" width="21"></td>
+	 	 <td><img src="img/emb/gaal.png" width="21"><img src="img/emb/fei.png" width="21"><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Торговец</td>
+	 	 <td>16</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Плита</td>
+	 	 <td><img src="img/emb/fei.png" width="21"><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>18</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Подземная фабрика</td>
+	 	 <td><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Торговец</td>
+	 	 <td>4</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Подсобка</td>
+	 	 <td>Любой, кроме <img src="img/emb/maloc.png" width="21" style="vertical-align:middle; margin-left:3px;"></td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>32</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Последний форпост</td>
+	 	 <td><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Воин</td>
+	 	 <td>20</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Проект "Эволюция"</td>
+	 	 <td><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>9</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Райские кущи</td>
+	 	 <td><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Торговец, воин</td>
+	 	 <td>13</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Ракетная база</td>
+	 	 <td>Любой, кроме <img src="img/emb/maloc.png" width="21" style="vertical-align:middle; margin-left:3px;"></td>
+	 	 <td>Любая, кроме <img src="img/emb/maloc.png" width="21" style="vertical-align:middle; margin-left:3px;"></td>
+	 	 <td>Любой</td>
+	 	 <td>33</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Рыжий лес</td>
+	 	 <td><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>14</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Ряна-Модин</td>
+	 	 <td><img src="img/emb/maloc.png" width="21"></td>
+	 	 <td><img src="img/emb/people.png" width="21"><img src="img/emb/peleng.png" width="21"><img src="img/emb/maloc.png" width="21"></td>
+	 	 <td>Воин</td>
+	 	 <td>6</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Сборочная платформа</td>
+	 	 <td><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Любой</td>
+	 	 <td>32</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Секретные разработки</td>
+	 	 <td><img src="img/emb/gaal.png" width="21"><img src="img/emb/fei.png" width="21"><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Воин, торговец</td>
+	 	 <td>16</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Скважина</td>
+	 	 <td><img src="img/emb/gaal.png" width="21"><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Воин</td>
+	 	 <td>15</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Смерть ресурсам!</td>
+	 	 <td><img src="img/emb/maloc.png" width="21"></td>
+	 	 <td>Любая, кроме <img src="img/emb/maloc.png" width="21" style="vertical-align:middle; margin-left:3px;"></td>
+	 	 <td>Любой</td>
+	 	 <td>4</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Снегопарк</td>
+	 	 <td>Любой, кроме <img src="img/emb/maloc.png" width="21" style="vertical-align:middle; margin-left:3px;"></td>
+	 	 <td>Любая</td>
+	 	 <td>Воин</td>
+	 	 <td>15</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Схрон</td>
+	 	 <td><img src="img/emb/fei.png" width="21"></td>
+	 	 <td><img src="img/emb/people.png" width="21"><img src="img/emb/peleng.png" width="21"><img src="img/emb/maloc.png" width="21"></td>
+	 	 <td>Воин</td>
+	 	 <td>27</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Трансфакторный маяк</td>
+	 	 <td><img src="img/emb/gaal.png" width="21"><img src="img/emb/fei.png" width="21"><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Торговец, воин</td>
+	 	 <td>22</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">У краткое</td>
+	 	 <td><img src="img/emb/peleng.png" width="21"></td>
+	 	 <td>Любая, кроме <img src="img/emb/peleng.png" width="21" style="vertical-align:middle; margin-left:3px;"></td>
+	 	 <td>Любой</td>
+	 	 <td>37</td>
+	 	 <td>Да</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Холодильник</td>
+	 	 <td><img src="img/emb/people.png" width="21"><img src="img/emb/peleng.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Пират</td>
+	 	 <td>12</td>
+	 	 <td>Нет</td>
+	 </tr>
+	 <tr>
+	 	 <td style="text-align:left">Яйца дракона</td>
+	 	 <td><img src="img/emb/gaal.png" width="21"><img src="img/emb/fei.png" width="21"><img src="img/emb/people.png" width="21"></td>
+	 	 <td>Любая</td>
+	 	 <td>Торговец, воин</td>
+	 	 <td>10</td>
+	 	 <td>Да</td>
+	 </tr>
+</table>
+<div><br>
+	<a href="#" class="spoiler-trigger"><span>Описание карт:</span></a>
+	<div class="spoiler-block">
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tbody><tr> 
+<br>
+<td class="justify" valign="top"><img src="img/pb/Bombardment.jpg" border="0" height="137" width="139" class="float"><span class="title-blue">Артобстрел</span><br>
+<br>
+<br>
+Знаете, рейнджер, еще до появления защитных полей третьего поколения в армии действовал такой тип оружия, как ствольная артиллерия. У нас она дожила практически до середины клисанской войны, но, в конце концов, все же была списана. Сейчас же оказалось, что мы едва ли не единственная планета, не пустившая свои орудия на переплавку, и они, как раритет и антиквариат, стоят бешеных денег!<br>
+Одна только проблема - на острове, где мы в свое время свалили списанные пушки, сейчас продолжают хозяйничать доминаторы. Да, вы очень сообразительный гуманоид - у нас таких раньше на кол сажали... Шутка. Вы правильно угадали, родине в нашем лице нужна ваша помощь.
+</td></tr></tbody></table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Seazilos_Archipelago.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Архипелаг Сеазилос</span><br><br>
+				О, рейнджер, хорошо, что вы спросили, у нас как раз сейчас имеется одна очень серьёзная проблема!<br>
+				Решили мы тут, значит, обустроить публичный ландшафтный парк на Сеазиловых островах. И тут выяснилось, что какой-то гадкий миллиардер уже облюбовал этот архипелаг под свой личный закрытый курорт! Мы, разумеется, подобного не допустили, но негодяй развязал против нас судебный процесс, а когда понял, что проигрывает, стал угрожать, ссылаясь на что-то непонятное. Вскоре, однако, планету он покинул, и мы даже начали забывать об инциденте, но не тут-то было!<br>
+				Через несколько недель после его отлёта на острова была доставлена большая партия стройматериалов странного вида с пеленгской маркировкой. К тому моменту строительство курорта уже было заморожено, а возведённые постройки готовились к скорому сносу, но прибытие посылки нарушило наши планы. Буквально на следующий день после отбытия транспорта, доставившего груз, наши военные радары издали тревожный сигнал - доминаторы! И не где-нибудь, а прямо посреди того самого архипелага! Оказывается, под видом стройматериалов эта подлая тварь протащила к нам на планету настоящих терроноидов! К моменту, когда мы их обнаружили, на островах уже стояло множество готовых к массовому производству сборочных баз, однако и это ещё не всё!<br>
+				Пока терроноиды осваивали острова, туда же каким-то образом смогли проникнуть и другие доминаторы. И что самое страшное: келлероиды сумели соорудить огромный дистанционный программатор, способный деактивировать сборочные базы для их последующего захвата на очень большом расстоянии. А это уже, как вы понимаете, угроза планетарного или даже всесистемного масштаба!<br>
+				К настоящему моменту мы уже развернули целую военную операцию, первоочередной задачей которой является уничтожение этой опаснейшей конструкции. Призываем вас, как опытного стратега, принять на себя командование вспомогательным отрядом боевых роботов на архипелаге, и тем самым помочь нам, сосредоточив всё внимание доминаторов на себе.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Biathlon.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Биатлон</span><br><br>
+				Да, конечно. На севере нашей планеты есть город Ханто-Рамсийск. В его окрестностях построен суперсовременный стадион, на котором мы круглый год проводим соревнования по биатлону. К несчастью, доминаторам чем-то понравился этот участок, и они высадили там свои десантные отряды. В результате, как вы понимаете, срываются крупные соревнования, а также, что немаловажно - рекламные контракты с пеленгами, что очень бьет по нашему карману. Как вы понимаете, оружие массового поражения здесь применять нецелесообразно, поэтому мы и пригласили рейнджера, знающего толк в планетарных битвах. Вот вам шапка-ушанка, тулуп и валенки, сойдете за местного жителя, если что. Может, доминаторы вас и пощадят. Да не тряситесь вы так, это же малокский юмор, у нас наготове спаскоманда - чуть что, вас сразу же выдернут из пекл... В общем, как, согласны?
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Battle_in_the_Swamps.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Битва на болотах</span><br><br>
+				Хмм, задание-задание... Какое же вам можно дать задание... О, нашёл!<br>
+				На естественном спутнике нашей планеты уже довольно давно были обнаружены залежи ценных минералов. Для добычи минералов мы развернули там строительство сборочных баз, на которых в дальнейшем должно было быть налажено производство роботов-шахтёров. Однако, из-за сильной заболоченности спутника наведение подземных коммуникаций затянулось, и как раз в этот момент на нашу систему совершили нападение доминаторы.<br>
+				Вплоть до освобождения системы всякая связь со спутником оказалась утрачена, и за это время некоторые базы были захвачены и достроены нашим врагом. Теперь же, когда система вновь вернулась в наши руки, пришло время напомнить доминаторам, что брать чужое - нехорошо.<br>
+				Вас, рейнджер, мы могли бы поставить во главе операции по освобождению спутника. Вы заинтересованы?
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Dusk_Battle.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Бой в сумерках</span><br><br>
+				Проходите, проходите, не стесняйтесь, сейчас вверну еще одну лампочку, а то мне не видно вашего лица. Вот, так лучше... Как вы, наверно, заметили, уважаемый рейнджер, у нас тут нехватка электроэнергии. Видите ли, в чем дело, наша планета не вращается вокруг своей оси, поэтому ровно половина планеты всегда освещена солнцем, а другая - нет. Но это даже к лучшему, потому что если бы наша планета вращалась, то жизни бы на ней не было. Что поделать, у нас всегда ночь, темнота. А вы слышали такую древнюю человеческую поговорку - "Темнота - друг молодежи"? Да, да, именно поэтому у нас такие высокие темпы прироста населения! Так вот, вся наша система энергопитания существует за счёт солнечных батарей, расположенных на освещенной стороне планеты, а основные генераторы и станции электропередач находятся на небольшом островке, расположенном на границе света и тени. И вот незадача, именно этот остров выбрали доминаторы для установки своих баз. Видимо, их приманило большое количество доступной энергии. В результате их вторжения мы практически лишились света в городах, и теперь темпы прироста населения еще больше увеличатся... Куда, спрашивается, мы будем девать такую прорву народа, а? Они же заполонят всю планету! Я вас прошу, окажите нам услугу, избавьте нас от демографического взрыва, уничтожьте доминаторов. В качестве вознаграждения правительство выплатит вам кругленькую сумму... Да что это такое, всюду округлые формы... В общем, за успешно выполненное задание мы заплатим очень хорошо! Ну, так как, вы согласны?
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Swamp_of_Ghosts.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Болото призраков</span><br><br>
+				Вы, рейнджер, конечно же, не в курсе, каково это - владеть обширными фамильными землями. По-настоящему обширными! Местность площадью в четыре миллиона гектар, включая крупное озеро размером в полтора миллиона, к северу от нашей столицы. Всё это сейчас моя земля. Гордость и обуза. Охрана, уход за садами и поместьями, приёмы гостей - всё это постепенно становится обременительным даже для меня. Нет, вы только не подумайте плохого - мой доход неуклонно растёт. Всё дело во внеплановых поисковых патрулях, которые повысили мои расходы аж в пять с лишним раз!<br>
+				Но давайте по порядку. То озеро в моих владениях заболоченное и имеет множество крохотных островков среди топей, а из-за постоянных туманов видимость там крайне паршивая. Так вот, в последнее время в новостях завирусились сообщения о призраках, которых якобы можно лицезреть по ночам. Я вначале тоже было думал, что это всё монтаж и фейк, пока не увидел сам. Стрёмная хрень, доложу я вам.<br>
+				Сперва, однако, я этому даже обрадовался. Повысился приток туристов в приозёрных отелях, но очень скоро меня стало донимать военное ведомство. Вояки полагали, что на моём озере завелись доминаторы. Точнее, у них имелись определённые подозрения в присутствии их малых разведывательных и строительных машин. Густые туманы создают помехи как для визуального наблюдения, так и для радиолокации, так что ведомство потребовало от меня организовать регулярные поисковые патрули. В случае отказа мне грозили полномасштабной военной операцией, которая бы распугала всех туристов и превратила многочисленные санаторные зоны в выжженные пепелища.<br>
+				Но просто так я с этим мириться не собираюсь. Я кое-где прикупил себе модульных роботов и поддержанную сборочную базу. Под видом перевоза стройматериалов я собираюсь доставить её в указанное место в случае, если мои патрули засекут врага. Вам же я предлагаю отправиться в совместное путешествие - мы будем искать, а вы - убивать. Вы же разбираетесь в модульных роботах, рейнджер? Хорошо. Потом мы после вас всё почистим, уберём, замажем тиной плазменные прожоги, и покажем военным экспертам чистую нетронутую природу. Ну и, конечно, про награду не забывайте. Я аристократ не жадный. Если откажетесь - найду другого стратега.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Great_Soup.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Великий суп</span><br><br>
+				Дур-р-рацкий вопрос! О какой работе может идти речь в такой праздник?!<br>
+				Так вы не знаете? Это стыд и позор - не знать о дне Великого Супа. Минуту... А-а, так вы же не с нашей планеты. Ну, тогда простительно. Но уверяю – это надо знать, это видеть надо. Кабум, врубай трансляцию.<br>
+				Бах! Тр-р-ресь!<br>
+				*помехи*<br>
+				-О Великий суп наварили!<br>
+				-О Шикарный Суп наварили!<br>
+				-Ешь Суп, горячий Суп.<br>
+				-Суп. Гор-рячий Суп...<br>
+				Восхищены? Небось, позавидовали габаритам участников? Это праздник Великого Супа – готовка священного малокского блюда, кулинарный праздник, сравнимый лишь с «Большим зажором». В последнее время мы бьем рекорды по размеру главного котла, и на Багровой площади голове негде упасть – пол столицы там стоит. И не один обжора не останется без порции – котел в этом году вообще размером с дом.<br>
+				Я не привык доверять важные дела всяким инопланетным рейнджерам, но раз вы так просите, и походу поняли всю важность этого дня, поручу вам это.<br>
+				Так вот, этот праздник стал настолько популярным, что нынче проводится у нас во всех крупных городах. Мало того, он настолько заинтересовал коалиционное Общество гурманов, что к нам на этот раз прилетела настоящая делегация из дегустаторов разных рас! Думали, они нормально придут на Багровую площадь – так нет же, эти неженки до дрожи в коленях боятся давки и толпы. Отказать мы им не можем, пришлось варить еще один Великий суп, аж на острове в море. Для дегустаторов, да пары сотен наших моряков.<br>
+				Но этот остров только что посмели захватить доминаторы! И не какие-нибудь, а красные! Бет... Блазероиды, или как их там. Даже они знают толк в еде. Я предлагаю вам немедленно перебить всех красных железяк в кратчайшие сроки, за солидную плату.<br>
+				Если не уверены в себе, лучше летите дальше, права на ошибку у вас нет.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Mountain_Halls.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Горные чертоги</span><br><br>
+				На нашей планете есть горный хребет с рыхлыми почвами, в которых очень удобно рыть туннели. К чему я это говорю? Да просто во время оккупации доминаторы это сделали! Эти терроноиды вырыли в толще заснеженных гор базу и очень хорошо там устроились. Мы ничего и не заметили бы, если бы не группировка келлероидов, которая решила захватить эту базу. Всё это ставит под угрозу добычу редких кристаллов в этих горах, кстати, доминаторы тоже этим занялись. Может, они за этим к нам пожаловали? Как бы то ни было, но база пока не достроена, что даёт нам, то есть вам, возможность провести быструю атаку. И вот ещё: мы можем выделить для этой операции только несколько боевых роботов, все остальное вам придется добыть в бою. Думаю, такому великому стратегу это не составит большого труда. Вы согласны, рейнджер?
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Arboretum.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Дендропарк</span><br><br>
+				А любите ли вы, рейнджер, прогуливаться по тропинкам тенистого леса? Не голопроекции, а настоящего лесопарка, в котором можно вдоволь насладиться спокойным отдыхом от опасных космических приключений? Наша планета как раз предоставляет всем желающим такую возможность.<br>
+				На одном из местных островов расположен роскошный дендропарк, на всю Галактику известный своим разнообразием зелёной растительности. Дендропарк открыт, и принимает под свои кроны посетителей в любое время. Вернее, до недавних событий принимал...<br>
+				Примерно месяц назад в нём стали происходить необъяснимые вещи. Часть деревьев начала расти вверх с ужасающей быстротой, за считанные недели вымахивая ввысь до огромных размеров. Учёные-ботаники приступили к изучению феномена, но вскоре оказалось, что этим же делом заинтересовались и другие учёные... Синего цвета, и целиком сделанные из металла. Поначалу их не воспринимали всерьёз, но когда на острове вдруг "выросла" целая сборочная база, из которой рекой потекли келлероиды, стало совершенно не до смеха. Мы спешно эвакуировали научную группу, персонал и посетителей, а доминаторы, к тому времени, уже полностью наводнили собой остров. И, судя по всему, делиться результатами своих исследований они не намерены. А парк, тем временем, неуклонно гибнет.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Dune.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Дюна</span><br><br>
+				Ну чтож, рейнджер, как вы относитесь к вымирающим видам? Что? Говорите, вы к вымирающим видам не относитесь вообще? Ну да, конечно, но есть ведь в галактике и более беззащитные существа, чем разумные гуманоиды... Ну, скажем, гигантские подземные черви-убийцы. Да, вы не ослышались - из-за сокращения площадей песчаных пустынь и красных зарослей, солончаковых оазисов, являющихся естественной средой обитания этих чудных тва... существ, они почти исчезли с лица нашей планеты, и сохранились лишь на засушливом острове Арахис. Но и этого было мало - после очередной атаки доминаторов на нашу систему, мы обнаружили на этом острове десант этих тварей. Конечно, сами они, наверное, тоже уже не рады, что выбрали для своих целей столь шаткую почву, но в конечном счёте в противостоянии с червями победит все же техника, а мы этого допустить не можем, тем более, что местные аборигены, пустынное племя гордонов, считает этих червей священными кем-то там, и смертельно обидится на нас в случае их исчезновения. Учитывая, что их в десять раз больше чем нас, отомстить обидчикам им будет вполне по силам.<br>
+				Думаю, вы уже догадались, что это на ваши плечи должна лечь эта ноша - защитить червей, ну, и, как следствие, наши глотки и черепа от ножей и монтировок гордонов. И поверьте, награда того будет стоить.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Iron_Tribes.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Железные племена</span><br><br>
+				Есть работа на одном удалённом тропическом заповеднике. Заповедник раскинулся на живописном Мелиазийском архипелаге, посреди одного из самых крупных океанов на нашей планете. Однако, прежде чем вы приступите к делу, позвольте поведать вам одну историю об этом удивительном месте.<br>
+				Как хорошо вам известна история эпохи ранней космонавтики людей, а конкретно начала освоения землянами дальнего космоса? А про Войну с ботами что-нибудь слышали? Всё началось в середине XXII века, когда для освоения и колонизации новых планет с Земли было отправлено четыре больших, по тем меркам, экспедиционных судна. Увы, но экспедицию направленную в нашу систему ожидал крах. Экипаж обнаружил признаки разумной жизни на этой планете - нашу скромную инфраструктуру тех времён - и решил задержаться на некоторое время на орбите, дабы попытаться установить с нашими предками контакт. Однако пока земляне совершали необходимые манёвры, их корабль засекли боты - наш общий враг тех времён. Очень скоро земное судно было подбито, а всякий контакт с ним потерян.<br>
+				Во всех официальных отчётах и новостях бинарным по стеклянному намагничено: "Все инопланетные колонисты погибли" - но некоторое время назад группа учёных-натуралистов выяснила, что та древняя история на этом отнюдь не закончилась. Оказалось, что часть людей всё-таки пережила крушение, успев эвакуироваться на уцелевшей после атаки спасательной капсуле. Когда капсула упала в воду, она, из-за полученных ранее повреждений, затонула, и угодила в изолированную подводную пещеру. По счастью, в капсуле был предусмотрен небольшой запас продовольствия и медикаментов, а также имелись примитивные акваланги, благодаря которым людям удалось выбраться на поверхность и доплыть до расположенных неподалёку от места крушения необитаемых островов.<br>
+				Дальнейшее выживание людей стало возможным лишь потому, что среди медикаментов оказались припасены специальные мутагены и иммуномодуляторы, позволившие им употреблять в пищу здешнюю морскую живность, при этом не погибая от неизвестных болезней и аллергии. А вот с техникой, электроникой и информационными носителями дела, напротив, обстояли скверно. Почти все имевшееся у людей личные гаджеты, которые они успели прихватить с собой в капсулу, очень скоро вышли из строя. И вот, спустя всего несколько тёмных веков полной изоляции, теперь уже бывшие земляне одичали до безобразия. Мутировавшие от не вполне безобидных препаратов и близкородственных связей, утратившие большую часть своих знаний, в особенности научно-технических, они начали жить общинно-племенным строем. Сражались за территорию с копьями и дубинами наперевес, носили одежду из чешуи и листьев, а по понедельникам даже пытались колдовать. В результате они даже основали свою собственную языческую религию и начали поклоняться найденным в океане останкам своего бывшего корабля, представляете!?<br>
+				Попытки войти с ними в контакт мы начали предпринимать совсем недавно, но научную работу сорвал внезапный визит бестолковых доминаторов. Туземцев - как мы между собой окрестили выживших - эвакуировать не успели, так что они до сих пор скрываются где-то там, среди своих "священных" полузатопленных пещер. Помогите нам аккуратно избавиться от железных захватчиков, пока на островах ещё осталось ЧТО, а, главное, КОГО изучать. Существенное денежное вознаграждение от трёх ведущих научных фондов вам гарантировано.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Abandoned_Tunnel.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Заброшенный тоннель</span><br><br>
+				У нас есть для Вас задание особой важности. Проблему надо решить как можно скорее, ибо это может впоследствии очень пагубно сказаться на жизни нашей планеты. Дело в том, что доминаторами был окружён и захвачен наш промышленный центр - остров Чёрный. Наши учёные уверены, что место захвата агрессорами выбрано далеко не случайно, и этому есть очень простое объяснение и логичное объяснение - на острове Чёрный находятся наиболее крупные залежи нефти из обнаруженных на планете к этому дню.<br>
+				Об этом мы, к сожалению, узнали совсем недавно: лишь год назад началось строительство первой нефтяной платформы, а дефицит денежных средств существенно замедлял разработку недр. Так как планета была под властью доминаторов, то мы, разумеется, попытались расконсервировать строительство - и довести его до завершения, по возможности незаметно. К сожалению, пару месяцев назад оккупанты нас таки-разоблачили, и силами блазероидов платформа была достроена, и на западе острова был построен блок очистки, а на востоке острова терроноидам удалось полностью уничтожить келлероидов. Согласно прогнозам экспертов, мы сможем наладить бесперебойное производство комплектующих и поставку ресурсов для производства роботов только в том случае, если захватим контроль над скважинами. В настоящее же время запасы наших ресурсов находятся на критическом уровне.<br>
+				Итак, рейнджер, вы согласны освободить планету от враждебных роботов и помочь нам возродить грандиозную авторитарную нефтяную экономику?
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Abandonment.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Заброшка</span><br><br>
+				Острова Пурпурной дуги - архипелаг настолько далекий, что до ближайшей суши оттуда свыше двух тысяч километров пути, а до ближайшего населенного пункта - почти три с половиной тысячи. Край теплых вод, но холодных ветров. В прошлом там были поселения ученых, но теперь там никто не живет, так что это действительно самая экстремальная заброшка на нашей планете. Обычно туда не летают даже гравилеты, там нет судоходных маршрутов, даже спутниковый мониторинг происходит по праздникам, но тут недавно выяснилось, что на этом краю мира что-то забыли наши железные враги.<br><br>
+				Пока что их там немного - пара каких-то жалких кучек, если верить спутниковым данным. А это значит, что устранить угрозу можно минимальными средствами - отрядом модульных роботов. Надеюсь, вы готовы нам помочь с командованием? Вы лучший кандидат на эту миссию, в вашем досье уже немало блестящих побед. Наши военные сейчас заняты зачисткой других вражеских баз, и до островов просто не доходят руки. Если согласитесь сейчас, мы обеспечим вам безопасный перелет и солидный гонорар.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/The_Matrix_Factory.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Завод "Матрица"</span><br><br>
+				Так-с, человетинка, найдётся у нас для вас задачка. Возможно у тебя есть... Можно же на ты? Так вот, Матрица, старый завод по производству деталей для интерактивных экранов и голопланшетов для правительства <color=0,50,200>Земли</color> и других планет служит ещё для другой цели.<br>
+				Очень весёлые штучки мы там производим. Да, рейнджер, наркотики это, можно было и не говорить вслух. Все эти "штучки" мы использовали для улучшения дипломатии нашей планеты с людишками на ваше оборудование и, О МОЙ ПЕНЧЕКРЯК, технологии гаальцев. Вот такие цепочки мы создаём на благо нашего общества.<br>
+				И вот сейчас до нас дошло сообщение, что весь завод эвакуирован из-за доминаторов. Эти гады подменили программный код завода, и стали понемногу воспроизводить своих паразитов.<br>
+				Как понимаете, потери такого важного элемента в нашей экономике и политике, допустить нельзя. Спасите завод. Проведите захват основных производственных узлов. Если хотите, в конце концов.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/The_Outland.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Запределье</span><br><br>
+				Рейнджер, слышали ли вы что-нибудь об Обществе Запредельщиков? Возможно, что слышали. И да, это всё бред, что они якобы опасная секта и всё такое. Это всего лишь группа неофициальных учёных-климатологов, набравшая популярность примерно в середине XXXII века. Очередная волна исследований космоса, в частности физических условий на различных планетах, подогрела интерес к изучению их климата. Новости о погодных и климатических аномалиях на некоторых планетах стали вирусными во всём Галанете, отчего распространилось мнение, будто бы власти и официальная наука скрывают нечто странное в подобных местах. Ну там, следы шестой расы, полые планеты, зоны сдвига в другие вселенные - всякую такую ерунду. Но молодых энтузиастов не так-то просто отговорить от попыток посмотреть и потрогать всё своими руками. Так в итоге и сформировалось общество, состоящее из нескольких отдельных групп. Климатологи-запредельщики, изучающие, как они их называют, запредельные места.<br>
+				В наше время, пока продолжается война, интерес к науке серьёзно сократился, и такая группа осталась всего одна. Но эти гуманоиды продолжают активно работать и посещать доступные миры, имея поддержку миллиардов поклонников по всей Галактике. Недавно они прибыли и на нашу планету, на которой их внимание привлёк остров за северным полярным кругом. Температура на этом острове на десять градусов ниже, чем на соседних, а ещё там дуют странные ветра, и изредка наблюдаются необъяснимые миражи. Это стало важным событием - всё наше научное сообщество, которое также начало исследование этого острова, следит за их изысканиями. А вдруг они таки получат ценную и достоверную информацию об острове, которую нам удастся заполучить без серьёзных вливаний из собственного бюджета?<br>
+				А теперь к делу - оказалось, что на том острове, глубоко в снегу, всё это время прятались доминаторы! Они также изучали остров, попутно воюя между собой. Разрыли там всё, и вдобавок понатыкали устройств, которые глушат связь, так что вся экспедиция запредельщиков оказалась в ловушке. Вам же мы хотим поручить их спасение... За солидное вознаграждение, конечно же.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Flooded_Quarry.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Затопленный карьер</span><br><br>
+				Хмм, а вы любите горы? Мы можем предложить вам оздоровительный отдых на природе. Правда, перед отдыхом вам придётся немного поработать "егерем"...<br>
+				Видите ли, на одном гористом острове планеты некогда активно добывались полезные руды для тяжёлой промышленности. С тех пор месторождения острова иссякли, а бывший карьер был затоплен и превращён в живописное озеро. Лишь изредка покинутый остров посещали любознательные туристы и отважные путешественники. Но, как нам стало известно позже, в глубоких горных недрах от добывающих компаний скрывались по-настоящему бесценные богатства... Благородные и редкоземельные металлы, урановая руда, залежи алмазов и рубинов - числа всему не счесть! И пока жадные мира сего решали, как же лучше поделить между собой этот несчастный клочок земли, на остров незаметно для всех проникли коварные доминаторы. Естественно, разногласия добытчиков были моментально забыты перед лицом куда более серьёзной угрозы - потери любой потенциальной прибыли вообще.<br>
+				Вам же мы предлагаем поставить жирную точку в вопросе засилья этих железных расхитителей. Если управитесь с ними раньше, чем те успеют разграбить наш планетарный "клондайк", то добывающие компании обязуются выплатить вам сумму в размере <Money> cr. Устраивает вас такое предложение?
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Duel_Zone.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Зона дуэлей</span><br><br>
+				Могу предложить вам одно весьма интересное сорев... задание, короче. Награда обещает быть весьма солидной - треть состояния самого грязнопочтимого генерала Шарачея Шуша, бывшего министра обороны планеты. Этот разбогатевший за свою долгую карьеру тип в последнее время часто устраивает пьяные дискотеки, на которые то и дело прилетают отдохнуть представители нашей элиты. Так вот, как-то раз он на полном серьёзе заявил, что отдаст большую сумму денег тому, кто сможет одолеть его, сражаясь на модульных роботах. Шуша утверждал, что является мастером в стратегическом контроле, и готов за свой счёт устроить соревнование с любым владельцем лицензии на управление роботами. Он даже купил и специально оборудовал небольшой остров для этого дела, и почти официально подтвердил своё заявление.<br>
+				У вас, рейнджер, имеется отличная возможность заработать лёгкие деньги! Да, задание заключается именно в том, чтобы выиграть такое вот импровизированное соревнование, но для вас-то это точно не должно составить ни малейшего труда. Ну так что, вы согласны?
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Game_of_Domiki.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Игра в домики</span><br><br>
+				Рейнджер, вам предоставляется отличный шанс подзаработать немного длинных кредитов. Работа не сложная - нужно будет всего лишь следить за перемещением роботов. Да-да, просто следить. Насколько нам известно, в модульных роботах вы разбираетесь неплохо.<br>
+				Недавно на нашей планете стали проводиться весьма необычные азартные игры. Речь о так называемой "Игре в домики". На специальной симметричной арене друг против друга сражаются три серии настоящих доминаторов и боевые роботы Коалиции. Игра продолжается до полной победы одной из враждующих сторон. Перед началом игры за каждую сторону делаются ставки, и тот, кому повезло поставить на победителя, получает свою ставку назад в удвоенном виде.<br>
+				Ваша задача - следить за ходом боя и поведением роботов, а также фиксировать все попытки стороннего вмешательства в игру, если таковые будут иметь место. Устранение же подобного вмешательства уже станет задачей нашего специалиста. Также, если хотите, можете сделать свои собственные ставки на одну из четырёх участвующих сторон. Итак, вы согласны?
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Spoiled_Rest.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Испорченный отдых</span><br><br>
+				Ах, как здорово, что вы спросили! Прямо сейчас у вас есть отличная возможность отдохнуть на нашем лучшем курортном острове. Живописная гора с лесом, обслуживание как в пятизвёздочном отеле, коктейли с зонтиками и жаркое тропическое солнце! Настоящий воплощённый рай!<br>
+				Что? Вы просили задание? Ах, ну да... На том же самом острове недавно была обнаружена небольшая доминаторская база. Ничего серьёзного: один сборочный завод, да несколько терроноидов вокруг. Вам такая ерунда как два глаза! Или у вас говорят: "как два пальца"? Что-то совсем я уже запамятовал инопланетные идиомы...
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Quarantine_Zone.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Карантинная зона</span><br><br>
+				Ну, даже не знаю, согласитесь ли вы...<br>
+				Дело в том, что доминаторы высадились в карантинной зоне нашей планеты - там у нас нечто вроде свалки ядовитых и радиоактивных отходов, скопившихся за века развития на нашей планете промышленности. Уж не знаю, как они умудряются там выжить, если даже наши лучшие ремонтные роботы растворялись в местных водоемах, или оплавлялись в струях газа, бьющего из-под земли. Тем не менее, доминаторов враждебная обстановка, видимо, не особенно беспокоит - они даже устроили между собой маленькую локальную войну за главенство над островом. Мы, конечно, не против того, чтобы они разобрали друг друга на винтики, но рано или поздно кто-то из них все-таки победит, и, как вы понимаете, ничем хорошим это не светит. Можно, конечно, разбомбить остров к чёртовой бабушке, однако при этом шанс поднять в воздух всю ту дрянь, что копилась там годами. Короче говоря, как вы понимаете, мы хотели бы решить это посредством наземной операции, и предлагаем её руководство вам. В случае успеха вас будет ждать очень и очень неплохой гонорар.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Cataclysm.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Катаклизм</span><br><br>
+				А, рейнджер, заходите, заходите, у нас есть для вас задание. Рядом с нашей столицей есть небольшой остров, который как вы уже, наверное, поняли, захватили доминаторы. От вас требуется молниеносное решение, иначе правительству угрожает беда. Так как наша система была недавно освобождена от доминаторов, то на ее планетах еще можно найти этих тварей, и радары засекли их на острове, который был подготовлен для отражения атак с большим количеством стратегических баз и заводов. Мы, конечно, не хотим, чтобы все сооружения достались доминаторам, и тем более, боимся за наше правительство. Не бойтесь, рейнджер, мы заплатим вам, или другим добровольцам, приличное вознаграждение за отражение угрозы доминаторов! Ну, что, беретесь?
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Kimberlite.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Кимберлит</span><br><br>
+				Да, задание как раз для такого отчаянного парня, как вы, рейнджер. Вы знакомы с такой горной породой, как кимберлит? По глазам вижу, что незнакомы. Что ж, придется объяснить: это полудрагоценный отделочный камень, небесно-голубого цвета. Сам он довольно высоко ценится как отделочный материал и заготовка для статуй, особенно среди людей и гаальцев, но особую ценность представляют практически всегда сопутствующие ему ал... Более ценные минералы.<br>
+				Как раз недавно мы обнаружили, что один из вулканических остров в океане практически полностью состоит из этого самого кимберлита, а, значит, является серьезным источником... ценных минералов. Наши геологи даже успели отрыть трубку голубого кимберлита, и организовать добычу минералов и самого кимберлита в хорошо оборудованном карьере. Но, увы, источник ценного минерала быстро привлек внимание доминаторов, и во время одной из их атак они десантировали на остров свои базы. В ходе обороны карьера наши войска смогли только отбить одну из доминаторских баз, и удерживать ее некоторые время, но среди них нет опытных стратегов, коим, по данным сети центров рейнджеров, являетесь вы.<br>
+				За вами выбор - если вы согласитесь, вознаграждение мы гарантируем солидное.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Colombia.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Колумбия</span><br><br>
+				Есть такая партия - партия наркотиков из Колумбии. Это такое знаменитое в определенных кругах место на Земле. Уж вам ли не знать, сколь ценен может быть груз в 300 тонн натуральной марихуаны в наш век синтетической дури. Так вот, партия эта исчезла в, кхм... нейтральных водах еще в самом начале войны, когда доминаторы захватили нашу планету, и сейчас, когда наш мир освобожден, специалисты определенного толка сумели довольно приблизительно разыскать контейнеры. Увы, на острове, где они приземлились еще остаются доминаторы. Сами понимаете, использовать оружие массового поражения мы не можем - кто знает, где именно затерялись эти контейнеры, и не попадут ли в них бомбы или ударная волна орбитального орудия, а ведь в доле Верховный Лякуша и добрая треть руководства Дзухаллага.<br>
+				Ну что, смекнули, куда я клоню? Да, дело пахнет большими деньгами, если вы умеете обращаться с боевыми роботами. Не бойтесь, мы своих не кидаем - скажем, 5% от куша, а это около 50 000 000 cr, вас заинтересует? Да, вижу, вы наш гуманоид. По рукам?
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Commando.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Коммандо</span><br><br>
+				Приветствуем вас, рейнджер, есть у нас для вас серьезная и высокооплачиваемая кратковременная работа.<br>
+				После установки высокочастотных сенсоров последней разработки мы обнаружили целое производство контролируемое доминаторами и захваченные переоборудованные наши морские суда. Ваша задача - уничтожить доминаторов и, по возможности, сохранить производственный комплекс для помощи в изучении доминаторов. У нас есть сверхбыстрый батискаф, который оборудован маскировочной системой так, что доминаторы не успеют и понять... Ну, это покажет время, мы приготовили своего последнего самого мощного робота и передаем его под ваш контроль для зачистки острова. Так что, беретесь?
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/The_Complex.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Комплекс</span><br><br>
+				Конечно, вы очень кстати. Как добропорядочному представителю истинно разумных рас, да и к тому же рейнджеру, прошедшему курс обучения стратегическим боям, вам предоставляется возможность поучаствовать в освобождении важной части нашей планеты, а именно Комплекса. Это система добывающих, перерабатывающих и сборочных автоматизированных производств, полностью автономная и при этом высокопродуктивная - вершина фэянской мысли в области АСУ. Когда доминаторов вытесняли с нашей планеты, они окопались именно там, весьма здраво оценив огромную ценность для нас данного объекта. Впрочем, подобный ход мы предусмотрели, и еще до сдачи планеты установили в стратегически важном узле Комплекса все необходимое оборудование для секретной операции, при грамотном командовании дающее 72,537%-й шанс на успех. И какое полезное совпадение, что при наступлении острой потребности у нас появился обладатель того самого грамотного командования в вашем лице, коему мы и предлагаем возглавить освободительную операцию.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Armata_Complex.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Комплекс "Армата"</span><br><br>
+				Да, есть достаточно сложное и ответственное задание.<br>
+				Совсем недавно мы обнаружили на одной из наших лун интересное сооружение внутри горы. После почти четырёх месяцев иследования наши учёные выяснили, что это - военный завод, причём очень старый. Ему где-то 1000 лет. И самое интересное не сам завод, а его создатели. Ведь завод находится в идеальном состоянии до сих пор. Ученые разобрались, что завод состоит из металла Фокнарита - очень редкий металл из другого рукава галактики...<br>
+				Однако сейчас наше исследование застоялось из-за внезапно прилетевших терроноидов. Как оказалось, они используют этот металл для воспроизводства себе подобных. Наши учёные в срочном порядке начали эвакуацию, однако потеря завода может стоить нам великого научного открытия тысячелетия. Поэтому мы просим вас принять участие в освободительной операции против терроноидов. Награда соответствующая. Соглашайся.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Krodat.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Кродат</span><br><br>
+				Такс, рейнджер... отойдемте-ка в сторону. Есть тут у нас на острове кое-что. Так как вы пират, вам об этом можно сказать. Мы проводим незаконные игры с участием доминаторов, они приносят сумасшедшие прибыли и кучу поклонников. Но наш мастер по управлению боевыми роботами корсар Коса в последнее время стал очень жаден и постоянно требует повышения гонорара. Мы хотим ему найти замену - это будете вы. Если справитесь, у вас будет куча денег и поклонников.<br>
+				Остров, на котором проводятся бои, называется "Кродат" и точно также называется проводимое мероприятие - это игра в кродат.<br>
+				Не беспокойтесь, остров засекречен, хотя информация все же просачивается. На острове приняты все меры безопасности, так что если вы проиграете, ничего страшного не случится. Разве что какой-нибудь обанкротившийся на ставках мафиози навестит вас со своими громилами.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Burial_Mounds.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Курганы</span><br><br>
+				Приветс-с-ствую тебя рейнджер! Вот cкажи мне, ты историей и археологией увлекаешься? Ну, дорогой, зачем уходиш-шь, а-аа? А слышал ли ты, что на археологии денюж-ш-шку можно заработать? Вижу, вижу по твоим глазам, что про черные раскопки ты что-то знаешь! Так вот, курганчик тут у нас обнаружился, гаальский, вес-с-стимо. Оказывается, что эти гаальские лизоблюды, тьфу, то есть чистоплоты, жили на планете до нас. И теперь хотят получить все добро, которое тут зарыли их предки. Но позвольте, разве мы, пеленги, можем упустить такой шанс разнюхать побольше о прошлом этих мерз-с-ских, бес-с-совестных гаальцев, вдруг там есть компромат на них! Ладно, что-то я разошелся, спокойствие, только спокойствие... Хм, о чем это я? Ах да, вам, как знаменитому пирату, предлагается работенка от местной фирмочки - Блэкдиггерс, на обследование этих самых курганчиков. Сразу говорю, 25%  всего ценного, что найдете - ваше,  ну и плюс стандартная оплата от фирмы. Если вы согласны, то мы немедленно доставим вас на место раскопок.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Azure_Shores.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Лазурные берега</span><br><br>
+				Задание у меня для вас есть, рейнджер! У нас с пеленгами возникла не очень прекрасная ситуация и теперь нам нужна ваша помощь.<br>
+				Наша планета знаменита тем, что 99.9% всех наших растений имеет синие оттенки. Я не учёный, чтобы объяснить, из-за чего это, но если очень коротко - это всё из-за нашего солнца и атмосферы планеты. Так вот..<br>
+				На одном из наших архипелагов находилась станция по изучению свойств синих растений. Как раз-таки из-за этого мы поссорились с пеленгами, ибо те хотели попробовать выкупить его, чтобы попробовать делать из них запрещённые препараты. Представляете, что из этого выйдет? Вот и я не особо хотел бы об этом знать.<br>
+				И только их посол отбыл, на нашу планету прилетели доминаторы и заняли данный архипелаг. У них есть всё оборудование, чтобы сделать из этих растений каких-то мутантов или чего похуже. Прошу вас - очистите станцию исследования синих растений от наглых железяк, чтобы те не испоганили нашу экосистему и не только!
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Easy_Walk.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Легкая прогулка</span><br><br>
+				Минутку подождите...<br>
+				Общий список задач...<br>
+				Мы нашли одно срочное, и очень подходящее вам задание. Скорее присоединяйтесь к участию в военной операции <color=0,50,200>"Легкая прогулка"</color>! Воевать будут роботы, модульные роботы, с которыми вы уже хорошо знакомы, ваша же задача - грамотное командование. Награду обещают солидную.
+				Говорю сразу - дело серьезное. В северной части Плоского моря возникла критическая ситуация, хранилища токсичных веществ и радиоактивных отходов пятисотлетней давности, и так поеденные коррозией, под угрозой разгерметизации из-за активности <color=0,50,200>доминаторов</color>. Мы давно хотели накрыть опасные контейнеры современными надежными "саркофагами", но как только проект подошел до стадии подготовки к строительству, заявились эти железные черти.<br>
+				Плоское море плоским названо не зря - это искусственное море площадью триста тысяч квадратных километров, вырытое шесть веков тому назад на месте пустыни, и большая его часть - это мелководья, богатые рыбой. Острова в этом море всегда были настоящей Меккой для рыбаков, как любителей, так и тех, кто за счет этого жил. Будучи закрытым и замкнутым, но очень молодым, оно еще долго будет оставаться пресным, отчего его не раз хотели отнести к озерам или водохранилищам.<br>
+				Но вскоре после создания Плоского моря наша страна переживала не лучшие времена. Экономический упадок заставил создать временные хранилища вместо дорогой полной утилизации, и в последствии на них можно сказать забили. По-хорошему давно надо было бы сгрести оттуда все дерьмо в "нормальное" место, но оказалось, что местами там все настолько на соплях держится, что в их сторону я бы даже дышать не стал, и все это продолжает дамокловым мечем висеть над спокойной жизнью нашей планеты. А теперь так вообще...
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Icemine.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Ледяная жила</span><br><br>
+				О, рейнджер, вы как раз вовремя! Некоторое время назад доминаторы захватили "Ледяную жилу" и сейчас нам срочно нужна помощь умелого тактика, чтобы отбить её, пока чёртовы жестянки не выкачали оттуда все ресурсы. Ах да, вы же не в курсе о какой "Ледяной жиле" речь.<br>
+				"Ледяная жила" - крайне богатый полезными ископаемыми рудодобывающий комплекс, расположенный на южном полюсе планеты, на небольшом острове посреди Ледяного моря. И прежде чем вы спросите - нет, то море не замерзает, просто какому-то напрочь лишённому креатива географу взбрело в голову его так назвать.<br>
+				В общем, этот самый комплекс для нашей планеты практически бесценен, и если вы согласитесь нам помочь, то в случае успеха можете рассчитывать на щедрое вознаграждение. Только прошу - соглашайтесь скорее! С каждой минутой бурильные установки доминаторов всё глубже и глубже вгрызаются в наши подземные богатства!
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Operation_Antichip.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Операция "Античип"</span><br><br>
+				Ну что ж, рейнджер, задание у нас как раз имеется. Есть у нас на планете станция по утилизации военной техники, причем станция эта работала некогда на целый сектор - что уж говорить, нам подобную задачу доверяют даже малоки, всегда побаивающиеся, что их устаревшую технику кто - то пустит против них же.<br>
+				Конечно, когда доминаторы захватили нашу планету, они в первую очередь прибрали к рукам станцию, и все наличествующие на ней образцы техники. К счастью, тогда на складах были лишь малокские бронетранспортеры, да человеческие вертолеты "Касатка" - и те и другие устаревшей конструкции, причем предельно изношенные. Когда же планету освободили, мы с ужасом обнаружили, что станция и склады были почти полностью демонтированы доминаторами, и использованы в качестве стройматериалов и ресурсов для производства модульных роботов. Станция играет ключевую роль в проекте разоружения и мирного урегулирования конфликтов между расами Коалиции, и мы надеемся, что вы возьметесь очистить ее от доминаторов, во имя сохранности содружества пяти рас.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Operation_Scum.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Операция "Сволочь"</span><br><br>
+				Да, пожалуй, ваша помощь нам бы сейчас была очень кстати.<br>
+				Видите ли, во время доминаторской оккупации наша планета пришла в полнейший упадок. Уцелевшее население столкнулось с острой нехваткой продовольствия и жизненно важных ресурсов. На севере, где люди были вынуждены как-то выживать на руинах промёрзших до основания городов, установилась жёсткая преступная диктатура, где законы жизни устанавливал сильнейший. От постоянных стычек за уцелевшие продовольственные склады, бункеры с припасами и энергостанции погибло больше людей, чем от доминаторских пушек. В нескольких изолированных от мира коммунах так и вовсе произошёл откат в настоящее средневековье! Дошло до того, что в одном из городов подавляющую часть женского населения просто выслали на кишащий доминаторами остров на верную гибель, так как, по мнению "правителя", они приносили его "королевству" недостаточную пользу и в открытую занимались "колдовством".<br>
+				Удивительно, однако, но те женщины сумели не просто выжить в невыносимых условиях, но даже организовали свой собственный фронт борьбы со стальными захватчиками! Одна из "ведьм" оказалась кадровым офицером разведки и специалистом по взлому компьютерных систем. С помощью своих навыков ей удалось взять под контроль доминаторскую сборочную базу, и наладить на ней производство собственных роботов. Остальные женщины переселились туда и начали в меру своих сил помогать поддерживать базу в работоспособном и, что немаловажно, боеспособном состоянии. Инженеры, техники, учёные - все те навыки, за которые они были изгнаны, пригодилось им в этих жестоких условиях как никогда.<br>
+				К сожалению, попытки отбить у доминаторов остров не увенчались успехом. Производимых базой ресурсов едва хватало на оборону, а среди тех женщин, увы, боевых тактиков не нашлось. Но зато один боевой тактик стоит передо мной прямо сейчас. Вы, рейнджер.<br>
+				Мы хотим поручить вам не просто освободить тот остров, но спасти несчастных измождённых женщин из ледяного плена. До сих пор им удавалось успешно сдерживать натиск врага, но синтетический разум неутомим, а вот человеческий мозг - нет. В подобных обстоятельствах остаётся лишь вопросом времени, когда оборона наших боевых дам даст слабину. И что-то мне подсказывает, что время их уже на исходе. Не медлите, рейнджер. От вашего вмешательства сейчас буквально зависят сотни человеческих жизней!
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Operation_Elephant.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Операция "Слон"</span><br><br>
+				Рейнджер, готовы ли вы к по-настоящему важному заданию? Как ваше самочувствие? Концентрация? Отвага и боевой дух? Отлично! В таком случае мы просим вас немедленно присоединиться к секретной операции "Слон".<br>
+				Перейду сразу к делу. Доминаторы серии "террон" уже не первый раз пытаются создать резервный командный сервер в недрах одной из подконтрольных нам планет. Ситуация напряжённая - терроноиды уже собрали новый сервер и располагают большим количеством строительного материала, который вскоре будет пущен на постройку хорошо укреплённого подземного бункера. Для этого они выбрали один из самых удалённых островов в океане, что, собственно, и позволило им длительное время успешно избегать нашего обнаружения.
+				Нам необходимо срочно уничтожить этот объект любыми доступными методами. Сборочная база уже активирована и ожидает своего командира. Сообщите, когда будете готовы отправиться к месту действия.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Operation_Crunch.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Операция "Хруст"</span><br><br>
+				Сегодня в центре нашего внимания далекий и загадочный остров Треглавец. Это место уже много лет радует нас удивительными находками – артефактами неизвестного происхождения. Раньше их находили внутри скал, в толще породы возрастом сотни миллионов лет, что вызывает у ученых лютое недоумение, и порождает жаркие споры. Да и сами объекты вызывают большой интерес. Как вам сплюснутые металлические шарики размером с вишню с горизонтальными бороздами, что медленно вращаются сами по себе? «Обсидиановое» яйцо, у которого нашли отрицательную плотность содержимого. Весь список довольно длинный.<br>
+				Объяснений было много, но самым популярным стала самая банальная версия об экспериментах с телепортацией мелких объектов, проводившихся там более трехсот лет назад. Тогда нашествие Клисан заставило срочно свернуть все работы, и едва зародившаяся технология была утрачена, как и многие другие. С тех пор остров объявлен заповедником, ради защиты эндемических видов, а уцелевшие документы об экспериментах, коих осталось совсем немного, были засекречены. Артефакты же разошлись по разным музеям и коллекциям, несмотря на явную необходимость их детального изучения. И эта вся история Треглавца, всегда бывшего лишь точкой в Туманном море на шаре.<br>
+				И хотя посещение острова строго ограничено, он не прекращает раз за разом вызывать шум в общественности. Многочисленные конспирологи, альтернативщики и даже экстрасенсы горят желанием расковырять там все ради доказательств своих безумных теорий. А когда мы их туда не пускаем –  те возмущаются и негодуют, словно дети, и поднимают шум. А когда нашу систему навестили доминаторы, то первым делом засели на Треглавце. И информационное пространство наводнили сотни сомнительных статей, полных полного бреда и явно неправдивой информации о доминаторах, окружающей нас природе и этом острове. А тем временем дикая природа Треглавца под угрозой, и его нужно срочно спасать!
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Island_Wars.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Островные войны</span><br><br>
+				Да, у нас есть задание для настоящего рейнджера... Вы ведь настоящий? Дайте-ка я вас пощупаю... Ну-ну, не надо так дико ржать... Так вот, уважаемый Палач... тьфу... рейнджер, хотя все вы тут на одно... гх-м... лицо, наш глубокоуважаемый правитель, горячо любимый всем народом планеты, так много и продуктивно работает на благо отечества, что просто пламенем горит на работе! И ему, для поддержания физической формы... ну и что, что два центнера весом... и аморальных качеств, просто жизненно необходим высококачественный продолжительный отдых. До прошлого года нам приходилось организовывать всяческие поездки на курорты, в санатории знаменитых в Галактике мест отдыха, но потом население нашей необъятной родины скинулось, и нам удалось построить целый комплекс великолепных островов на экваторе нашей планеты. Всё бы хорошо, но после захвата нашей системы доминаторами и последующего освобождения мы обнаружили, что острова буквально кишат боевыми роботами, которые постоянно ведут борьбу за полное обладание этими великолепными продуктами инженерной мысли. Мало того... На месте отгроханной нами с шиком и размахом виллы они соорудили промышленный  комплекс и качают там какую-то зелёную дрянь!!! Наглые железяки!!! Мы просим, нет, мы требуем немедленного и полного уничтожения этих консервных банок... этих мотков проволоки... этих... Да-да! Конечно! Вознаграждение окупит все ваши затраты! Можете приступать немедленно! Так вы согласны?
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Domansky_Island.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Остров Доманский</span><br><br>
+				Здравствуй, рейнджер! Хотим дать тебе задание - охранять остров. Да не просто остров, а курорт мирового класса. Белые песчаные пляжи, кокосовые пальмы, смуглые человеческие дикарки в одних набедренных повязках... Извиняюсь, дикарок нет, но, в общем, и без них сущий рай, а тебе же просто предстоит продежурить там пару деньков, присматривая за боевыми роботами, и, при этом, потягивая коктейли из причудливых бокалов... Ну, знаешь, с такими маленькими зонтиками и долькой фарюка на краюшке...<br>
+				Более того, мы тебе за это еще и приплатим! Честное слово, себя без ножа режу! Да я бы и сам поехал, если б имел квалификацию на управление роботами.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Dominators_Island.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Остров доминаторов</span><br><br>
+				Ну конечно же есть! Спросите тоже...<br>
+				Примерно месяц назад нам стало известно, что в нашем старом хранилище радиоактивных отходов уже давным-давно промышляют доминаторы. Проклятые терроноиды облюбовали себе изолированный, насквозь профонявший радиацией остров, и принялись вовсю "ассимилировать" его неприглядное для всех живых существ содержимое. Что и как именно они делают с этими отходами нам доподлинно неизвестно, но, скорее всего, с помощью сложных физических процессов перерабатывают их в пригодное к повторному употреблению топливо или даже оружейный материал! И, казалось бы, что может быть хуже, однако несколько дней назад на тот же самый остров нежданно нагрянули две другие доминаторские серии! И если потенциальные мотивы терроноидов и келлероидов ещё можно было бы признать условно умеренными, то вот блазероидам этот остров нужен явно с одной лишь единственной целью - уничтожить нас.<br>
+				Пожалуйста, рейнджер, пока ещё не слишком поздно, возглавьте операцию по освобождению злосчастного хранилища! Нам за этот бессонный месяц уже двенадцать рейнджеров отказало, а с того времени ситуация на острове стала только хуже. Разумеется, за вашу помощь мы готовы предложить щедрую награду. Целых Money> cr., представляете? Ну же, соглашайтесь! Как брат по разуму вас прошу!
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Cave_Wars.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Пещерные войны</span><br><br>
+				Хмм, пожалуй, у нас и впрямь есть одно небольшое дельце. Вы же торговец, верно? Хорошо. А с малоками дружбу не водите? Ещё лучше! А то у нас с ними возник небольшой конфликт... Ну да, впрочем, не важно.<br>
+				Итак, перехожу к делу. Смогли бы вы произвести для нас зачистку комплекса, состоящего из серии хорошо укреплённых пещер? Дело в том, что с недавних пор там обосновались доминаторы. Ничего серьёзного - всего-то парочка терроноидов с келлероидами. А вот сами пещеры для нашей экономики крайне полезны. Редкоземельные ресурсы, нефть, всякое прочее подземное барахло... Короче, вещи нужные.<br>
+				За чисто проделанную работу мы готовы предложить вам, ну скажем... <Money> cr. Что скажете, по рукам?
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/The_Slab.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Плита</span><br><br>
+				Что ж, я думаю, у нас есть одно задание, идеально подходящее под ваш полководческий талант.<br>
+				Около двухсот лет назад на нашей планете, а вернее в одном из её небольших океанов, были обнаружены четыре неопознанных плавучих объекта. Объекты имели форму плит размерами чуть больше хэчбольного поля и состояли из неизвестного науке материала. Эти загадочные плиты, двигаясь на огромной скорости, неумолимо сближались и вскоре встретились на краю ничем не примечательного континентального шельфа. Их столкновение спровоцировало мощный взрывной всплеск энергии, породивший противоречащую всем законам физики центростремительную ударную волну, которая смогла изогнуть земную кору и образовать вокруг плит небольшой четырёхугольный остров. Когда пыль от этого удивительного явления улеглась, и наши учёные, наконец, смогли приблизиться к новому острову, то оказалось, что все четыре плиты соединились в одну большую платформу, окружённую непроницаемым ни для материи, ни для какого бы то ни было излучения защитным полем.<br>
+				Долгие годы тайна загадочных плит терзала умы жителей планеты, и вот, спустя сотни лет ожидания, нам представился шанс узнать о них хоть что-то новое. Неделю назад на нашу планету прибыли келлероиды. Прикрываясь метеоритным дождём, они сумели незаметно проникнуть на остров и с помощью неизвестного устройства отключить защитный экран таинственной платформы. Более того, келлероиды каким-то образом смогли подключиться к этой конструкции и начать использовать её внутреннюю энергию и ресурсы для постройки новых роботов и сборочных баз. Все наши попытки выбить их оттуда разбивались о щит, который келлероиды включали, едва зафиксировав приближение военной техники. Так продолжалось до тех пор, пока на планету не высадились две другие серии доминаторов.<br>
+				Терроноиды и блазероиды сумели каким-то образом преодолеть непроницаемый щит и завязать бой с келлероидами, в ходе которого нам удалось незаметно внедрить вирус в одну из доминаторских сборочных баз. В итоге мы смогли постепенно отхватить себе укреплённый плацдарм на северо-западном краю платформы, но дальше захвата плацдарма дело так и не продвинулось. Ваши тактические таланты нам нужны для полного захвата этой платформы, ведь чем бы там не занимались доминаторы, с большой долей вероятности можно предположить, что добром это для нашей планеты не кончится. Что скажете?
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Underground_Factory.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Подземная фабрика</span><br><br>
+				Уважаемый рейнджер, наша компания "Домик в деревне", занимающаяся модификацией боевых роботов доминаторов в сельскохозяйственные машины, предлагает вам выполнить особое задание. Дело в том, что, по недосмотру нерадивых работников, несколько роботов  сумели освободиться и захватили фабрику по производству сельскохозяйственной техники, которая, кстати, находится под землей. Оставшийся в живых персонал сообщил нам, что в настоящее время на территории фабрики доминаторы ведут боевые действия друг с другом, в ходе которых уничтожают дорогостоящее оборудование, принадлежащее компании, и если их не остановить, то скоро там останутся одни развалины. Как истинный торговец, вы должны понимать, что, оставшись без фабрики, наша компания не сможет выполнить заключенные контракты, и, следовательно, будет объявлена банкротом. Мы готовы заплатить вам большие деньги за уничтожение вырвавшихся на свободу доминаторов и возвращение фабрики под наш контроль. Если согласитесь помочь, то дополнительную информацию получите на месте сражения, куда вас доставят немедленно.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Utility_Room.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Подсобка</span><br><br>
+				Вы как вовремя - есть одна непыльная работа.<br>
+				Для начала признайтесь, было ли у вас в детстве желание проникнуть без разрешения в подсобное помещение? Посмотреть на лежащий там хлам и оборудование, изучить технические проходы. Да что вы мотаете головой - это же было почти у всех! Любопытство - естественная черта всех здоровых молодых гуманоидов, оно всегда двигало нас вперед.<br>
+				Так вот - самая большая и захламленная подсобка прямо сейчас находится под нашими ногами! Прямо в двухстах метрах под столицей находится старый комплекс складских и технических помещений приличных размеров. Зачем так глубоко, спросите вы? Изначально это были убежища, но Общество защиты прав гуманоидов с синдромом Плюшкина, надавив на власть, которая в те времена была куда слабее, отжало эту площадь под проживание страдающих от данного синдрома индивидуумов, и хранение их имущества. Мало того, общество потребовало, чтобы не унаследованные вещи уже мертвых жителей подземелья не были утилизированы, а попадали в Музей синдрома Плюшкина, который располагался там же.<br>
+				Как оказалось - потакать этим больным гуманоидам было плохой идеей. Нездоровая привязанность к вещам многих сотен жителей в течении нескольких поколений привела к накоплению свыше десяти тысяч тонн хлама. К этому прибавилось списанные машины и оборудование, стройматериалы и различные припасы, которые хранились в том же комплексе - и вскоре там уже было не чем дышать. А при смене власти и реконструкции города входы туда просто запечатали, так как там уже никто не жил. Или все-таки кто-то жил...<br>
+				В любом случае самые большие неприятности там начались недавно. Несколько замаскированных разведывательных и строительных машин доминаторов сумели проникнуть в подземный комплекс через канализацию. Медленно они преобразовывали тысячи тонн пластика и металла, создавая новых ботов, и через полгода сумели даже собрать полноценные базы и заводы.<br>
+				Угроза очень серьезная, и мы вас просим разобраться с ними, пока они не выйдут на поверхность. Эта операция не получит огласки во избежание паники, и в таком случаи использование модульных роботов - самый быстрый и тихий вариант. Вы же у нас эксперт по роботам и стратегии, верно? Так что приступайте - и вас ждет щедрая награда.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Last_Outpost.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Последний форпост</span><br><br>
+				У нас проблемы, рейнджер... Серьёзные проблемы.<br>
+				Воспользовавшись тем, что наша экономика ещё не успела восстановиться после доминаторской оккупации, блазероиды организовали глобальное наступление по всем фронтам. До определённого момента нам удавалось сдерживать их натиск, но когда они высадили многотысячную армию в океане, наша оборона окончательно треснула. У нас ведь даже не было нормальных корабельных ракет и торпед, чтобы вести полномасштабные боевые действия на море!<br>
+				Впрочем, не всё ещё потеряно. На море, в 570 километрах к западу от столицы, у нас остался последний оборонный пункт. После его взятия блазероиды перейдут в решающее наступление, и вот тогда городу точно конец. Всё, что мы можем - это эвакуировать население и необходимые припасы в подземные убежища, но времени у нас осталось в обрез, а блазероиды сломят оборону острова с минуты на минуту. Если вы не поторопитесь, то миллионы мирных жителей умрут. От вас же требуется лишь на время сдержать врага, пока мы не закончим всеобщую эвакуацию. Роботы-защитники острова под контролем стандартной боевой программы не справляются, а все наши стратеги сейчас заняты обороной города. Вся надежда только на вас, рейнджер!
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Project_Evolution.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Проект "Эволюция"</span><br><br>
+				Да, есть. Необходимо уничтожить силы доминаторов на сверхсекретном глубинном океаническом подземном комплексе (ГОПК) "Эволюция". Информирую: проект "Эволюция" был открыт практически сразу после вторжения доминаторов на человеческие планеты, в 3297 году. Глубоко под дном океана построили научный ГОПК, целью которого было создать идеального боевого робота (ИБР), который совместил бы в себе мощь боевых матриц Блазера, псевдоинтеллект Келлера и подсознательную тягу к власти Террона. Руководитель проекта - лично я, министр обороны планеты Гектор Гарин. Суть идеи проекта: наша Галактика, подобно живому организму, выработает на основе агрессоров антитело, которое уничтожит угрозу. Проект охранялся внутри и снаружи, был засекречен... До некоторого времени. После активации прототип ИБР вышел из-под контроля, подавив ближайшие защитные системы и активировав роботов-доноров. Боевые роботы распределились по секторам, захватили большую часть комплекса, добили остаточные оборонные системы комплекса и укрепились. Вам, рейнджер, необходимо очистить ГОПК от сил противника. Вы получите все необходимое: карту комплекса, батискаф для высадки ударной группы, отряд роботов в полной боевой готовности и небольшой запас ресурсов, а также дополнительные инструкции на месте. Если вы согласны, ставьте подпись вот здесь или уходите из моего кабинета. В случае успеха вы получите невероятное вознаграждение от высшего начальства. Возможно, сам Командор скоро будет здесь... Но это неважно. В случае же неудачи и вас, и меня, ждет трибунал.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Garden_of_Heaven.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Райские кущи</span><br><br>
+				Здравствуйте, здравствуйте, рейнджер! Может, чего-нибудь горячительного? Для вас, как для прославленного бойца, по весьма умеренной цене! Ха-ха-ха! Конечно, это шутка, впрочем, как и предложение горячительного. У нас, как вы знаете, распитие алкогольных напитков строжайше запрещено! Наша церковь очень внимательно следит за этим. Кстати, именно по просьбе церкви мы вас и пригласили. Дело в том, что у нас не каждый священнослужитель может совершать обряды Таинства. Для этого он должен пройти различные посвящения, но! Настоящий священнослужитель должен иметь окладистую бороду, лицо, как полная луна, и очень солидный животик! Без этих атрибутов никто никогда не поверит, что перед ним настоящий священник. Для этих целей у нас есть даже специальный остров, где юноши, закончившие духовную семинарию, живут, набирая нужный авторитет. Остров так и называется - "Райские кущи". А теперь собственно проблема. Не так давно на остров высадились доминаторы. Причем все три серии! Не знаю, что их там так привлекло, может ро... ээээ... лица наших отцов так светились, что это было видно даже из космоса? Ну, это не важно, главное, что мы потеряли контроль над островом. Наши святые отцы в гневе! Вы должны отбить этот остров обратно, пока все священнослужители не похудели до неподобающих размеров. Правда, в вашем распоряжении будет только одна база. Это еще хорошо, что еще отец Сидор успел вовремя запереться в ней, правда, оставив всех остальных на растерзание доминаторам... Но зато база осталась за нами. Ну так что, беретесь за это благое дело? Или нам поискать кого-то более ответственного?
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Missile_Base.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Ракетная база</span><br><br>
+				Планета, как вы рейнджер наверное знаете, недавно была освобождена от доминаторов. Освобождение её стоило нам больших потерь - мы были вынуждены применить ядерное оружие. Две ядерные боеголовки были выпущены по доминаторским базам ракетной дивизией F99-2 планеты. Доминаторы, обнаружив дивизию, направились туда с целью предотвратить запуск третьей, ещё не запущенной, боеголовки. Над столичным мегалополисом висит угроза полного уничтожения - кто знает, как доминаторы распорядятся последней боеголовкой? Нами отправлен десант роботов, а вам, как доблестному воину, следует им руководить.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Red_Forest.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Рыжий лес</span><br><br>
+				Угадайте, рейнджер, какого цвета вода сейчас течёт из кранов в нашей столице? Чистая и прозрачная? Зелёная? Рыжая? О, правильно! Вода у нас сейчас имеет завораживающий грязно-рыжий цвет, и непередаваемый вкус металлической ржавчины. Пить такую красоту станет лишь самый отбитый на голову и одновременно безбашенный эстет, коим я, равно как и все остальные жители города, к несчастью, не являюсь. Правда, в здании правительства у нас установлен промышленный малокский водяной фильтр "Крэп-ин-Кристалл", так что за качество вашего кофе можете не переживать. Но имейте в виду - подобная чудо техника является роскошью даже для зажиточной столицы. Так к чему я это всё? Ах да, вы же как раз и можете помочь нам устранить эту проблему! Не забесплатно, разумеется.<br>
+				Итак, вот в чём вся суть. Наш город забирает питьевую воду из Северного Мусороводского водохранилища. Посреди этого водохранилища расположен небольшой остров, в прошлом свалка строительного мусора, искусственно укреплённая и присыпанная сверху плодородным грунтом. На том острове находится наша главная водоочистная станция, которая как раз и поставляет очищенную от вредных примесей воду в наши краны. Вернее, поставляла её раньше.<br>
+				Примерно позавчера на станции произошла авария. Неожиданно нагрянувшие на остров доминаторы разрушили баки с фильтрующим воду высококислотным составом. Кислота, пропитав грунт, разъела трубы станции и прочие сооружения комплекса. Хлынувшая в отстойник неочищенная грязь окрасила грунт и воду в рыжий оттенок. Помимо ржавчины, однако, такая вода содержит ядовитые соли тяжёлых металлов, а чтобы навести на станции порядок, нам придётся сперва отбить весь остров у проклятых доминаторов.<br>
+				И не смотрите на мой беззаботный вид. Ситуация с качеством поступаемой воды усугубляется с каждым часом, так что скоро даже знаменитый малокский "Крэп-ин-Кристалл" не сможет нам помочь. Пожалуйста, рейнжер, не отказывайте нам в этой отчаянной просьбе! Подумайте о страдающих без тёплой ванны детях!
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Ryana_Modin.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Ряна-Модин</span><br><br>
+				Задание, говоришь? Это ты вовремя... Именно такому, как ты, мы можем доверить подобное задание - его какому - нибудь торгашу или пирату не доверишь, не говоря уже о, тьфу, каком - нибудь фэяшке или желтохвостике. Нет, на кону национальная святыня - остров Ряна - Модин. Трудно сказать, насколько этот остров важен для нашей планеты. Хотя бы потому, что слов таких в не - малокских языках нет, да и цензура все это потом все равно вырежет... Так, о чем это я? Ага, Ряна - Модин - суровый ледяной остров, на котором со времен колонизации проводились церемонии посвящения молодых малоков в воины. Старые ветераны соревновались в рыбалке, а возлюбленные скрепляли свои браки совместной охотой на свирепых пещерных саблезубых гракробахов... Так вот, этот самый остров заполонили доминаторы!<br>
+				Мы бы с радостью послали туда все наши наземные войска, да только они там все в клочья разнесут, а потом сотрут эти клочья в пыль и сожрут ее к чертям собачьим. Придется тебе действовать, как говорится, по учебнику - с роботами, тактикой, и подобными глупостями, что всем рейнджерам втирают еще при обучении. Ну как, не трухнешь?
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Assembly_Platform.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Сборочная платформа</span><br><br>
+				Ну это уже неслыханная наглость! И как они только посмели?! Да еще и прямо под нашим носом! Это я о доминаторах, если что.<br>
+				Келлероиды, что плавали в океане, вовремя сообразили, и просто  положились на удачу - мы могли их заметить еще неделю назад, но нам было не до того. Пользуясь тем, что мы не до конца восстановили инфраструктуру после оккупации, и не имеем достаточно спутников для связи и наблюдения, эти чайники с нодами осели, обосновались прямо в пятистах километрах отсюда, прямо на острове Императорский. Это известное на всю нашу планету место,  где раньше был наш главный завод космических двигателей, обращенный позднее оккупантами в руины. Они отстроили на его фундаменте свою сборочную платформу, для создания кораблей класса "Смерш" и "Менок". Учитывая, что остров богат на ресурсы, над нашей столицей уже через пару дней может нависнуть угроза разрушения!  Остановить хорошо оборудованный смерш, летящий в стратосфере будет проблематично для нашей авиации в ее нынешнем состоянии.<br>
+				Зенитные ракеты не пробьют его защиту, а наш флот занят зачисткой других регионов. Конечно, на такой случай у нас ядерные боеголовки, однако, этот остров, и заводы на нем крайне важны для нашей экономики. Поэтому мы собираемся отправить туда вас, как опытного специалиста по управлению боевыми роботами. Захватите производства и расправьтесь с врагом - наша экономика сможет быстрее восстановиться, и ядерку тратить не придется.<br>
+				Соглашайтесь - награда вас не разочарует.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Secret_Developments.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Секретные разработки</span><br><br>
+				Вы хотите секретное задание? А оно у нас есть! Только оно прям очень-очень секретное, так что никому кроме людей из нашего правительства ни слова.<br>
+				Согласно вашему послужному списку, вы, рейнджер, хороши в устранении доминаторов не только из космоса, но и с поверхности обитаемых планет. Так вот, у нас тут имеется один небольшой остров, которому бы крайне не помешала профессиональная зачистка опытного рейнджера. Вас интересует, почему бы нам не отправить туда регулярные войска? Очень просто - остров-то секретный! Вернее, секретным является построенный на нём научно-промышленный комплекс, в котором наши учёные разрабатывают новое секретное оружие и технику. Собственно, последнее как раз и привлекло туда внимание доминаторов. Но делиться нашими секретными разработками с этими металлическими болванами мы решительно не хотим! И как раз для этой цели нам и нужна ваша помощь.<br>
+				Итак, согласны ли вы в кратчайшие сроки и без каких-либо информационных утечек зачистить вышеозначенный остров? Со своей стороны, обязуемся выплатить вам <Money> cr. по исполнении. Наличными и без переводного чека, разумеется.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Borehole.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Скважина</span><br><br>
+				Рейнджер, а задумывались ли вы когда-нибудь, что может находиться под вашими ногами? В смысле, очень глубоко под ногами, в самых недрах обитаемых планет. Несмотря на все наши обширные технологии, у нас до сих пор имеются лишь приблизительные представления о процессах, протекающих в нижних слоях планетарной коры и мантии. Чтобы собрать больше информации о составе пород на глубинах более пятнадцати километров, на восточном континенте планеты была пробурена Прокольская сверхглубокая скважина.<br>
+				Долгое время бурение шло успешно, пока в определённый момент мы не столкнулись с чередой необъяснимых событий. Сперва на большой глубине были зафиксированы очень странные звуки неизвестного происхождения. Затем стали происходить периодические обвалы и подвижки конструкции, начали пропадать рабочие. Некоторые псевдонаучные организации утверждали, что среди записанных звуков им удалось расшифровать стоны и крики из ада, доносящееся из глубины, что скважина, как и весь научный проект, проклята, и что бурильные работы нужно немедленно прекратить. Как ни странно, вскоре бурение и впрямь свернули, а станцию законсервировали на неопределённый срок. А подобные заброшенные объекты, как вы знаете, часто привлекают внимание доминаторов.<br>
+				Роботы оккупировали вырытую на средней глубине контрольную шахту, и мы понятия не имеем, чем они там сейчас занимаются. Однозначно можно сказать лишь одно - позволять им хозяйничать под нашими ногами ни в коем случае нельзя. Так что если вы не боитесь чертей, горящих углей и котлов с кипящей смолой - смело отправляйтесь на выполнение операции по освобождению шахты от доминаторского присутствия. Без награды точно не останетесь.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Death_to_Resources.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Смерть ресурсам!</span><br><br>
+				- Бей ресурсы!!! Смерть ресурсам!!! Жги зав...<br>
+				- СОЛДАТ!!! Отставить кричалки! По стойке сми-ир-НО! Что, тоже в карцер захотел, следом за "кумиром"?! ТРИДЦАТЬ НАРЯДОВ, ТРИДЦАТЬ!!! ПОНЯЛ, СКОТИНА!!! А сейчас мордой в пол и отжимайся до обеда!<br>
+				...<br>
+				Недоброго дня, рейнджер. У нас тут, как видите, новая "звезда эстрады" нарисовалась. Генерал Кавардык, мать его за ногу! "Эго-активист" похлеще любого гаальца. Отчудил, шо будь здоров, за что был лишён почётного титула и разжалован до рядового. И пусть ещё мне спасибо скажет, что в живых остался, сволочь!<br>
+				Короче, из-за него нам не удалось очистить от доминаторов один важный остров, на котором на днях должен был состояться очередной пазыркад - ежегодная выставка малокской электроники и военной техники. Для нас это почти что праздник, но этот проклятый Кавардык всё испортил! Кукуха у него начала съезжать ещё давно, но звание и авторитет были непоколебимы. Да и кто ж его упрекнёт-то, боевого генерала, в каком-то жалком недуге, когда он всеми фибрами и швабрами яро ненавидит робототехнику? Настоящая проблема возникла лишь тогда, когда выяснилось, что ненависть его границ, в буквальном смысле, не ведает. Он презирал и ненавидел всё - начиная от доминаторов и заканчивая домашними роботами-пылесосами. А ведь у наших роботов-пылесосов даже колёсиков нет! И вот, в один прескверный день, пришла ему в голову идея, что бороться с роботами лучше на корню, то есть, уничтожая материалы, из которых эти роботы в итоге и делаются.<br>
+				Разумеется, со своим званием он без труда выбил себе пост управляющего для проведения операции по зачистке острова от доминаторов. Ну а дальше, как можете догадаться, начался сущий кошмар. С криками: "Бей ресурсы!!! Смерть ресурсам!!! Жги заводы!!! Шахты жги!!!" - он отправил всех подконтрольных роботов минировать и уничтожать ресурсные заводы, преимущественно свои, после чего, дико хохоча, приказал им расстреливать друг друга. Он уже было собирался и сборочную базу свою самоуничтожить, но благо вовремя подоспели санитары с боевыми транквилизаторами. В итоге от всех этих безумных выходок даже доминаторы на время в логический затуп впали, тщетно силясь просчитать, что же на самом деле замыслил противник.<br>
+				Лично я считаю, что карцера и разжалования для Кавардыка будет мало. Его требуется унизить и унизить конкретно. Ткнуть носом, так сказать - продемонстрировать, что даже жалкий неудачник без серьёзного боевого опыта способен с помощью роботов запросто разгромить врага! И тут так удачно подвернулись вы...<br>
+				В общем, задайте этим доминаторам жару - солидная награда вам обеспечена.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Snow_Park.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Снегопарк</span><br><br>
+				Да, у нас сейчас серьезные неприятности, и вы можете помочь, если хотите. Вы возможно не слышали о технологии "Климат-купол". Это технология силовых полей с очень большим объемом, рассчитанные на обеспечение термоизоляции. Это продукт модификации и масштабирования полигональных генераторов защиты, и он также способен блокировать ветер и водные течения. Этим куполом можно накрыть несколько квадратных километров площади, и поддерживать на ней температуру, отличную от температуры внешней среды на пол сотни градусов по Цельсию.<br><br>
+				Технология сразу нашла свое применение в курортном бизнесе. Горнолыжный курорт на тропических островах? Пожалуйста. Цветущие сады в зимней тундре? Не вопрос.<br><br>
+				Ага, не вопрос, еще какой вопрос! Создавать и поддерживать такие купола баснословно дорого. Любая проблема, препятствующая стабильному потоку посетителей - и перспектива банкротства уже висит над вашим лбом. И как инвестор одного из таких проектов, я теперь спать спокойно не могу, когда узнал, что нашему еще не достроенному "Снегопарку" угрожают доминаторы.<br><br>
+				Ну, как угрожают - они прямо там, на искусственном острове, покрытом снегом. Это в тропиках, и разумеется, генератор включен. Их внезапное появление заставило срочно свернуть строительство горнолыжной трассы и всех построек. В итоге работа не идет, а купол включен, расходуя деньги. Выключить никак нельзя - возникнет шторм и ливень, что вымоет весь привезенный грунт в океан, и вызовет еще большие убытки. Очень прошу вас - помогите поскорее устранить угрозу - без щедрой награды точно не останетесь.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/The_Stash.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Схрон</span><br><br>
+				У нас возникли определённые трудности, рейнджер, и трудности эти напрямую связаны с нашим общим врагом - доминаторами. По Галактике ходит много слухов о ваших победах над ними как в космосе, так и на земле, а значит, в текущих обстоятельствах, вы для нас почти идеальный кандидат.<br>
+				Итак, проблема заключается в том, что ещё в самом начале войны Террон, управляющий центр "зелёной" серии, для своего распространения и преобразования Галактики в себя, разместил на множестве коалиционных планет резервные сервера второго порядка, с полными бэкапами собственного нейросознания. Вы знаете, что такое бэкап? А, неважно. В общем, на тех серверах должна храниться вся информация, что имеется в голове у самого Террона, и при уничтожении оригинала, любой из этих второстепенных серверов сможет стать новым Терроном и возглавить серию.<br>
+				Год назад на Рахише был обнаружен и ликвидирован один такой "запасной Террон", а судя по собранным нами данным, такой же сервер с вероятностью в 86.37% может присутствовать и на нашей планете. Орбитальная разведка обнаружила на одном из островов в умеренной полосе океана подозрительную техногенную активность, а из земных недр под тем островом исходят странные сейсмические волны, которые могут свидетельствовать о преобразовании в Террона наших глубинных пород.<br>
+				Вам, рейнджер, предстоит выяснить, есть ли там один из таких серверов, а в случае его обнаружения - уничтожить. Ну а кого же ещё не жа... то есть, кому же ещё можно доверить столь опасную разведку, как не бравому вояке-рейнджеру, верно?! Что скажете?
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Transfactorial_Beacon.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Трансфакторный маяк</span><br><br>
+				Рейнджер, вы очень вовремя появились! Для вас есть одно срочное задание: отправляйтесь на экспериментальный остров, заберите всё ценное на нашей базе и уходите оттуда, как можно быстрей - найдите где-нибудь себе более надёжное место. Мы за вами пришлём флаер для эвакуации, и не надо рвать на себе тельняшку... О, простите, комбинезон пилота, что вы отобьёте эту базу любой ценой. Дело в том, что на острове планировалось создать западню, для уничтожения доминаторов, и для этого был сооружён мощнейший трансфакторный маяк и глубоко продуманная система обороноуничтожительного комплекса. Но вся проблема в том, что, по каким-то причинам, маяк активировался, потерялась связь с островом, и мы не успели соорудить этот укреплённый район. Немедленно отправляйтесь на место.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Short_U.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">У краткое</span><br><br>
+				Так, задание говоришь? Хорошо, тогда вопрос в лоб - роботами командовать умеешь? Опытный вояка. Отлично. Тогда я введу тебя в курс дела.<br>
+				Пару лет назад на нашей планете, в подземном чёрном ключе, мы обнаружили, кто бы мог подумать, залежи протоплазмы, причём достаточно уникальной, махпелльной. Возможно, она собралась на планете после её как-бы "очистки", Ведь вы помните, что она вытворяла с планетами, верно? Так вооот, она обладала уникальным свойством - делала пеленга невероятно разумным и способным высчитывать, казалось бы, задачу по космофизике за несколько часов. Ничего бы плохого не было, но эта гадость имела побочку - оно полностью убивало зрительный пигмент в глазах. Специалисты строго запретили использовать протоплазму в качестве еды, и, казалось бы, на этом изучения залежей должны были закончиться.<br>
+				Но я решил, что такое вещество не должно просто так лежать без дела. Я же не изверг, чтобы такое оставлять просто так! И создал тайную организацию "У краткое". Она под видом обычной медкомпании выпускала протоплазму и продовала как обычные витамины... Не надо так на меня смотреть, рейнджер, я это для блага пеленгов делаю!<br>
+				В чём проблемы, спросишь ты? Скоро выборы, и какая-то крыса из другой партии решила пролить свет на "проблему", тем самым готовясь соверщить дебошь. Именно поэтому я хочу, чтобы опытный вояка, как ты, показал, что негоже на чужое (хоть и не законное) базариться. Согласен?
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/The_Fridge.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Холодильник</span><br><br>
+				Да, есть у нас на примете одно дельце... Видите ли, имеется на нашей планете один удалённый от чужих глаз остров за полярным кругом. Сплошные голые камни, да лёд - ничего примечательного. Но вот что в нём примечательно конкретно для нас, так это стабильный, 24/7 леденящий до звона соплей холод. А вы знаете, как дорого стабильный холод обходится нашим налогоплательщикам? Не знаете, ведь деньги из бюджета ворую я, а не вы. Ну да короче, задумали мы, значит, оборудовать на том острове себе удобное хранилище под всякие... кхм, полезные, но скоропортящиеся "продукты", а тут оказалось, что остров этот уже облюбовали под свою базу доминаторы. Уж и не знаю, чего в том ледяном захолустье этим жестянкам могло понадобиться, однако мириться с присутствием вредителей в собственном "холодильнике" мы не намерены. И вот тут на сцену вступаете вы.<br>
+				Разбейте доминаторов и выдворите их с нашего острова туда, где даже раки бы зимовать не стали! А мы вам за это немного целевых кредитов из бюджета отсыпем. Одной больницей больше - одной меньше, какая разница? А вот "холодильник", он каждому порядочному контраба... вернее, гуманоиду нужен.
+			</td>
+		</tr>
+	</tbody>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+	<tr>
+		<td>
+		</td>
+	</tr>
+</table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+	<tbody>
+		<tr>
+			<td class="justify" valign="top">
+				<img src="img/pb/Dragon_Eggs.jpg" border="0" height="137" width="137" class="float" />
+				<span class="title-blue">Яйца дракона</span><br><br>
+				Рейнджер, вы любите природу? Для вас есть очень деликатная миссия - спасти всего лишь яички. Да вы не смейтесь, ведь ни какие-нибудь, а драконьи. Дело в том, что доминаторы додумались перерабатывать эти чёртовы яйца и использовать их в производстве. Всё оружие, в котором используется вытяжка из драконьего яйца, обладает сокрушительной мощью. Сам дракон не может защитить своё гнездо из-за того, что доминаторы применили электрошокеры длительного действия, от чего дракон стоит скале подобный, безмолвный, и в вечность погружённый, так что отправляйтесь немедленно.
+			</td>
+		</tr>
+	</tbody>
+</table>
+	</div>
+</div><br>
+Если у ПБ прописано "после освобождения = да", то он выдается только после освобождения (в пределах 40 дней).<br>
+Если "после освобождения = нет", то его можно получить как обычное задание, в период с 30-го по 120-й день после любого присутствия доминаторов в системе.<br>
+ПБ выдаются на планетах с любым отношением, кроме враждебного.<br><br>
+Карта "Смерть ресурсам" не выдается, если уже выиграно более 12 боев.<br>
+Карта "Лазурные берега" не выдается, если уже выиграно более 50 боев.<br>
+Дней до получения следующего: 130..360 (в зависимости от количества пройденных).<br><br>
+Выдача ПБ прекращается в текущей партии, если все доминаторские боссы побеждены.<br>
+Или если был выбран пункт "я не хочу никогда больше получать подобного рода задания".<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbnewsky class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">PBNewSky</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbnewsky" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Повышает разрешение всех "скайбоксов" (текстур неба) в планетарных боях до 2048x2048 пикселей, благодаря чему они становятся чуть более четкими.<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1156"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_pbnewsky_before.jpg" data-caption="До (без мода)">
+		<img src="img/universe_pbnewsky_after.jpg" data-caption="После (с модом)">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbrobotsautoboom class="tooltip-right" data-tooltip="Авторы:&nbsp;Klaxons,&nbsp;Обер">PBRobotsAutoBoom</a></b> &gt; <a class=external href="https://youtu.be/1nFioXpILH4" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbrobotsautoboom" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Теперь экипированные бомбой роботы игрока будут автоматически активировать её подрыв за мгновение до своей гибели.
+Кликнув правой кнопкой мыши по приказу бомбы в панели управления роботом, вы можете отключить автоподрыв. По умолчанию у всех новых роботов функция автоподрыва активна, но если вы хотите, чтобы по умолчанию она была выключена, то измените значение параметра AutoDetonationDefault (в файле "RobotsCFG.txt", что в игровой папке с сейвами) с <span class="beige">1</span> на <span class="beige">0</span>.<br><br>
+Стоит учесть, что роботы игрока не станут автоматически подрывать бомбу перед уничтожением, если это принесёт своей стороне больше вреда, чем пользы.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbsmartturrets class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">PBSmartTurrets</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbsmartturrets" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+<div align="left"><img src="img/universe_smartturrets.jpg" width="517" height="164"></div><br>
+Добавляет возможность выделять турели и <span class="greenbeige">самостоятельно наводить их на цели</span> (целями могут быть выбраны роботы, вертолёты или другие турели, как враждебные, так и союзные).<br><br>
+Кроме того, теперь ненужные собственные турели можно <span class="greenbeige">демонтировать</span>, что позволяет вернуть часть ресурсов, потраченных на их строительство. Процесс демонтажа не происходит мгновенно и требует определенного времени. Чем меньше прочности остается у турели на момент демонтажа, тем меньше ресурсов будет возвращено.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbsr2balance class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">PBSR2Balance</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbsr2balance" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Возвращает в планетарные бои оригинальную (из "Космических рейнджеров 2: Доминаторы") балансировку статов оружия и прочих комплектующих роботов.<br>
+В том числе, и ракетница снова становится полноценным оружием.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=pbuniquetemplates class="tooltip-right" data-tooltip="Автор:&nbsp;кнопочник&nbsp;4">PBUniqueTemplates</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_pbuniquetemplates" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+С данным модом все серии доминаторов, а также сторона игрока в режиме автобоя, имеют свои уникальные наборы (более 500 шаблонов) для постройки роботов.<br>
+Наборы соответствуют характерам серий, и придают каждой стороне свои сильные и слабые стороны, делая геймплей интереснее, но при этом, не ломая баланс.<br>
+Мод рассчитан на оригинальный баланс и будет плохо работать с серьёзными ребалансировками.<br><br>
+Особенности сторон:<br><br>
+<span class="beige">Блазероиды</span> - ударный кулак:<br><br>
+- Специализируются на разрушении обороны, почти все их роботы представляют опасность.<br>
+- Дорогие роботы особенно разрушительны. Много роботов с несколькими лазерами.<br>
+- Почти все роботы с бомбой несут на себе фаервол.<br>
+- Ремонтники, напротив, слабые. Нет роботов с более чем 1 ремонтниками - чинятся медленно.<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="324/164"
+		data-maxwidth="324"
+		data-maxheight="100%"
+		div align="left"
+		data-nav="thumbs">
+		<img src="img/universe_pbuniquetemplates1.jpg" data-caption="Несколько примеров шаблонов">
+		<img src="img/universe_pbuniquetemplates2.jpg">
+		<img src="img/universe_pbuniquetemplates3.jpg">
+	</div>
+</div><br>
+<span class="beige">Терроноиды</span> - стена брони:<br><br>
+- Специализируются на обороне и медленном наступлении ради экономии ресурсов и выживания.<br>
+- Очень частое использование блокираторов, из шасси больше предпочитают траки.<br>
+- Среди дорогих сборок почти нет быстрых юнитов, а также нет дорогих роботов с бомбой.<br>
+- Только у них имеются специализированные ремонтные роботы, которые вообще не несут боевого оружия.<br>
+- Суммарная огневая мощь отрядов, как правило, низкая или средняя.<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="324/164"
+		data-maxwidth="324"
+		data-maxheight="100%"
+		div align="left"
+		data-nav="thumbs">
+		<img src="img/universe_pbuniquetemplates7.jpg" data-caption="Несколько примеров шаблонов">
+		<img src="img/universe_pbuniquetemplates8.jpg">
+		<img src="img/universe_pbuniquetemplates9.jpg">
+	</div>
+</div><br>
+<span class="beige">Келлероиды</span> - скорость и экспериментальность:<br><br>
+- Специализируются на мобильности, их шаблоны могут показаться нерациональными.<br> 
+- Часто ставят модули даже на дешёвых роботов (как правило, динамо), что не лучшим образом сказывается на экономике.<br>
+- Не любят медленные шасси, а дорогие роботы вовсе не используют траки и шагоходы.<br>
+- Среди дорогих роботов только носители антигравов могут не комплектоваться модулем динамо, что дает наибольшую мобильность сильных отрядов.<br>
+- Среди дешёвых роботов почти все сборки слабые и большой опасности не представляют.<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="324/164"
+		data-maxwidth="324"
+		data-maxheight="100%"
+		div align="left"
+		data-nav="thumbs">
+		<img src="img/universe_pbuniquetemplates4.jpg" data-caption="Несколько примеров шаблонов">
+		<img src="img/universe_pbuniquetemplates5.jpg">
+		<img src="img/universe_pbuniquetemplates6.jpg">
+	</div>
+</div><br>
+<span class="beige">Силы Коалиции</span> - следование уставу (только для режима автобоя):<br><br>
+- Специализируются на сугубой рациональности сборок, запрещено всё, что не разрешено.<br>
+- Почти все дешёвые роботы имеют огнемёт, что полезно для обороны.<br>
+- Роботы среднего класса дешёвые, отчего не многим лучше слабых.<br>
+- Лучшие дорогие роботы, но, как правило, и очень дорогие.<br>
+- Разнообразие шаблонов не столь высоко, как у доминаторов, что снижает адаптивность к нехватке опредёленных ресурсов.<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="324/164"
+		data-maxwidth="324"
+		data-maxheight="100%"
+		div align="left"
+		data-nav="thumbs">
+		<img src="img/universe_pbuniquetemplates10.jpg" data-caption="Несколько примеров шаблонов">
+		<img src="img/universe_pbuniquetemplates11.jpg">
+		<img src="img/universe_pbuniquetemplates12.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+</td> <!-- Финальная td -->
+</tr> <!-- Финальный tr -->
+</table> <!-- Финальный table -->
+</body></html> <!-- Конец страницы -->

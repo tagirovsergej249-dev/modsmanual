@@ -1,0 +1,2576 @@
+<html><head>
+<script language="Javascript"><!--
+if (self.name=="menu") {location.href="menu.htm"; parent.cont.location="universe_evolution.htm"}
+//--></script>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<link rel="stylesheet" type="text/css" href="styles.css">
+<link rel="stylesheet" type="text/css" href="table.css">
+<SCRIPT language="Javascript"> 
+<!-- 
+if (document.images) 
+{  
+img1on = new Image ;img1off = new Image; 
+img2on = new Image ;img2off = new Image; 
+ 
+img1on.src = "img/back1.gif";img1off.src = "img/back.gif";
+img2on.src = "img/forward1.gif";img2off.src = "img/forward.gif";
+} 
+function img_act(imgName) { 
+if (document.images) 
+{ imgOn = eval (imgName + "on.src"); 
+document [imgName].src = imgOn; } } 
+function img_inact(imgName) { 
+if (document.images) 
+{ imgOff = eval(imgName + "off.src"); 
+document [imgName].src = imgOff; } } 
+//--> 
+</SCRIPT>
+<style type=text/css><!--
+.b  { color:#d00; text-align:center;}
+.g  { color:#da28cb; text-align:center; }
+.place { color: #FFE4C4 }
+//--></style>
+  <!-- jQuery -->
+  <script src="js/jquery-1.10.2.min.js"></script>
+  
+  <!-- TablesButtons -->
+  <script src="js/tables-with-buttons.js"></script>
+  
+  <!-- checkbox -->
+  <script src="js/checkbox.js"></script>
+
+  <!-- Fotorama -->
+  <link href="fotorama.css" rel="stylesheet">
+  <script src="js/fotorama.js"></script>
+</head>
+
+<body onselectstart="document.selection.empty()" oncontextmenu="return false" bgcolor="#000000" leftmargin="0" topmargin="0" rightmargin="0" bottommargin="0" marginwidth="0" marginheight="0">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr> 
+<td width="15"> </td>
+<td class="topnav"> 
+<div align="left"><a href="beginning.htm" onClick=parent.delay() hidefocus="true">Справочник</a> &gt; 
+<a href="universe.htm" onClick=parent.delay() hidefocus="true">Universe</a> &gt; Эволюция 
+</div>
+</td>
+<td class="topnav" width="20">&nbsp;</td>
+<td class="topnav" width="79" valign="top"><a href="universe_expansion.htm" onMouseOver="img_act('img1')" onMouseOut="img_inact('img1')" onClick=parent.delay() hidefocus="true"><img src="img/back.gif" width="79" height="20" name="img1" border="0" alt="Назад"></a></td>
+<td class="topnav" width="79" valign="top"><a href="universe_shusrangers.htm" onMouseOver="img_act('img2')" onMouseOut="img_inact('img2')" onClick=parent.delay() hidefocus="true"><img src="img/forward.gif" width="79" height="20" name="img2" alt="Вперед" border="0"></a></td>
+<td class="topnav" width="25">&nbsp;</td>
+</tr>
+</table>
+<br><br> <!-- Конец верхней панели -->
+<table width="95%" border="0" cellspacing="0" cellpadding="0"> <!-- Нет информации, почему тег оставлен открытым, но без него отступа слева и справа не будет. Так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<tr> <!-- Нет информации, почему тег оставлен открытым, влияния на функционал не оказывает. Но так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<td width="5%" valign="top"><img src="img/spacer.gif" width="25" height="1"></td> <!-- Регулируем сдвиг колонок вправо -->
+<td><span class="title2">Эволюция</span><br><br>
+<button id="exportBtn">Экспорт списка выбранных модов</button><br><!-- Начальная td -->
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td><p class="place"></p></td>
+<td><p class="place"></p></td></tr>
+<tr><td valign="top">
+• <a href=#evoammobox hidefocus="true">EvoAmmoBox</a><br>
+• <a href=#evoarmada hidefocus="true">EvoArmada</a><br>
+• <a href=#evoartdominator hidefocus="true">EvoArtDominator</a><br>
+• <a href=#evobalance hidefocus="true">EvoBalance</a><br>
+• <a href=#evocomfycamo hidefocus="true">EvoComfyCamo</a><br>
+• <a href=#evofairtrade hidefocus="true">EvoFairTrade</a><br>
+• <a href=#evofemrangers hidefocus="true">EvoFemRangers</a><br>
+• <a href=#evofreeinflation hidefocus="true">EvoFreeInflation</a><br>
+• <a href=#evogkvan hidefocus="true">EvoGkvan</a><br>
+• <a href=#evojamming hidefocus="true">EvoJamming</a><br>
+• <a href=#evomabokit hidefocus="true">EvoMabokit</a><br>
+</td>
+<td valign="top">
+• <a href=#evomc hidefocus="true">EvoMC</a><br>
+• <a href=#evomm hidefocus="true">EvoMM</a><br>
+• <a href=#evommunique hidefocus="true">EvoMMUnique</a><br>
+• <a href=#evomusic hidefocus="true">EvoMusic</a><br>
+• <a href=#evonewbeginnings hidefocus="true">EvoNewBeginnings</a><br>
+• <a href=#evonoinflation hidefocus="true">EvoNoInflation</a><br>
+• <a href=#evooldbeacon hidefocus="true">EvoOldBeacon</a><br>
+• <a href=#evorepairbox hidefocus="true">EvoRepairBox</a><br>
+• <a href=#evosb hidefocus="true">EvoSB</a><br>
+• <a href=#evotranc hidefocus="true">EvoTranc</a><br>
+• <a href=#evotrancnpc hidefocus="true">EvoTrancNPC</a><br>
+</td></tr>
+</table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9"> <!-- Сепаратор из точек, отделяющий раздел якорей модов от всех прочих ячеек с заголовками и описаниями модов, которые идут ниже -->
+<tr> <!-- Начальный tr НЕ ТРОГАТЬ! -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0"> <!-- Используется как отступ на ячейкой 1, чтобы сепаратор из точек, расположенный на заглавием ячейки 1, не уехал на само заглавие -->
+</table>
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evoammobox class="tooltip-right" data-tooltip="Авторы:&nbsp;Mik,&nbsp;noname">EvoAmmoBox</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evoammobox" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+На военных базах продаются контейнеры со снарядами для:<br><br>
+- Ракетницы <br>
+- Лирекрона<br>
+- Торпедного аппарата<br>
+- <a href=#evomabokit hidefocus="true">Мабокита</a><br><br>
+Они позволяют пополнить боезапас данного оружия даже в космосе на величину, равную числу снарядов, которые в себе содержит контейнер.<br><br>
+Неполные контейнеры можно перезарядить на военной базе.<br>
+Но стоит учесть, что они выдерживают лишь несколько использований, после чего ломаются.<br><br>
+Первоначально, приобрести их можно лишь в малом количестве (лимит на покупку сбрасывается каждый год).<br>
+Число и виды контейнеров, доступных в продаже, зависят от текущего военного звания.<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_evoammobox.jpg"><br>
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evoarmada class="tooltip-right" data-tooltip="Авторы:&nbsp;Klaxons,&nbsp;LEOPARD">EvoArmada</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evoarmada" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет <span class="beige">дополнительные залпы</span>, бонусы и хп всем особым крупным кораблям (кроме игрока) и станциям, включая и доминаторов (а также и клисан, если подключен мод <a href=universe_shusrangers.htm#shuklissan hidefocus="true">ShuKlissan</a>).<br>
+На величину бонусов влияет как общая сложность игры, так и тип корабля.<br>
+Помимо этого, у коалиции и пиратов появляется новый тип крупных оборонительных кораблей:<br><br>
+<span class="title-blue">Дредноут</span><br><br>
+<table class="shiprow" cellpadding=0 cellspacing=0 style="margin-top:6px; margin-bottom:20px; ">
+<tr>
+<td><div class="title-button"><div align="center"><img src="img/emb/gaal.png" width="21" height="21"></div></div></td>
+<td><div class="title-button"><div align="center"><img src="img/emb/fei.png" width="21" height="21"></div></div></td>
+<td><div class="title-button" style="margin-left:10px;"><div align="center"><img src="img/emb/people.png" width="21" height="21"></div></div></td>
+</tr>
+<tr>
+<td><video loop autoplay muted playsinline style="margin-top:13px;">
+<source src="webm/universe_evoarmada_dreadnoughtgaal.webm" type="video/webm"/>
+</video></td>
+<td><video loop autoplay muted playsinline style="margin-top:13px;">
+<source src="webm/universe_evoarmada_dreadnoughtfei.webm" type="video/webm"/>
+</video></td>
+<td><video loop autoplay muted playsinline style="margin-top:13px;margin-left:10px;">
+<source src="webm/universe_evoarmada_dreadnoughtpeople.webm" type="video/webm"/>
+</video></td>
+</tr>
+<tr>
+<td colspan=2><div class="title-button"><div align="center"><img src="img/emb/maloc.png" width="21" height="21"></div></div></td>
+<td><div class="title-button" style="margin-left:-240px;"><div align="center"><img src="img/emb/peleng.png" width="21" height="21"></div></div></td>
+</tr>
+<tr>
+<td colspan=2><video loop autoplay muted playsinline style="margin-top:13px;">
+<source src="webm/universe_evoarmada_dreadnoughtmaloc.webm" type="video/webm"/>
+</video></td>
+<td><video loop autoplay muted playsinline style="margin-top:13px; margin-left:-240px;">
+<source src="webm/universe_evoarmada_dreadnoughtpeleng.webm" type="video/webm"/>
+</video></td>
+</tr>
+</table>
+Крайне мощный корабль. Патрулирует коалиционные системы. В атаках не участвует.<br>
+Сколько дредноутов появится в галактике в начале игры - зависит от уровня сложности.<br>
+Максимум дредноутов на галактику: 6<br><br>
+Размер корпуса зависит от общей сложности и текущего тех. уровня (но не менее <span class="greenbeige">4500</span>).<br><br>
+<table cellspacing=0 cellpadding=3>
+<tr>
+<td><div align="center" style="margin-left:-5px;"><img src="img/emb/gaal.png" width="21" height="21"></div></td>
+<td>бонус к навыку манёвренности, к эффективности дроида и мощности генератора защитного поля.</td>
+</tr>
+<tr>
+<td><div align="center" style="margin-left:-5px;"><img src="img/emb/fei.png" width="21" height="21"></div></td>
+<td>бонус к навыку техники, к урону энергетических орудий и к дальности стрельбы.</td>
+</tr>
+<tr>
+<td><div align="center" style="margin-left:-5px;"><img src="img/emb/people.png" width="21" height="21"></div></td>
+<td>бонус к навыку техники, дополнительный урон для всех видов орудий.</td>
+</tr>
+<tr>
+<td><div align="center" style="margin-left:-5px;"><img src="img/emb/peleng.png" width="21" height="21"></div></td>
+<td>бонус к навыку манёвренности, к скорости, к дальности стрельбы.</td>
+</tr>
+<tr>
+<td><div align="center" style="margin-left:-5px;"><img src="img/emb/maloc.png" width="21" height="21"></div></td>
+<td>бонус к навыку точности, к урону орудий осколочного типа, дополнительная броня.</td>
+</tr>
+</table><br>
+<span class="title-blue">Линкор</span><br><br>
+<div align="left" style="margin-top:7px;"><img src="img/h/GaalBW.png" width="120" height="120" style="margin-right:12px;"><img src="img/h/FeiBW.png" width="120" height="120" style="margin-right:12px;"><img src="img/h/PeopleBW.png" width="120" height="120" style="margin-right:12px;"><img src="img/h/PelengBW.png" width="120" height="120" style="margin-right:12px;"><img src="img/h/MalocBW.png" width="132" height="120"></div><br>
+Более сильный аналог флагманов (и с той же графикой, что у флагманов).<br>
+Бонусы линкоров аналогичны бонусам дредноутов.<br>
+Размер корпуса зависит от общей сложности и текущего тех. уровня (не менее <span class="greenbeige">4000</span>).<br><br>
+<span class="title-blue">Корвет</span>
+<table style="margin-top:16px; margin-bottom:20px">
+<tr>
+<td><video loop autoplay muted playsinline style="width:92px; height:auto; margin-left:13px;">
+<source src="webm/universe_evoarmada_piratecorvette.webm" type="video/webm"/>
+</video>
+</td>
+<td width=26px></td>
+<td>
+Крупный пиратский корабль легкого класса. Получает дополнительную дальность стрельбы, и бонусы к мощности энергетических и ракетных орудий.<br>
+Размер корпуса зависит от настройки сложности пиратов и текущего тех. уровня, но не менее <span class="greenbeige">750</span>.
+</td>
+</tr>
+</table>
+<span class="title-blue">Фрегат</span>
+<table style="margin-top:14px; margin-bottom:20px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/universe_evoarmada_piratefrigate.webm" type="video/webm"/>
+</video>
+</td>
+<td width=15px></td>
+<td>
+Крупный пиратский корабль среднего класса. Получает дополнительную дальность стрельбы, и бонусы к мощности всех орудий.<br>
+Размер корпуса зависит от настройки сложности пиратов и текущего тех. уровня, но не менее <span class="greenbeige">1750</span>.
+</td>
+</tr>
+</table>
+<span class="title-blue">Галеон</span>
+<table style="margin-top:14px; margin-bottom:20px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/universe_evoarmada_pirategalleon.webm" type="video/webm"/>
+</video>
+</td>
+<td width=15px></td>
+<td>
+Крупный пиратский корабль тяжелого класса. Получает дополнительную броню, а также бонус к мощности всех типов орудий и к эффективности дроида.<br>
+Размер корпуса зависит от настройки сложности пиратов и текущего тех. уровня, но не менее <span class="greenbeige">3000</span>.<br>
+Максимум галеонов на галактику: 4
+</td>
+</tr>
+</table>
+<script>
+$(document).on('click','.spoiler-trigger',function(e){e.preventDefault();$(this).toggleClass('active');$(this).parent().find('.spoiler-block').first().slideToggle(300);})
+</script> <!--  код спойлера, можно вставить однократно в любом месте страницы, слишком короткий, чтобы подключать в js //--> 
+Бонусы доминаторов и клисан:
+<div style="margin-top:20px;"><span class="title-blue">Бертор</span></div>
+<div align="left" style="margin-top: 7px; transform: scale(0.85); transform-origin: top left; height: calc(202px * 0.85);"><img src="img/h/blazer_bertor.png" width="202" height="202" style="margin-right:12px;"><img src="img/h/keller_bertor.png" width="177" height="177" style="margin-right:13px; margin-bottom:13px;"><img src="img/h/terron_bertor.png" width="200" height="200" style="margin-bottom:-13px;"></div><br>
+Бонус к броне.<br><br>
+<span class="title-blue">Эквентор</span><br><br>
+<div align="left" style="margin-top: 7px; transform: scale(0.96); transform-origin: top left; height: calc(164px * 0.96);"><img src="img/h/blazer_equantor.png" width="136" height="134" style="margin-right:12px;"><img src="img/h/keller_equantor.png" width="164" height="164" style="margin-right:13px; margin-bottom:-25px;"><img src="img/h/terron_equantor.png" width="164" height="164" style="margin-bottom:-21px;"></div><br>
+Бонусы к силе энергетических орудий и броне.<br><br>
+<span class="title-blue">Ургант</span><br><br>
+<div align="left" style="margin-top: 7px; transform: scale(0.85); transform-origin: top left; height: calc(164px * 0.85);"><img src="img/h/blazer_urgant.png" width="140" height="164" style="margin-right:12px;"><img src="img/h/keller_urgant.png" width="164" height="164" style="margin-right:13px;"><img src="img/h/terron_urgant.png" width="164" height="164"></div><br>
+Бонус к силе оружия осколочного типа и к мощности генератора защитного поля.<br><br>
+<span class="title-blue">Смерш</span><br><br>
+<div align="left" style="margin-top: 7px; transform: scale(0.78); transform-origin: top left; height: calc(164px * 0.78);"><img src="img/h/blazer_smersh.png" width="126" height="131" style="margin-right:12px;"><img src="img/h/keller_smersh.png" width="164" height="164" style="margin-right:13px; margin-bottom:-24px;"><img src="img/h/terron_smersh.png" width="113" height="119" style="margin-bottom:-1px;"></div><br>
+Бонус к силе ракетных орудий и дальности стрельбы, повышен навык точности.<br><br>
+<span class="title-blue">Менок</span><br><br>
+<div align="left" style="margin-top: 7px; transform: scale(0.69); transform-origin: top left; height: calc(164px * 0.69);"><img src="img/h/blazer_menok.png" width="132" height="148" style="margin-right:12px;"><img src="img/h/keller_menok.png" width="164" height="164" style="margin-right:13px; margin-bottom: 2px;"><img src="img/h/terron_menok.png" width="105" height="105" style="margin-bottom: 42px;"></div><br>
+Бонусы к силе энергетического и ракетного оружия, повышен навык точности.<br><br>
+<span class="title-blue">Штип</span><br>
+<div align="left" style="margin-top: 7px; transform: scale(0.68); transform-origin: top left; height: calc(161px * 0.68);"><img src="img/h/blazer_shtip.png" width="70" height="68" style="margin-right:12px;  margin-bottom: 49px;"><img src="img/h/keller_shtip.png" width="161" height="161" style="margin-right:13px; margin-bottom: 2px;"><img src="img/h/terron_shtip.png" width="107" height="91" style="margin-bottom: 39px;"></div>
+Бонус к скорости, повышен навык манёвренности.<br><br>
+<span class="title-blue">Махпелла</span><br><br>
+<video loop autoplay muted playsinline>
+<source src="webm/universe_shuklissan_machpella.webm" type="video/webm"/>
+</video><br><br>
+Босс клисан (появится, если подключен мод <a href=universe_shusrangers.htm#shuklissan hidefocus="true">ShuKlissan</a>).<br>
+Получает бонусы к силе энергетического и осколочного оружия, к эффективности дроида, а также к мощности ГЗП.<br><br>
+Помимо этого, крупным кораблям из мода и станциям дается <span class="greenbeige">значительное сопротивление к урону от астероидов</span>.<br><br>
+<span class="title-blue">Дополнительные залпы</span><br><br>
+Новая механика: крупный корабль/станция стреляет из всех орудий (в том числе и из ракетных) не 1 раз за ход, а значительно больше.<br><br>
+Например, раньше военная база стреляла из 5 лезок на 10-30 урона каждая, нанося 50-150 урона.<br>
+Теперь она стреляет из них 5 раз за ход, нанося тем же самым оружием уже 250-750 урона.<br><br>
+Однако, в зависимости от разницы навыков точности и маневренности, небольшой корабль может избежать части залпов крупного корабля.<br><br>
+
+<table class=param cellspacing=0 cellpadding=0 style="display: inline-block; margin-right:20px;">
+	<tr>
+		<td style="text-align:left"><span class="nametop">Тип корабля:</span></td>
+		<td><span class="nametop">Залпов/ход:</span></td>
+	</tr>	
+	<tr>
+		<td style="text-align:left">Террон</td>
+		<td>x9</td>
+	</tr>
+	<tr>
+		<td style="text-align:left">Блазер</td>
+		<td>x7</td>
+	</tr>
+	<tr>
+		<td style="text-align:left">Келлер</td>
+		<td>x3</td>
+	</tr>
+	<tr>
+		<td style="text-align:left">Дредноут</td>
+		<td>x6</td>
+	</tr>
+	<tr>
+		<td style="text-align:left">Линкор</td>
+		<td>x5</td>
+	</tr>
+	<tr>
+		<td style="text-align:left">Галеон</td>
+		<td>x4</td>
+	</tr>
+	<tr>
+		<td style="text-align:left">Фрегат</td>
+		<td>x3</td>
+	</tr>
+	<tr>
+		<td style="text-align:left">Корвет</td>
+		<td>x2</td>
+	</tr>
+	<tr>
+		<td style="text-align:left">Бертор</td>
+		<td>x5</td>
+	</tr>
+	<tr>
+		<td style="text-align:left">Эквентор</td>
+		<td>x4</td>
+	</tr>
+	<tr>
+		<td style="text-align:left">Ургант</td>
+		<td>x2</td>
+	</tr>
+</table>
+
+<table class=param cellspacing=0 cellpadding=0 style="display: inline-block; margin-right:20px;">
+	<tr>
+		<td style="text-align:left"><span class="nametop">Станции:</span></td>
+		<td><span class="nametop">Залпов/ход:</span></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nametop"><a href=universe_shusrangers.htm#shudomiks hidefocus="true">Верфь блазероидов</a></span></td>
+		<td>x6</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nametop"><a href=universe_shusrangers.htm#shudomiks hidefocus="true">Прочие верфи</a></span></td>
+		<td>x5</td>
+	</tr>	
+	<tr>
+		<td style="text-align:left">Военная база</td>
+		<td>x5</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nametop"><a href=universe_shusrangers.htm#shumercs hidefocus="true">Центр наемников</a></span></td>
+		<td>x5</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nametop"><a href=zelmods.htm#zeldomiks hidefocus="true">База доминаторов</a></span></td>
+		<td>x3</td>
+	</tr>
+	<tr>
+		<td style="text-align:left">Другие коал. базы</td>
+		<td>x3</td>
+	</tr>
+	<tr>
+		<td style="text-align:left">Доминион</td>
+		<td>x4</td>
+	</tr>
+	<tr>
+		<td style="text-align:left">Пиратская база</td>
+		<td>x3</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nametop"><a href=solyanka.htm#amod_defstation hidefocus="true">Защитная станция</a></span></td>
+		<td>x2</td>
+	</tr>
+</table>
+
+<table class=param cellspacing=0 cellpadding=0  style="display: inline-block;">
+	<tr>
+		<td style="text-align:left"><span class="nametop"><a href=universe_shusrangers.htm#shuklissan hidefocus="true">Клисаны:</a></span></td>
+		<td><span class="nametop">Залпов/ход:</span></td>
+	</tr>	
+	<tr>
+		<td style="text-align:left">Махпелла</td>
+		<td>x6</td>
+	</tr>
+	<tr>
+		<td style="text-align:left">Гигас</td>
+		<td>x5</td>
+	</tr>
+	<tr>
+		<td style="text-align:left">Эгемон</td>
+		<td>x4</td>
+	</tr>
+	<tr>
+		<td style="text-align:left">Нейролинк</td>
+		<td>x3</td>
+	</tr>
+	<tr>
+		<td style="text-align:left">Нондус</td>
+		<td>x2</td>
+	</tr>
+</table><br><br>
+Нововведения, с одной стороны, упрощают оборону секторов и станций.<br>
+Но с другой - освобождать системы в одиночку теперь станет значительно труднее.<br><br>
+Для успешных боевых действий понадобится либо дальнобойное оружие, либо союзники, либо <a href=universe_expansion.htm#exparts hidefocus="true">оглушающие/ЭМП бомбы</a>.<br><br>
+Учтите, что общая сложность очень сильно повлияет на бонусы и хп доминаторских боссов:<br><br>
+- На сложности 50% Террон имеет 16000 хп<br>
+- На 500% - 534000.<br><br>
+<table style="margin-top:7px; margin-bottom:2px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=20px></td>
+<td>Данный мод <span class="redbeige">радикально</span> меняет геймплей в сторону усложнения!<br>
+Рекомендуемая итоговая сложность: не выше 250% (при большей с высокой вероятностью ожидает игра в 1-2 системах).<br><br>
+Учтите, что игрок не получает дополнительные залпы (вне зависимости от размеров корабля) и не может купить корабли, перечисленные в моде.<br>
+Однако, при подключенном моде <a href=universe_shusrangers.htm#shuwarriors hidefocus="true">ShuWarriors</a> и заказе военной операции, будет возможность временно получить под управление флагман (у которого дополнительные залпы есть).<br>
+Также, в моде <a href=miscellaneous.htm#shootingstar hidefocus="true">ShootingStar</a> можно найти улучшение, дающее дополнительные залпы при вставке в корпус.</td>
+</tr>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evoartdominator class="tooltip-right" data-tooltip="Автор:&nbsp;Mik">EvoArtDominator</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evoartdominator" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Доминаторские ошмётки после их изучения на научной базе можно использовать как артефакты. Каждый доступен лишь в одном экземпляре.<br>
+Для того, чтобы некоторые ошметки могли быть исследованы, необходим определенный ГТУ.<br>
+Однако, они будут работать только если:<br><br>
+- Экипировано все доминаторское оборудование, с которым артефакт способен синхронизироваться<br>
+- Cерия этого оборудования <span class="beige">соответствует</span> артефакту<br><br>
+Чтобы сдать ошметки на новые исследования, обратитесь в <span class="greenbeige">Отдел исследования доминаторских модулей</span>.<br>
+Стоит учесть, что за ошметки, сдаваемые в этот отдел, не платят.<br>
+<table style="margin-top:14px; margin-bottom:20px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=26px></td>
+<td>Внимание! Данный мод рекомендуется подключать при настройке сложности удачи и ученых <span class="beige">не выше</span> 100% (иначе даже 1 артефакт будет исследоваться крайне долго)!<br>
+Мод не был доработан до конца. Некоторые артефакты (или указанные эффекты) могут и вовсе не работать.</td>
+</tr>
+</table>
+<span class="title-blue">Акселирин</span>
+<table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_axelirin.png"></div></td>
+<td width=20px></td>
+<td>База данных, содержащая данные об искусственной рандомизации личностных матриц. Благодаря подключению к базе данных происходит самообучение.<br>
+Используя сведения из базы, можно попытаться рандомизировать доминатора, эффект аналогичен антидоминаторской программе «Гатрикс матрица», но действует не более двух дней.<br>
+Синхронизируется с тех-детектором и пикселитом (если они подключены, начисляет игроку 10 опыта в ход).</td>
+</tr>
+</table>
+<span class="title-blue">Аргент</span>
+<table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_argent.png"></div></td>
+<td width=20px></td>
+<td>Коммутативный элемент для взаимодействия группы кораблей.<br>
+Улучшает эффективность массовых совместных атак по одному противнику, увеличивая урон от <span class="beige">2</span> до <span class="beige">10%</span>. Урон корабля в гиперпространстве <span class="beige">+10%</span>.<br>
+Синхронизируется с сенсотроном и тех-детектором.</td>
+</tr>
+</table>
+<span class="title-blue">Базовая конструкция</span>
+<table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_base_construction.png"></div></td>
+<td width=20px></td>
+<td>Модуль апгрейда оборудования соответствующей серии.<br>
+На улучшение требуется энергия и ноды. Оказывает влияние на мощность выстрелов оружия.<br>
+Синхронизируется с полным комплектом доминаторского оборудования соответствующей серии.</td>
+</tr>
+</table>
+<span class="title-blue">Бином Т-21/4</span>
+<table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_binom_t21_4.png"></div></td>
+<td width=20px></td>
+<td>Блок с интеллектуальной моделью, состоящий из четырёх процессоров. Основные два обрабатывают информацию о наличии ближайших целей, два вторичных фиксируют во временную память бинарную логику ракетной системы распознавания свой-чужой, для направления снаряда в ближайшую цель.<br>
+При помощи Стабилитрона, предупреждает о точке выхода из ЧД еще до попадания в нее.<br>
+Синхронизируется с сенсотроном и тех-детектором.
+</td>
+</tr>
+</table>
+<span class="title-blue">Гнездотрон</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_gnezdotron.png"></div></td>
+<td width=20px></td>
+<td>Личностная матрица. Содержит базовый номер и более квадриллиона способов переработки различных материй в собственный вид.<br>
+Подключает артефакты, находящиеся в трюме: Акселирин, Базовая конструкция, Метаблок, Репродуктор, Спимер, Энергопакет.<br>
+Синхронизируется с полным комплектом доминаторского оборудования соответствующей серии.
+</td>
+</tr>
+</table>
+<span class="title-blue">Гробот</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_grobot.png"></div></td>
+<td width=20px></td>
+<td>Универсальный орудийный протокомплекс. Используется для создания нового оружия из деталей других и нодов.<br>
+Способен работать как автономное оружие, поражающее цели разобранными деталями орудий.<br>
+Чтобы разобрать оружие на детали, перетащите его на экипированный Гробот. Чтобы создать новое оружие, активируйте Гробот.<br>
+Синхронизируется с сенсотроном и пикселитом.
+</td>
+</tr>
+</table>
+<span class="title-blue">Дестабилизатор</span>
+<table style="margin-top:10px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_destabilizator.png"></div></td>
+<td width=20px></td>
+<td>Активный элемент системы разложения материалов до групп субатомов. 
+Повышает урон энергетического оружия. Также, выстрелы из него могут вызвать разрушение или вывод из строя основных систем корабля цели, разрушение или перегрев двигателя, ослабление брони, блокировку оружия или дроида.<br>
+У каждого воздействия свой шанс активации, все одновременно примениться не могут.<br>
+Синхронизируется с сенсотроном и пикселитом.
+</td>
+</tr>
+</table>
+<span class="title-blue">Деструктуризатор</span>
+<table style="margin-top:10px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_destructurizator.png"></div></td>
+<td width=20px></td>
+<td>Элемент интеллектуально-логической системы тактики ведения боя. Содержит несколько миллионов моделей поведения во время сражения.<br>
+С <span class="beige">10%</span> вероятностью позволяет полностью избежать урона.<br>
+Синхронизируется с торсионным реактором и пикселитом.
+</td>
+</tr>
+</table>
+<span class="title-blue">Инбридон</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_inbridon.png"></div></td>
+<td width=20px></td>
+<td>Нод-контейнер. Устройство, за счет сложнейшей химической реакции, инициирует процесс «размножения» нодов (по 1 ед. в ход).<br>
+Из-за чувствительности структуры нодов к гравитации производство возможно только в невесомости.<br>
+Синхронизируется с тех-детектором и пикселитом.
+</td>
+</tr>
+</table>
+<span class="title-blue">Координатор</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_coordinator.png"></div></td>
+<td width=20px></td>
+<td>Маршрутизатор потоков данных. Координирует работу двигателя, что значительно повышает его производительность, и увеличивает скорость корабля в черной дыре на <span class="beige">15%</span>.<br>
+Модуль способен перевести работу Инбридона в режим генерации топлива или ракетных снарядов (однако при подключении Инбридона бонусы для двигателя будут меньше).<br>
+Синхронизируется со стекбаррелем и торсионным реактором.
+</td>
+</tr>
+</table>
+<span class="title-blue">Метаблок</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_metablock.png"></div></td>
+<td width=20px></td>
+<td>Логикопостроительный аппарат. Генерирует список действий согласно полученным директивам. Позволяет с некоторым шансом подключиться к борт-компьютеру доминатора и загрузить его бессмысленным потоком данных, вынуждая систему выполнить перезагрузку. Оптимизирует логику работы сканера, увеличивая его мощность.<br>
+Синхронизируется с тех-детектором.
+</td>
+</tr>
+</table>
+<span class="title-blue">Мимикрон</span>
+<table style="margin-top:10px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_mimicron.png"></div></td>
+<td width=20px></td>
+<td>Маскировочный узел. Голограмма маскирует уязвимые участки корпуса, тем самым подставляя наиболее массивные (повышает броню).<br>
+Чем больше корпус, тем сложнее осуществлять маскировку. Защита корабля в гиперпространстве <span class="beige">+20%</span>.<br>
+Синхронизируется с дианодом и пикселитом.
+</td>
+</tr>
+</table>
+<span class="title-blue">Мичурер</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_michurer.png"></div></td>
+<td width=20px></td>
+<td>Интеллектуальная приставка к обогатителю. Анализирует расположение оборудования враждебного корабля и производит коррекцию систем наведения оружия с целью сохранения как можно большего количества оборудования при уничтожении цели.<br>
+Эффективно работает как в космосе, так и в гиперпространстве.<br>
+Синхронизируется с сенсотроном и ментощупом.
+</td>
+</tr>
+</table>
+<span class="title-blue">Обогатитель</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_obogatitel.png"></div></td>
+<td width=20px></td>
+<td>Аппарат для преобразования оборудования в терроноидный вид путем внедрения наноботов.<br>
+Использование для преобразования энергии и нодов позволяет оптимизировать конструкцию устройств для снижения массы.<br>
+Внедрение наноботов в осколочные снаряды увеличивает поражающий эффект от выстрела.<br>
+Синхронизируется с сенсотроном и пикселитом.
+</td>
+</tr>
+</table>
+<span class="title-blue">Рапторизатор</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_raptorizator.png"></div></td>
+<td width=20px></td>
+<td>Осуществляет мгновенные переброски энергии из одной системы в другую.<br>
+Используется в критических ситуациях, например, для экстренного перевода энергии из систем нападения в системы активной защиты.<br>
+Может вызвать повторное срабатывание выстрелившего оружия с шансом 50%. Незначительно восстанавливает повреждения в черных дырах.<br>
+Синхронизируется с сенсотроном и дианодом.
+</td>
+</tr>
+</table>
+<span class="title-blue">Релектор</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_relektor.png"></div></td>
+<td width=20px></td>
+<td>Предотвращает конфликты оборудования и производит синхронизацию модулей, находящихся в трюме: Деструктуризатор, Метаблок, Спимер, Турбийон, Энергопакет.<br>
+Синхронизируется с полным комплектом доминаторского оборудования соответствующей серии.
+</td>
+</tr>
+</table>
+<span class="title-blue">Репродуктор</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_reproductor.png"></div></td>
+<td width=20px></td>
+<td>Часть системы воспроизведения терроноидов. Использует технологии квантового дублирования материи, воспроизводя элементы корпуса.<br>
+Скорость «затягивания» пробоин и «отращивания» уничтоженных деталей зависит от габаритов корабля.<br>
+Синхронизируется с тех-детектором и дианодом.
+</td>
+</tr>
+</table>
+<span class="title-blue">Спектрон</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_spectron.png"></div></td>
+<td width=20px></td>
+<td>Кварковый анализатор. Производит детальный спектральный анализ изучаемых материалов путем кварковой бомбардировки изучаемой поверхности.<br>
+При бомбардировке кварками осколочных снарядов уменьшает их поражающий эффект на <span class="beige">20%</span>.<br>
+Синхронизируется с тех-детектором и пикселитом.
+</td>
+</tr>
+</table>
+<span class="title-blue">Спимер</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_spimer.png"></div></td>
+<td width=20px></td>
+<td>Датчиковый блок опознавательных импульсов, повышает плотность излучаемых радаром волн, что позволяет перераспределить освободившиеся мощности для увеличения дальности действия.<br>
+При интеграции с Метаблоком переводит внутренние информационные протоколы корабля на доминаторские стандарты определенной серии, благодаря чему можно выходить на связь с доминаторами без использования Интеркома.<br>
+Синхронизируется с сенсотроном.
+</td>
+</tr>
+</table>
+<span class="title-blue">Стабилитрон</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_stabilitron.png"></div></td>
+<td width=20px></td>
+<td>Благодаря миниатюрному генератору антипространственных волн уменьшает влияние гравитационных полей в черных дырах в 2 раза.<br>
+Раз в 0.0001 гс производится синхронизация с модулями, находящимися в трюме: Базовая конструкция, Метаблок, Спимер, Спектрон, Стволовик.<br>
+Синхронизируется с полным комплектом доминаторского оборудования соответствующей серии.
+</td>
+</tr>
+</table>
+<span class="title-blue">Стволовик</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_stvolovik.png"></div></td>
+<td width=20px></td>
+<td>Система нейтрализации отдачи орудий. Гасит колебания и поглощает излучения, мешающие работе прицельных систем, в результате чего увеличивается дальность стрельбы орудий. Уменьшает скорость перезарядки оружия в черной дыре на <span class="beige">10%</span>.
+Синхронизируется с сенсотроном.
+</td>
+</tr>
+</table>
+<span class="title-blue">Стригер</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_striger.png"></div></td>
+<td width=20px></td>
+<td>Контроллер боевых ракетных систем. Производит захват цели, наводку, стрельбу и перезарядку, что позволяет увеличить урон.<br>
+Синхронизируется с сенсотроном и тех-детектором.
+</td>
+</tr>
+</table>
+<span class="title-blue">Турбийон</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_turbion.png"></div></td>
+<td width=20px></td>
+<td>Бак с технической жидкостью, циркулирующей по охлаждающим каналам.<br>
+Предотвращает перегрев двигателя системы и уменьшает износ всего установленного оборудования на корабле, особенно в боевых условиях.<br>
+Синхронизируется с торсионным реактором и тех-детектором.
+</td>
+</tr>
+</table>
+<span class="title-blue">Энергопакет</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/universe_evoartdominator_energopacket.png"></div></td>
+<td width=20px></td>
+<td>Практически неистощимый источник энергии, используемый доминаторами.<br>
+Позволяет улучшать оборудование соответствующей серии (перетащите артефакт на оборудование).<br>
+На улучшение требуется энергия (вырабатывается только в космосе) и ноды. Повышает мощность генератора защитного поля.<br>
+Синхронизируется с полным комплектом доминаторского оборудования соответствующей серии.
+</td>
+</tr>
+</table>
+<div align="center"><br>
+<img src="img/universe_evoartdominator.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evobalance class="tooltip-right" data-tooltip="Авторы:&nbsp;Mik,&nbsp;Huk,&nbsp;Zelenium,&nbsp;Klaxons">EvoBalance</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evobalance" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Производит глобальную ребалансировку следующих характеристик:<br><br>
+<div class="tab-container" id="evobalancetables">
+	<div>
+		<div class="tab-button active" onclick="showTab('evobalancehulls', event, 'evobalancetables')">Корпуса</div>
+		<div class="tab-button" onclick="showTab('evobalancearts', event, 'evobalancetables')">Артефакты</div>
+		<div class="tab-button" onclick="showTab('evobalanceequipment', event, 'evobalancetables')">Оборудование</div>
+		<div class="tab-button" onclick="showTab('evobalanceweapons', event, 'evobalancetables')">Оружие</div>
+		<div class="tab-button" onclick="showTab('EvoBalanceMM', event, 'evobalancetables')">Микромодули</div>
+	</div>
+	<div id="evobalancehulls" class="tab tab-content" style="display: block;">
+    <table class="balance" cellspacing=0 cellpadding=0>
+    <tr>
+        <th></th>	
+        <th style="text-align:left;"><span class="nametop">Корпус</span></th>
+        <th style="text-align:left;"><span class="nametop">Мод EvoBalance</span></th>
+        <th style="text-align:left;"><span class="nametop">Без модов</span></th>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/peaceful_сorsair.png"></div></td>
+        <td>Безобиднейший<br>корсар</td>
+        <td><span class="greenbeige">1500 хп<br>Генератор поля: +11%</span></td>
+        <td>1000 хп<br>Генератор поля: +10%</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/bolide.png"></div></td>
+        <td>Болид</td>
+        <td>1000 хп<br>Сильно увеличена цена<br>+5% воспр. к э/о/р урону<br>-6 брони<br>+7 дальн. прыжка<br>+550 дальн. радара<br><span class="greenbeige">+600 скорость</span></td>
+        <td>1000 хп<br><span class="greenbeige">Станд. цена</span><br><span class="greenbeige">Станд. воспр. к э/о/р урону<br>-3 броня<br>+20 дальн. прыжка<br>+1000 дальн. радара</span><br>+300 скорость</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/ironclad.png"></div></td>
+        <td>Броненосец I</td>
+        <td><span class="greenbeige">Воспр. э/о/р урону: -5%<br>-2 слота артефакта<br>+8 ур. энерг. оружия<br>+11 ур. энерг. оружия</span></td>
+        <td>Станд. воспр. э/о/р урону<br>-3 слота артефакта<br>+2 ур. энерг. оружия<br>+1 ур. энерг. оружия</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/ironclad.png"></div></td>
+        <td>Броненосец II</td>
+        <td><span class="greenbeige">Воспр. э/о/р урону: -5%<br>-1 слот артефакта</span><br>- слот сканера<br>-100 скорости<br><span class="greenbeige">+9 ур. энерг. оружия<br>+12 ур. оскол. оружия</span></td>
+        <td>Станд. воспр. э/о/р урону<br>-3 слота артефакта<br><span class="greenbeige">Нет штрафа на слот сканера<br>-75 скорости</span><br>+4 ур. энерг. оружия<br>+3 ур. оск. оружия</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/ironclad.png"></div></td>
+        <td>Броненосец III</td>
+        <td><span class="greenbeige">Воспр. э/о/р урону: -5%</span><br>Генератор поля: +5%<br><span class="greenbeige">Нет штрафа на артефакты</span><br>- слот сканера<br>-150 скорости<br><span class="greenbeige">+10 ур. энерг. оружия<br>+14 ур. оскол. оружия</span></td>
+        <td>Станд. воспр. э/о/р урону<br><span class="greenbeige">Генератор поля: +6%</span><br>-2 слота артефакта<br><span class="greenbeige">Нет штрафа на слот сканера<br>-100 скорости</span><br>+6 ур. энерг. оружия<br>+5 ур. оск. оружия</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/ironclad.png"></div></td>
+        <td>Броненосец IV</td>
+        <td><span class="greenbeige">Воспр. э/о/р урону: -5%</span><br>Генератор поля: +3%<br>-100 скорости<br><span class="greenbeige">+8 ур. энерг. оружия<br>+11 ур. оскол. оружия</span></td>
+        <td>Станд. воспр. э/о/р урону<br><span class="greenbeige">Генератор поля: +4%<br>-75 скорости</span><br>+4 ур. энерг. оружия<br>+3 ур. оск. оружия</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/ironclad.png"></div></td>
+        <td>Броненосец V</td>
+        <td>Переим. в "Железнобок"<br><span class="greenbeige">1500 хп</span><br>Генератор поля: +8%<br><span class="greenbeige">+14 ур. энерг. оружия<br>+20 ур. энерг. оружия</span></td>
+        <td>&nbsp;<br>1300 хп<br><span class="greenbeige">Генератор поля: +12%</span><br>+8 ур. энерг. оружия<br>+9 ур. энерг. оружия</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/fast.png"></div></td>
+        <td>Быстрый<br>корпус I</td>
+        <td><span class="greenbeige">Разм. корпуса:-17%<br>+200 скорости</span></td>
+        <td>Разм. корпуса:-30%<br>+100 скорости</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/fast.png"></div></td>
+        <td>Быстрый<br>корпус II</td>
+        <td><span class="greenbeige">Разм. корпуса:-10%<br>+200 скорости</span></td>
+        <td>Разм. корпуса:-20%<br>+150 скорости</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/fast.png"></div></td>
+        <td>Быстрый<br>корпус III</td>
+        <td><span class="greenbeige">Разм. корпуса: +5%</span><br>+200 скорости</td>
+        <td>Разм. корпуса:-10%<br>+200 скорости</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/fast.png"></div></td>
+        <td>Быстрый<br>корпус IV</td>
+        <td><span class="greenbeige">+200 скорости</span></td>
+        <td>+150 скорости</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/benevolent_lyakusha.png"></div></td>
+        <td>Добрейший<br>лякуша</td>
+        <td><span class="greenbeige">1500 хп<br>+18 ур. энерг. оружия<br>+26 ур. оскол. оружия<br>+26 ур. ракетн. оружия</span></td>
+        <td>1100 хп<br>+14 ур. энерг. оружия<br>+12 ур. оскол. оружия<br>+20 ур. ракетн. оружия</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/benevolent_lyakusha.png"></div></td>
+        <td>Добрый<br>лякуша I</td>
+        <td><span class="greenbeige">Воспр. к э/о/р урону: -10%<br>+8 ур. энерг. оружия<br>+11 ур. оскол. оружия<br>+11 ур. ракетн. оружия</span></td>
+        <td>Воспр. к э/о/р урону: +10%<br>+5 ур. энерг. оружия<br>+4 ур. оскол. оружия<br>+4 ур. ракетн. оружия<br></td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/benevolent_lyakusha.png"></div></td>
+        <td>Добрый<br>лякуша II</td>
+        <td><span class="greenbeige">+10 ур. энерг. оружия<br>+14 ур. оскол. оружия<br>+14 ур. ракетн. оружия</span></td>
+        <td>+7 ур. энерг. оружия<br>+6 ур. оскол. оружия<br>+8 ур. ракетн. оружия</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/benevolent_lyakusha.png"></div></td>
+        <td>Добрый<br>лякуша III</td>
+        <td>Станд. разм. корпуса<br><span class="greenbeige">+12 ур. энерг. оружия<br>+16 ур. оскол. оружия<br>+16 ур. ракетн. оружия</span></td>
+        <td><span class="greenbeige">Разм. корпуса: +10%</span><br>+10 ур. энерг. оружия<br>+8 ур. оскол. оружия<br>+12 ур. ракетн. оружия</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/benevolent_lyakusha.png"></div></td>
+        <td>Добрый<br>лякуша IV</td>
+        <td><span class="greenbeige">+9 ур. энерг. оружия<br>+12 ур. оскол. оружия<br>+12 ур. ракетн. оружия</span></td>
+        <td>+7 ур. энерг. оружия<br>+6 ур. оскол. оружия<br>+8 ур. ракетн. оружия</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/myoplasmic.png"></div></td>
+        <td>Миоплазменный<br>корпус I</td>
+        <td><span class="greenbeige">Воспр. э/о/р урону: -5%<br>Разм. корпуса: +20%</span><br>-20 cкорости<br><span class="greenbeige">+6 ур. энерг. оружия</span><br>+8 ур. оскол. оружия</td>
+        <td>Станд. воспр. к э/о/р урону<br>Станд. разм. корпуса<br>-20 cкорости<br>+4 ур. энерг. оружия<br>+8 ур. оскол. оружия</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/myoplasmic.png"></div></td>
+        <td>Миоплазменный<br>корпус II</td>
+        <td><span class="greenbeige">Разм. корпуса: +15%</span><br>-40 cкорости<br><span class="greenbeige">+9 ур. энерг. оружия</span><br>+12 ур. оскол. оружия</td>
+        <td>Станд. разм. корпуса<br>-40 cкорости<br>+7 ур. энерг. оружия<br>+12 ур. оскол. оружия</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/myoplasmic.png"></div></td>
+        <td>Миоплазменный<br>корпус III</td>
+        <td><span class="greenbeige">Разм. корпуса: +10%</span><br>-60 cкорости<br><span class="greenbeige">+12 ур. энерг. оружия</span><br>+16 ур. оскол. оружия</td>
+        <td>Станд. разм. корпуса<br>-60 cкорости<br>+10 ур. энерг. оружия<br>+20 ур. оскол. оружия</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/myoplasmic.png"></div></td>
+        <td>Миоплазменный<br>корпус IV</td>
+        <td>-40 cкорости<br><span class="greenbeige">+12 ур. энерг. оружия<br>+16 ур. оскол. оружия</span></td>
+        <td>-40 cкорости<br>+7 ур. энерг. оружия<br>+12 ур. оскол. оружия</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/peaceful_сorsair.png"></div></td>
+        <td>Мирный<br>корсар I</td>
+        <td><span class="greenbeige">Воспр. к э/о/р урону: -15%<br>Разм. корпуса: +7%<br>Броня корпуса: +2<br>Генератор поля: +4%<br>-1 слот артефакта</span></td>
+        <td>Станд. воспр. к э/о/р урону<br>Станд. разм. корпуса<br>Броня корпуса: +1<br>Генератор поля: +3%<br>-2 слота артефакта</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/peaceful_сorsair.png"></div></td>
+        <td>Мирный<br>корсар II</td>
+        <td><span class="greenbeige">Воспр. к э/о/р урону: -8%<br>Разм. корпуса: +10%</span></td>
+        <td>Станд. воспр. к э/о/р урону<br>Станд. разм. корпуса</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/peaceful_сorsair.png"></div></td>
+        <td>Мирный<br>корсар III</td>
+        <td>Разм. корпуса:-13%</td>
+        <td><span class="greenbeige">Станд. разм. корпуса</span></td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/peaceful_сorsair.png"></div></td>
+        <td>Мирный<br>корсар IV</td>
+        <td>Разм. корпуса:-5%<br>Генератор поля: +7%</td>
+        <td><span class="greenbeige">Станд. разм. корпуса</span><br>Генератор поля: +7%</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/lightning.png"></div></td>
+        <td>Молния I</td>
+        <td><span class="greenbeige">Убран штраф в -3% ГЗП<br>Дальн. прыжка: +7<br>Дальн. радара: +200<br>Мощн. сканера: +3%</span></td>
+        <td>Генератор поля: -3%<br>Дальн. прыжка: +4<br>Дальн. радара: +100<br>Бонус к мощн. сканера: нет</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/lightning.png"></div></td>
+        <td>Молния II</td>
+        <td>Воспр. к э/о/р урону: +5%<br>Разм. корпуса: +22%<br><span class="greenbeige">Убран штраф в -4% ГЗП<br>дальн. радара: +300<br>мощн. сканера: +4%</span></td>
+        <td><span class="greenbeige">Станд. воспр. к э/о/р урону<br>Разм. корпуса: +30%</span><br>Генератор поля: -4%<br>Дальн. радара: +150<br>Бонус к мощн. сканера: нет</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/lightning.png"></div></td>
+        <td>Молния III</td>
+        <td>Воспр. э/о/р урону: +5%<br>Разм. корпуса: +15%<br>Генератор поля: -8%<br>Дальн. прыжка: +10<br><span class="greenbeige">Дальн. радара: +400<br>Мощн. сканера: +6%</span></td>
+        <td><span class="greenbeige">Станд. воспр. э/о/р урону<br>Разм. корпуса: +30%<br>Генератор поля: -6%<br>Дальн. прыжка: +12</span><br>Дальн. радара: +200<br>Бонус к мощн. сканера: нет</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/lightning.png"></div></td>
+        <td>Молния IV</td>
+        <td>Воспр. э/о/р урону: +5%<br>Разм. корпуса: +20%<br>Генератор поля: -6%<br><span class="greenbeige">Дальн. прыжка: +9<br>Дальн. радара: +300<br>Мощн. сканера: +5%</span></td>
+        <td><span class="greenbeige">Станд. воспр. э/о/р урону<br>Разм. корпуса: +30%<br>Генератор поля: -4%</span><br>Дальн. прыжка: +8<br>Дальн. радара: +150<br>Бонус к мощн. сканера: нет</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/lightning.png"></div></td>
+        <td>Молния V</td>
+        <td>Переим. в "Зарница"<br><span class="greenbeige">1500 хп</span><br>Воспр. к э/о/р урону: +5%<br>Дальн. прыжка: +16<br><span class="greenbeige">Дальн. радара: +1000<br>Мощн. сканера: +10%</span></td>
+        <td>&nbsp;<br>1300 хп<br><span class="greenbeige">Станд. воспр. к э/о/р урону<br>Дальн. прыжка: +20</span><br>Дальн. радара: +400<br>Бонус к мощн. сканера: нет</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/invincible.png"></div></td>
+        <td>Неуязвимый<br>корпус I</td>
+        <td><span class="greenbeige">Воспр. к э/о/р урону: -10%<br>Разм. корпуса: +15%</span><br>Генератор поля: +3%</td>
+        <td>Станд. воспр. к э/о/р урону<br>Станд. разм. корпуса<br><span class="greenbeige">Генератор поля: +4%</span></td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/invincible.png"></div></td>
+        <td>Неуязвимый<br>корпус II</td>
+        <td><span class="greenbeige">Разм. корпуса: +20%</span></td>
+        <td>Станд. разм. корпуса</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/invincible.png"></div></td>
+        <td>Неуязвимый<br>корпус III</td>
+        <td><span class="greenbeige">Разм. корпуса: +5%</span></td>
+        <td>Станд. разм. корпуса</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/pigamore.png"></div></td>
+        <td>Пигамарный<br>корпус I</td>
+        <td><span class="greenbeige">Воспр. к э/о/р урону: -5%<br>Разм. корпуса: +20%</span><br>Генератор поля: -3%<br>Дальн. радара: -300<br><span class="greenbeige">+18 ур. ракетн. оружия</span></td>
+        <td>Станд. воспр. к э/о/р урону<br>Станд. разм. корпуса<br>Генератор поля: -3%<br><span class="greenbeige">Дальн. радара: -200</span><br>+8 ур. ракетн. оружия</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/pigamore.png"></div></td>
+        <td>Пигамарный<br>корпус II</td>
+        <td><span class="greenbeige">Воспр. к э/о/р урону: -5%<br>Разм. корпуса: +10%</span><br>Генератор поля: -5%<br>Дальн. радара: -450<br><span class="greenbeige">+26 ур. ракетн. оружия</span></td>
+        <td>Станд. воспр. к э/о/р урону<br>Станд. разм. корпуса<br>Генератор поля: -5%<br><span class="greenbeige">Дальн. радара: -300</span><br>+20 ур. ракетн. оружия</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/pigamore.png"></div></td>
+        <td>Пигамарный<br>корпус III</td>
+        <td>-1 слот оружия<br>Генератор поля: -7%<br>Дальн. радара: -600<br><span class="greenbeige">+36 ур. ракетн. оружия</span></td>
+        <td><span class="greenbeige">Нет штрафов к оруд. слотам</span><br>Генератор поля: -7%<br><span class="greenbeige">Дальн. радара: -500</span><br>+30 ур. ракетн. оружия</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/pigamore.png"></div></td>
+        <td>Пигамарный<br>корпус IV</td>
+        <td>Генератор поля: -5%<br>Дальн. радара: -450<br><span class="greenbeige">+30 ур. ракетн. оружия</span></td>
+        <td>Генератор поля: -5%<br><span class="greenbeige">Дальн. радара: -300</span><br>+20 ур. ракетн. оружия</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/repair.png"></div></td>
+        <td>Ремонтный<br>корпус I</td>
+        <td><span class="greenbeige">Воспр. к э/о/р урону: -5%<br>Разм. корпуса: +17%<br>Эфф. дроида: +20</span></td>
+        <td>Станд. воспр. к э/о/р урону<br>Станд. разм. корпуса<br>Эфф. дроида: +10</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/repair.png"></div></td>
+        <td>Ремонтный<br>корпус II</td>
+        <td><span class="greenbeige">Разм. корпуса: +5%<br>Эфф. дроида: +30</span></td>
+        <td>Станд. разм. корпуса<br>Эфф. дроида: +25</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/repair.png"></div></td>	
+        <td>Ремонтный<br>корпус IV</td>
+        <td><span class="greenbeige">Разм. корпуса: +10%<br>Эфф. дроида: +30</span></td>
+        <td>Станд. разм. корпуса<br>Эфф. дроида: +25</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/rock.png"></div></td>
+        <td>Скала</td>
+        <td>1000 хп<br>Сильно увеличена цена<br><span class="greenbeige">Воспр. к э/о/р урону: -10%</span><br>+5 броня<br><span class="greenbeige">+30 эфф. дроида</span><br>-600 дальн. радара<br>-100 скорости<br>-5% мощн. сканера<br><span class="greenbeige">+2 навык маневренности</span><br>+1 навык техники<br>-1 навык торговли<br>-1 навык обаяния</td>
+        <td><span class="greenbeige">1200 хп</span><br>Станд. цена<br>Станд. воспр. к э/о/р урону<br>+5 броня<br>+20 эфф. дроида<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br></td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/stardestroyer.png"></div></td>
+        <td>Тень<br>Империи</td>
+        <td>Убраны все бонусы<br>к навыкам<br><br>-2 навык обаяния<br>Убран бонус к броне<br><span class="greenbeige">+слот форсажа</span></td>
+        <td><span class="greenbeige">+2 навык точности<br>+2 навык маневренности<br>+2 навык лидерства</span><br>-2 навык обаяния<br><span class="greenbeige">+4 броня</span><br>-слот форсажа</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/killer.png"></div></td>
+        <td>Убийца</td>
+        <td>1000 хп<br>Сильно увеличена цена<br>+150 скорости<br><span class="greenbeige">+1 навык точности</span><br>-1 навык маневренности<br>-1 навык торговли<br>-1 навык обаяния<br>+12 ур. энерг. оружия<br>+16 ур. оскол. оружия<br>+16 ур. ракетн. оружия</td>
+        <td><span class="greenbeige">1100 хп</span><br><span class="greenbeige">Станд. цена</span><br>+150 скорости<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br><span class="greenbeige">+15 ур. энерг. оружия<br>+30 ур. оскол. оружия<br>+40 ур. ракетн. оружия</span></td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/dumbo.png"></div></td>
+        <td>Ушастик I</td>
+        <td>Продается на ЦР<br>+1 к обаянию<br><span class="greenbeige">+6 ур. ракетн. оружия</span></td>
+        <td>Продается на МЦ<br><span class="greenbeige">+3 к обаянию</span><br>+4 ур. ракетн. оружия</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/dumbo.png"></div></td>
+        <td>Ушастик II</td>
+        <td>Продается на ЦР<br>Воспр. к э/о/р урону: +5%<br>+1 к обаянию</td>
+        <td>Продается на МЦ<br><span class="greenbeige">Станд. воспр. к э/о/р урону<br>+3 к обаянию</span></td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/dumbo.png"></div></td>
+        <td>Ушастик III</td>
+        <td>Продается на ЦР<br>Воспр. к э/о/р урону: +5%<br>+2 к обаянию<br><span class="greenbeige">-2 слота артефакта</span><br>+8 ур. ракетн. оружия</td>
+        <td>Продается на МЦ<br><span class="greenbeige">Станд. воспр. к э/о/р урону<br>+3 к обаянию</span><br>-3 слота артефакта<br><span class="greenbeige">+12 ур. ракетн. оружия</span></td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/dumbo.png"></div></td>
+        <td>Ушастик IV</td>
+        <td>Продается на ЦР<br>+1 к обаянию<br>+7 ур. ракетн. оружия</td>
+        <td>Продается на МЦ<br><span class="greenbeige">+3 к обаянию<br>+8 ур. ракетн. оружия</span></td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/dumbo.png"></div></td>
+        <td>Ушастик V</td>
+        <td>Переим. в "Чебурашка"<br><span class="greenbeige">1250 хп<br>Воспр. э/о/р урону: -6%<br>+22 ур. ракетн. оружия</span></td>
+        <td>&nbsp;<br>900 хп<br>Станд. воспр. э/о/р урону<br>+20 ур. ракетн. оружия</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/conscientious_renegal.png"></div></td>
+        <td>Честнейший<br>ренегал</td>
+        <td><span class="greenbeige">1500 хп</span><br>Воспр. к э/о/р урону: +5%<br>Дальн. захвата: +40<br>Дальн. прыжка: +10<br>Масса корпуса: -35%</td>
+        <td>1000 хп<br><span class="greenbeige">Станд. воспр. к урону<br>Дальн. захвата: +50<br>Дальн. прыжка: +13<br>Масса корпуса: -50%</span></td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/conscientious_renegal.png"></div></td>
+        <td>Честный<br>ренегал I</td>
+        <td><span class="greenbeige">Дальн. захвата: +23<br>Дальн. прыжка: +4<br>Навык торговли: -2</span></td>
+        <td>Мощн. захвата: +10<br>Дальн. прыжка: +3<br>Навык торговли: -3</td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/conscientious_renegal.png"></div></td>
+        <td>Честный<br>ренегал II</td>
+        <td><span class="greenbeige">Дальн. захвата: +30</span><br>Масса корпуса: -15%</td>
+        <td>Дальн. захвата: +20<br><span class="greenbeige">Масса корпуса: -20%</span></td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/conscientious_renegal.png"></div></td>
+        <td>Честный<br>ренегал III</td>
+        <td>Воспр. к э/о/р урону: +5%<br><span class="greenbeige">Дальн. захвата: +37</span><br>Дальн. прыжка: +6<br>Масса корпуса: -20%</td>
+        <td><span class="greenbeige">Станд. воспр. к э/о/р урону</span><br>Дальн. захвата: +30<br><span class="greenbeige">Дальн. прыжка: +7<br>Масса корпуса: -30%</span></td>
+    </tr>
+    <tr>
+        <td><div class=hull-pic><img src="img/h/conscientious_renegal.png"></div></td>
+        <td>Честный<br>ренегал IV</td>
+        <td>Воспр. к э/о/р урону: +6%<br><span class="greenbeige">Дальн. захвата: +30</span><br>Масса корпуса: -15%</td>
+        <td><span class="greenbeige">Станд. воспр. к э/о/р урону</span><br>Дальн. захвата: +20<br><span class="greenbeige">Масса корпуса: -20%</span></td>
+    </tr>
+    </table>
+	</div>
+	
+	<div id="evobalancearts" class="tab tab-content">
+    <table class=param cellspacing=0 cellpadding=0>
+    <tr>
+        <th></th>
+        <th style="text-align:left"><span class="nametop">Артефакт</span></th>
+        <th style="text-align:left"><span class="nametop">Тип бонуса</span></th>
+        <th><span class="nametop">Мод<br>EvoBalance</span></th>
+        <th><span class="nametop">Без<br>модов</span></th>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/ArtPDTurret.png"></div></td>
+        <td style="text-align:left">Аэгис</td>
+        <td style="text-align:left">С радаром без расы<br>сбивает торпеды и<br>ракеты на расстоянии</td>
+        <td>225</td>
+        <td><span class="greenbeige">300</span></td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtAntigrav.png"></div></td>
+        <td style="text-align:left">Антигравитатор</td>
+        <td style="text-align:left">Уменьшает массу<br>корпуса (без расы)</td>
+        <td>-45%</td>
+        <td><span class="greenbeige">-50%</span></td>
+    </tr>
+    <tr>
+        <td rowspan=3><div align="center"><img class="artefact" src="img/artefacts/2ArtDroid.png"></div></td>
+        <td style="text-align:left" rowspan=3>Дроид-младший</td>
+        <td style="text-align:left">Бонус к ремонту<br>дроида (без расы)</td>
+        <td>+15</td>
+        <td><span class="greenbeige">+20</span></td>
+    </tr>
+    <tr>
+        <td style="text-align:left">Снижение износа<br>дроида</td>
+        <td>-20%</td>
+        <td><span class="greenbeige">-50%</span></td>
+    </tr>
+    <tr>
+        <td style="text-align:left">Снижение износа<br>дроида<br>(без расы)</td>
+        <td>-33%</td>
+        <td><span class="greenbeige">-67%</span></td>
+    </tr>
+    <tr>
+        <td rowspan=2><div align="center"><img class="artefact" src="img/artefacts/2ArtHull.png"></div></td>
+        <td style="text-align:left" rowspan=2>Железные<br>жупи</td>
+        <td style="text-align:left">Броня корпуса<br>(без расы)</td>
+        <td>+8</td>
+        <td><span class="greenbeige">+10</span></td>
+    </tr>
+    <tr>
+        <td style="text-align:left">Коэфф. рассеивания<br>эффекта ионизации<br>для корпуса без расы</td>
+        <td>1,8</td>
+        <td><span class="greenbeige">2</span></td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtSplinter.png"></div></td>
+        <td style="text-align:left">Навинт</td>
+        <td style="text-align:left">Бонус к урону для<br>оскол. оружия<br>(без расы) </td>
+        <td>+30%</td>
+        <td><span class="greenbeige">+40%</span></td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtNano.png"></div></td>
+        <td style="text-align:left">Нанитоиды</td>
+        <td style="text-align:left">Ремонт оборуд.<br>(без расы)</td>
+        <td>8%</td>
+        <td><span class="greenbeige">10%</span></td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtPower.png"></div></td>
+        <td style="text-align:left">Отморозки</td>
+        <td style="text-align:left">Коэфф. восстан.<br> скор. двигателя<br>(без расы)</td>
+        <td>30</td>
+        <td><span class="greenbeige">40</span></td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtDef.png"></div></td>
+        <td style="text-align:left">Поляризатор</td>
+        <td style="text-align:left">Мощность генер.<br>защиты (без расы)</td>
+        <td>+8%</td>
+        <td><span class="greenbeige">+10%</span></td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtRadar.png"></div></td>
+        <td style="text-align:left">Пролонгер</td>
+        <td style="text-align:left">Бонус к дальн.<br>радара (без расы)</td>
+        <td>+900</td>
+        <td><span class="greenbeige">+1200</span></td>
+    </tr>
+    <tr>
+        <td rowspan=2><div align="center"><img class="artefact" src="img/artefacts/2ArtDefToEnergy.png"></div></td>
+        <td style="text-align:left" rowspan=2>Пропорционар</td>
+        <td style="text-align:left">Бонус к урону при<br>5 энерг. орудиях<br>в слотах (без расы)</td>
+        <td>+15%</td>
+        <td><span class="greenbeige">+20%</span></td>
+    </tr>
+    <tr>
+        <td style="text-align:left">Бонус к урону<br>при единственном<br>энерг. орудии<br>в слотах (без расы)</td>
+        <td>+90%</td>
+        <td><span class="greenbeige">+120%</span></td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtSpeed.png"></div></td>
+        <td style="text-align:left">Пси-ускоритель<br>материи</td>
+        <td style="text-align:left">Бонус к скор.<br>двигателя (без расы)</td>
+        <td>+35%</td>
+        <td><span class="greenbeige">+40%</span></td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtEnergyPulse.png"></div></td>
+        <td style="text-align:left">Пятерик</td>
+        <td style="text-align:left">Бонус к урону<br> для энерг. оружия<br>(без расы)</td>
+        <td>+45%</td>
+        <td><span class="greenbeige">+60%</span></td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtScaner.png"></div></td>
+        <td style="text-align:left">Сканерный кэш</td>
+        <td style="text-align:left">Бонус к мощности<br>сканера (без расы)</td>
+        <td>+15%</td>
+        <td><span class="greenbeige">+20%</span></td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtWeaponToSpeed.png"></div></td>
+        <td style="text-align:left">Сопланатор</td>
+        <td style="text-align:left">Бонус к скорости<br>двигателя (без расы)</td>
+        <td>+150</td>
+        <td><span class="greenbeige">+200</span></td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtTransmitter.png"></div></td>
+        <td style="text-align:left">Трансфакторный<br>маяк</td>
+        <td style="text-align:left">Штраф на число<br>призываемых<br>доминаторов<br>при частом<br>применении</td>
+        <td>Усилен</td>
+        <td><span class="greenbeige">Станд.</span></td>
+    </tr>
+    <tr>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtFuel.png"></div></td>
+        <td style="text-align:left">Черная жижа</td>
+        <td style="text-align:left">Выработка топлива<br>если экипир. топл.<br>бак без расы</td>
+        <td>+3</td>
+        <td><span class="greenbeige">+4</span></td>
+    </tr>
+    <tr>
+        <td rowspan=5><div align="center"><img class="artefact" src="img/artefacts/2ArtHook.png"></div></td>
+        <td style="text-align:left" rowspan=5>Эриметр</td>
+        <td style="text-align:left">Мощность захвата</td>
+        <td><span class="greenbeige">+50</span></td>
+        <td>+30</td>
+    </tr>
+    <tr>
+        <td style="text-align:left">Мощность захвата<br>(без расы)</td>
+        <td><span class="greenbeige">+100</span></td>
+        <td>+60</td>
+    </tr>
+    <tr>
+        <td style="text-align:left">Дальность захвата</td>
+        <td><span class="greenbeige">+50</span></td>
+        <td>+25</td>
+    </tr>
+    <tr>
+        <td style="text-align:left">Дальность захвата<br>(без расы)</td>
+        <td><span class="greenbeige">+100</span></td>
+        <td>+50</td>
+    </tr>
+    <tr>
+        <td style="text-align:left">Скорость притяг.<br>вещей для захвата<br>(без расы)</td>
+        <td><span class="greenbeige">+3</span></td>
+        <td>+2</td>
+    </tr>
+    </table>
+	</div>
+	
+	<div id="evobalanceequipment" class="tab tab-content">
+    <table class="balance" cellspacing=0 cellpadding=0>
+    <tr>
+        <th style="text-align:left;"><span class="nametop">Оборудование</span></th>
+        <th></th>
+        <th style="text-align:left;"><span class="nametop">Мод EvoBalance</span></th>
+        <th style="text-align:left;"><span class="nametop">Без модов</span></th>
+    </tr>
+    <tr>
+        <td rowspan=9>Стандартные<br>захваты</td>
+        <td></td>
+        <td>Мощность</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>30</td>
+        <td><span class="greenbeige">40</span></td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>50</td>
+        <td>50</td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td><span class="greenbeige">70</span></td>
+        <td>60</td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td><span class="greenbeige">90</span></td>
+        <td>80</td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td><span class="greenbeige">110</span></td>
+        <td>90</td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td><span class="greenbeige">140</span></td>
+        <td>100</td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td><span class="greenbeige">170</span></td>
+        <td>150</td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td>250</td>
+        <td><span class="greenbeige">500</span></td>
+    </tr>
+    <tr>
+        <td rowspan=9>Генераторы<br>защитного<br>поля</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>10%</td>
+        <td>10%</td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>13%</td>
+        <td>13%</td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>16%</td>
+        <td>16%</td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td>19%</td>
+        <td>19%</td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td><span class="greenbeige">23%</span></td>
+        <td>22%</td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td><span class="greenbeige">27%</span></td>
+        <td>25%</td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td><span class="greenbeige">31%</span></td>
+        <td>28%</td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td><span class="greenbeige">35%</span></td>
+        <td>31%</td>
+    </tr>
+    <tr>
+        <td>Апгрейтинговое<br>оборудование I</td>
+        <td></td>
+        <td>Увеличена цена<br>Увеличен размер<br>Уменьшена надежность<br><span class="greenbeige">+15 мощн. захвата</span><br>Бонус к навыку: удален<br></td>
+        <td><span class="greenbeige">Стандартная цена<br>Стандартный размер<br>Стандартная надежность</span><br>Бонуса к мощн. захвата: нет<br><span class="greenbeige">Навык маневренности: +1</span></td>
+    </tr>
+    <tr>
+        <td>Апгрейтинговое<br>оборудование II</td>
+        <td></td>
+        <td>Увеличена цена<br>Увеличен размер<br>Уменьшена надежность<br><span class="greenbeige">+19 мощн. захвата</span><br>+13 дальн. захвата<br>Бонус к навыку: удален</td>
+        <td><span class="greenbeige">Стандартная цена<br>Стандартный размер<br>Стандартная надежность</span><br>Бонуса к мощн. захвата: нет<br><span class="greenbeige">+15 дальн. захвата<br>Навык маневренности: +1</span></td>
+    </tr>
+    <tr>
+        <td>Апгрейтинговое<br>оборудование III</td>
+        <td></td>
+        <td>Увеличена цена<br>Увеличен размер<br>Уменьшена надежность<br><span class="greenbeige">+25 мощн. захвата</span><br>+15 дальн. захвата<br>Бонус к навыку: удален</td>
+        <td><span class="greenbeige">Стандартная цена<br>Стандартный размер<br>Стандартная надежность</span><br>Бонуса к мощн. захвата: нет<br><span class="greenbeige">+20 дальн. захвата<br>Навык маневренности: +1</span></td>
+    </tr>
+    <tr>
+        <td>Биогенный дроид I</td>
+        <td></td>
+        <td>Увеличена цена<br><span class="greenbeige">Увеличена надежность<br>+200 дальн. радара</span><br>+1% мощн. cканера<br>Навык техники: -2</td>
+        <td><span class="greenbeige">Стандартная цена</span><br>Стандартная надежность<br>+100 дальн. радара<br><span class="greenbeige">+3% мощн. cканера<br>Навык техники: -1</span></td>
+    </tr>
+    <tr>
+        <td>Биогенный дроид II</td>
+        <td></td>
+        <td>Увеличена цена<br>Уменьшена надежность<br><span class="greenbeige">+250 дальн. радара</span><br>+2% мощн. cканера<br>Навык техники: -2</td>
+        <td><span class="greenbeige">Стандартная цена<br>Стандартная надежность</span><br>+200 дальн. радара<br><span class="greenbeige">+6% мощн. cканера<br>Навык техники: -1</span></td>
+    </tr>
+    <tr>
+        <td>Биогенный дроид III</td>
+        <td></td>
+        <td>Увеличена цена<br>Уменьшена надежность<br>+300 дальн. радара<br>+3% мощн. cканера<br>Навык техники: -3</td>
+        <td><span class="greenbeige">Стандартная цена<br>Стандартная надежность</span><br>+300 дальн. радара<br><span class="greenbeige">+9% мощн. cканера<br>Навык техники: -1</span></td>
+    </tr>
+    <tr>
+        <td>Гибридный дроид<br>конф. 1</td>
+        <td></td>
+        <td><span class="greenbeige">Генератор поля: +1%</span><br> Убран бонус к броне<br>Эффект. дроида: +4<br>Дальн. прыжка: +2<br>Скорость: +20<br>+1 ур. энерг. оружия<br>+2 ур. оскол. оружия<br>+2 ур. ракетн. оружия<br>+5 дальн. выстрела</td>
+        <td>Генератор поля: бонуса нет<br><span class="greenbeige">+2 к броне<br>Эффект. дроида: +8<br>Дальн. прыжка: +3<br>Скорость: +50<br>+3 ур. энерг. оружия<br>+3 ур. оскол. оружия<br>+12 ур. ракетн. оружия<br>+20 дальн. выстрела</span></td>
+    </tr>
+    <tr>
+        <td>Гибридный дроид<br>конф. 2</td>
+        <td></td>
+        <td><span class="greenbeige">Генератор поля: +2%</span><br> Убран бонус к броне<br>Эффект. дроида: +4<br>+2 ур. энерг. оружия<br>+2 ур. оскол. оружия<br>+2 ур. ракетн. оружия<br>+10 дальн. выстрела</td>
+        <td>Генератор поля: бонуса нет<br><span class="greenbeige">+3 к броне<br>Эффект. дроида: +12<br>+4 ур. энерг. оружия<br>+4 ур. оскол. оружия<br>+16 ур. ракетн. оружия<br>+30 дальн. выстрела</span></td>
+    </tr>
+    <tr>
+        <td>Гибридный дроид<br>конф. 3</td>
+        <td></td>
+        <td>Дальн. прыжка: +3<br>Скорость: +30<br>+2 ур. энерг. оружия<br>+2 ур. оскол. оружия<br>+2 ур. ракетн. оружия<br>+10 дальн. выстрела</td>
+        <td><span class="greenbeige">Дальн. прыжка: +4<br>Скорость: +75<br>+4 ур. энерг. оружия<br>+4 ур. оскол. оружия<br>+16 ур. ракетн. оружия<br>+30 дальн. выстрела</span></td>
+    </tr>
+    <tr>
+        <td>Гибридный дроид<br>конф. 4</td>
+        <td></td>
+        <td><span class="greenbeige">Генератор поля: +2%</span><br> Убран бонус к броне<br>Эффект. дроида: +4<br>Дальн. прыжка: +3<br>Скорость: +30</td>
+        <td>Генератор поля: бонуса нет<br><span class="greenbeige">+3 к броне<br>Эффект. дроида: +12<br>Дальн. прыжка: +4<br>Скорость: +75</span></td>
+    </tr>
+    <tr>
+        <td>Гибридный дроид<br>конф. 5</td>
+        <td></td>
+        <td>+3 ур. энерг. оружия<br>+5 ур. оскол. оружия<br>+5 ур. ракетн. оружия<br>+20 дальн. выстрела</td>
+        <td><span class="greenbeige">+5 ур. энерг. оружия</span><br>+5 ур. оскол. оружия<br><span class="greenbeige">+20 ур. ракетн. оружия<br>+40 дальн. выстрела</span></td>
+    </tr>
+    <tr>
+        <td>Гибридный дроид<br>конф. 6</td>
+        <td></td>
+        <td><span class="greenbeige">Генератор поля: +3%</span><br> Убран бонус к броне<br>Эффект. дроида: +12</td>
+        <td>Генератор поля: бонуса нет<br><span class="greenbeige">+4 к броне<br>Эффект. дроида: +16</span></td>
+    </tr>
+    <tr>
+        <td>Гибридный дроид<br>конф. 7</td>
+        <td></td>
+        <td>Скорость: +75<br>Дальн. прыжка: +5</td>
+        <td><span class="greenbeige">Скорость: +100</span><br>Дальн. прыжка: +5</td>
+    </tr>
+    <tr>
+        <td>Миоплазменное<br>оборудование I</td>
+        <td></td>
+        <td>Цена увеличена</td>
+        <td><span class="greenbeige">Стандартная цена</span></td>
+    </tr>
+    <tr>
+        <td>Миоплазменное<br>оборудование II</td>
+        <td></td>
+        <td>Цена увеличена<br><span class="greenbeige">+4 ур. энерг. оружия<br>+6 ур. оскол. оружия</span></td>
+        <td><span class="greenbeige">Стандартная цена</span><br>+3 ур. энерг. оружия<br>+4 ур. оскол. оружия</td>
+    </tr>
+    <tr>
+        <td>Миоплазменное<br>оборудование III</td>
+        <td></td>
+        <td>Цена увеличена<br><span class="greenbeige">+6 ур. энерг. оружия<br>+8 ур. оскол. оружия</span></td>
+        <td><span class="greenbeige">Стандартная цена</span><br>+5 ур. энерг. оружия<br>+6 ур. оскол. оружия</td>
+    </tr>
+	<tr>
+        <td>Нанобролитовое<br>оборудование I</td>
+        <td></td>
+        <td>Увеличена цена<br>Дальность захвата: -15</td>
+        <td><span class="greenbeige">Стандартная цена<br>Дальность захвата: -10</span></td>
+    </tr>
+    <tr>
+        <td>Нанобролитовое<br>оборудование II</td>
+        <td></td>
+        <td>Увеличена цена</td>
+        <td><span class="greenbeige">Стандартная цена</span></td>
+    </tr>
+    <tr>
+        <td>Нанобролитовое<br>оборудование III</td>
+        <td></td>
+        <td>Увеличена цена<br>+5 ур. энерг. оружия</td>
+        <td><span class="greenbeige">Стандартная цена<br>+6 ур. энерг. оружия</span></td>
+    </tr>
+    <tr>
+        <td>Пигамарное<br>оборудование I</td>
+        <td></td>
+        <td>Цена увеличена<br>-100 дальн. радара<br><span class="greenbeige">+6 ур. ракетн. оружия</span></td>
+        <td><span class="greenbeige">Стандартная цена<br>-50 дальн. радара</span><br>+4 ур. ракетн. оружия</td>
+    </tr>
+    <tr>
+        <td>Пигамарное<br>оборудование II</td>
+        <td></td>
+        <td>Цена увеличена<br>-150 дальн. радара<br><span class="greenbeige">+10 ур. ракетн. оружия</span></td>
+        <td><span class="greenbeige">Стандартная цена<br>-100 дальн. радара</span><br>+6 ур. ракетн. оружия</td>
+    </tr>
+    <tr>
+        <td>Пигамарное<br>оборудование III</td>
+        <td></td>
+        <td>Цена увеличена<br><span class="greenbeige">-200 дальн. радара<br>+14 ур. ракетн. оружия</span></td>
+        <td><span class="greenbeige">Стандартная цена</span><br>-250 дальн. радара<br>+8 ур. ракетн. оружия</td>
+    </tr>
+    <tr>
+        <td>Трансцендентальный<br>двигатель I</td>
+        <td></td>
+        <td><span class="greenbeige">Масса корабля: +6%</span></td>
+        <td>Масса корабля: +10%</td>
+    </tr>
+    <tr>
+        <td>Трансцендентальный<br>двигатель II</td>
+        <td></td>
+        <td><span class="greenbeige">Масса корабля: +9%</span></td>
+        <td>Масса корабля: +20%</td>
+    </tr>
+    <tr>
+        <td>Трансцендентальный<br>двигатель III</td>
+        <td></td>
+        <td><span class="greenbeige">Масса корабля: +12%</span></td>
+        <td>Масса корабля: +30%</td>
+    </tr>
+    <tr>
+        <td>Ультрасплавное<br>оборудование I</td>
+        <td></td>
+        <td>Увеличена цена<br>Увеличен размер<br>Эффект. дроида: +5<br>-20 cкорость</td>
+        <td><span class="greenbeige">Стандартная цена<br>Обычный размер<br>Эффект. дроида: +7<br>-10 cкорость</span></td>
+    </tr>
+    <tr>
+        <td>Ультрасплавное<br>оборудование II</td>
+        <td></td>
+        <td>Увеличена цена<br>Увеличен размер<br>Эффект. дроида: +10<br>-40 cкорость</td>
+        <td><span class="greenbeige">Стандартная цена<br>Обычный размер<br>Эффект. дроида: +11<br>-15 cкорость</span></td>
+    </tr>
+    <tr>
+        <td>Ультрасплавное<br>оборудование III</td>
+        <td></td>
+        <td>Увеличена цена<br>Увеличен размер<br>-60 cкорость</td>
+        <td><span class="greenbeige">Стандартная цена<br>Обычный размер<br>-20 cкорость</span></td>
+    </tr>
+    </table>
+	</div>
+	
+	<div id="evobalanceweapons" class="tab tab-content">
+    <table class="micromodule" cellspacing=0 cellpadding=0>
+    <tr>
+        <th><span class="nametop">Оружие</span></th>
+        <th><span class="nametop">Тип бонуса</span></th>
+        <th><span class="nametop">Мод<br>EvoBalance</span></th>
+        <th><span class="nametop">Без модов</span></th>
+    </tr>
+    <tr>
+        <td rowspan=9>Лезка</td>
+        <td>Урон</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>8-24</td>
+        <td>8-24</td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>9-26</td>
+        <td>9-26</td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>9-28</td>
+        <td>9-28</td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td><span class="greenbeige">10-30</span></td>
+        <td>10-29</td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td><span class="greenbeige">11-32</span></td>
+        <td>10-30</td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td><span class="greenbeige">11-34</span></td>
+        <td>10-31</td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td><span class="greenbeige">13-38</span></td>
+        <td>12-36</td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td><span class="greenbeige">17-50</span></td>
+        <td>16-48</td>
+    </tr>
+    <tr>
+        <td colspan=4 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=10>Лирекрон</td>
+        <td>Радиус</td>
+        <td><span class="greenbeige">800</span></td>
+        <td>600</td>
+    </tr>
+    <tr>
+        <td>Урон</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td><span class="greenbeige">5x(6-8)</span></td>
+        <td>5x(6-8)</td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td><span class="greenbeige">5x(7-9)</span></td>
+        <td>5x(6-8)</td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td><span class="greenbeige">5x(8-10)</span></td>
+        <td>5x(7-9)</td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td><span class="greenbeige">5x(9-12)</span></td>
+        <td>5x(7-10)</td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td><span class="greenbeige">5x(10-13)</span></td>
+        <td>5x(8-10)</td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td><span class="greenbeige">5x(10-14)</span></td>
+        <td>5x(9-12)</td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td><span class="greenbeige">5x(11-15)</span></td>
+        <td>5x(10-13)</td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td><span class="greenbeige">5x(12-16)</span></td>
+        <td>5x(11-14)</td>
+    </tr>
+    <tr>
+        <td colspan=4 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=9>Пром.<br>лазер</td>
+        <td>Урон</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>10-15</td>
+        <td>10-15</td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td><span class="greenbeige">11-17</span></td>
+        <td>11-16</td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td><span class="greenbeige">13-20</span></td>
+        <td>12-18</td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td><span class="greenbeige">14-22</span></td>
+        <td>13-20</td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td><span class="greenbeige">16-24</span></td>
+        <td>14-21</td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td><span class="greenbeige">19-28</span></td>
+        <td>16-24</td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td><span class="greenbeige">22-33</span></td>
+        <td>19-28</td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td><span class="greenbeige">25-38</span></td>
+        <td>23-34</td>
+    </tr>
+    <tr>
+        <td colspan=4 style="padding:2px;"></td>
+    </tr>
+    <tr>
+        <td rowspan=9>Третон</td>
+        <td>Урон</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>[A]</td>
+        <td>5-10</td>
+        <td>5-10</td>
+    </tr>
+    <tr>
+        <td>[B]</td>
+        <td>6-11</td>
+        <td>6-11</td>
+    </tr>
+    <tr>
+        <td>[C]</td>
+        <td>6-12</td>
+        <td>6-12</td>
+    </tr>
+    <tr>
+        <td>[D]</td>
+        <td><span class="greenbeige">6-13</span></td>
+        <td>6-12</td>
+    </tr>
+    <tr>
+        <td>[E]</td>
+        <td><span class="greenbeige">7-14</span></td>
+        <td>6-12</td>
+    </tr>
+    <tr>
+        <td>[F]</td>
+        <td><span class="greenbeige">8-15</span></td>
+        <td>6-13</td>
+    </tr>
+    <tr>
+        <td>[G]</td>
+        <td><span class="greenbeige">8-17</span></td>
+        <td>7-14</td>
+    </tr>
+    <tr>
+        <td>[H]</td>
+        <td><span class="greenbeige">10-20</span></td>
+        <td>8-15</td>
+    </tr>
+	</table>
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evocomfycamo class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">EvoComfyCamo</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evocomfycamo" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет возможность нормального распознавания закамуфлированного игрока для всех коалиционных кораблей в игре.<br>
+По достижении военного звания "Истребитель", игрок получает от военных опознавательную электронную подпись, которую может передавать другим кораблям, чтобы те навсегда перестали видеть в нём доминатора. При этом все военные, после получения подписи, перестают видеть в закамуфлированном игроке доминатора автоматически, а вот рейнджерам и гражданским придётся передавать её в индивидуальном порядке.<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_evocomfycamo1.jpg">
+		<img src="img/universe_evocomfycamo2.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evofairtrade class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">EvoFairTrade</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evofairtrade" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Накопление товаров на складах станций и разовое извлечение сверхприбыли от их продажи станет невозможным.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evofemrangers class="tooltip-right" data-tooltip="Авторы:&nbsp;Klaxons,&nbsp;Elemental&nbsp;Games">EvoFemRangers</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evofemrangers" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Новые портреты для спецагенток (анимированы):<br>
+<div align="left">
+<img class="portrait" src="img/p/universe_evofemrangers_malocfem1.jpg">
+<img class="portrait" src="img/p/universe_evofemrangers_malocfem2.jpg">
+<img class="portrait" src="img/p/universe_evofemrangers_malocfem3.jpg">
+<img class="portrait" src="img/p/universe_evofemrangers_peoplefem1.jpg">
+<img class="portrait" src="img/p/universe_evofemrangers_peoplefem2.jpg">
+</div><br>
+<span class="title-blue">Ушастик</span>
+<table style="margin-top:18px; margin-bottom:14px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><img src="img/h/universe_evofemrangers_secretagent_p.png" width="96" height="96"><img src="img/h/universe_evofemrangers_secretagent.png" width="96" height="96"></td>
+<td width=20px></td>
+<td>Новый скин для корпуса.</td>
+</tr>
+</table>
+В связке с данным модом настоятельно рекомендуется подключить <a href=universe_expansion.htm#exppilotbridge hidefocus="true">ExpPilotBridge</a>. Это ощутимо повысит совместимость квеста спецагентов с прочими модами.<br><br>
+Корпуса малокских npc-спецагенток получают небольшую прибавку к навыку точности и урону оружия осколочного типа.<br>
+Помимо этого, корпуса "Ушастик" I-IV серии теперь будут продаваться на центре рейнджеров (вместо медицинского центра).<br><br>
+И меняются характеристики следующих корпусов:<br><br>
+<table class="balance" cellspacing=0 cellpadding=0>
+	<tr>
+		<th></th>
+		<th style="text-align:left"><span class="nametop">Корпус</span></th>
+		<th style="text-align:left"><span class="nametop">Мод EvoFemRangers</span></th>
+		<th style="text-align:left"><span class="nametop">Без модов</span></th>
+	</tr>	
+	<tr>
+		<td><div class=hull-pic><img src="img/h/universe_evofemrangers_secretagent.png"></div></td>
+		<td><span class="nameleft">Ушастик I:</span></td>
+		<td>+1 к обаянию<br>
+			<span class="greenbeige">+6 ур. ракетн. оружия</span></td>
+		<td><span class="greenbeige">+3 к обаянию</span><br>
+			+4 ур. ракетн. оружия</td>
+	</tr>
+	<tr>
+		<td><div class=hull-pic><img src="img/h/universe_evofemrangers_secretagent.png"></div></td>
+		<td><span class="nameleft">Ушастик II:</span></td>
+		<td>Воспр. к э/о/р урону: +5%<br>
+			+1 к обаянию<br></td>
+		<td><span class="greenbeige">Станд. воспр. э/о/р урону<br>
+			+3 к обаянию</span></td>
+	</tr>
+	<tr>
+		<td><div class=hull-pic><img src="img/h/universe_evofemrangers_secretagent.png"></div></td>
+		<td><span class="nameleft">Ушастик III:</span></td>
+		<td>Воспр. к э/о/р урону: +5%<br>
+			+2 к обаянию<br>
+			<span class="greenbeige">-2 слота артефакта</span><br>
+			+8 ур. ракетн. оружия</td>
+		<td><span class="greenbeige">Станд. воспр. э/о/р урону<br>
+			+3 к обаянию</span><br>
+			-3 слота артефакта<br>
+			<span class="greenbeige">+12 ур. ракетн. оружия</span></td>
+	</tr>
+	<tr>
+		<td><div class=hull-pic><img src="img/h/universe_evofemrangers_secretagent.png"></div></td>
+		<td><span class="nameleft">Ушастик IV:</span></td>
+		<td>+1 к обаянию<br>
+			+7 ур. ракетн. оружия<br></td>
+		<td><span class="greenbeige">+3 к обаянию<br>
+			+8 ур. ракетн. оружия</span></td>
+	</tr>
+	<tr>
+		<td><div class=hull-pic><img src="img/h/universe_evofemrangers_secretagent.png"></div></td>
+		<td><span class="nameleft">Ушастик V:</span></td>
+		<td>Переименован в "Чебурашка"<br>
+			<span class="greenbeige">1250 хп</span><br>
+			<span class="greenbeige">Воспр. к э/о/р урону: -6%</span><br>
+			<span class="greenbeige">+22 ур. ракетн. оружия</span></td>
+		<td><br>900 хп<br>
+			Станд. воспр. урону<br>
+			+20 ур. ракетн. оружия</td>
+	</tr>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evofreeinflation class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">EvoFreeInflation</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evofreeinflation" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Отвязывает галактическую инфляцию от среднего капитала всех рейнджеров, включая капитал игрока.<br><br>
+Это окажет непосредственное влияние на:<br><br>
+- Награды за задания<br>
+- Стоимость ошмётков и прочих квестовых предметов<br>
+- Цены различных услуг и улучшений<br>
+- Незначительные изменения цены товаров (хотя от среднего капитала они не зависят), а также расширение периода их инфляционного роста с 3326-го до 4000 года (однако, к общей инфляции они, по-прежнему, не привязаны).<br><br>
+Цены на оборудование в магазинах затронуты не будут, т.к. они никогда не были привязаны к общей инфляции и зависят исключительно от тех. уровня и качества самого предмета.<br><br>
+Иными словами:<br><br>
+В стандартной игре, пока игрок (и другие рейнджеры) не набирали деньги, то ни цены, ни награды из списка не начинали дорожать.<br>
+С модом - инфляция будет идти со временем, независимо от капитала игрока и npc-рейнджеров.<br><br>
+<table style="margin-top:7px; margin-bottom:2px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=20px></td>
+<td>Рекомендуется подключать до начала новой партии игры.</td>
+</tr>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evogkvan class="tooltip-right" data-tooltip="Авторы:&nbsp;Mik,&nbsp;Владислав&nbsp;Зверинцев">EvoGkvan</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evogkvan" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+<div class="title-padding"><table width="442" border="0" cellspacing="0" cellpadding="0" height="18" background="img/title.gif">
+<tr><td class="title-blue">&nbsp;&nbsp; Гкван</td></tr></table>
+</div>
+<table style="margin-top:14px; margin-bottom:4px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/universe_evogkvan.webm" type="video/webm"/>
+</video>
+</td>
+<td width=12px></td>
+<td>Продается с 4-го ГТУ на планетах расы-производителя.<br>
+Встречается производства: <div class=emblem-text><img src="img/emb/maloc.png"><img src="img/emb/peleng.png"><img src="img/emb/people.png"><img src="img/emb/fei.png"><img src="img/emb/gaal.png"><img src="img/emb/pirateclan.png"></div><br>
+Скорость двигателя: <span class="greenbeige">+200 ед.</span><br>
+Бонус работает только для пилотов расы <div class=emblem-text><img src="img/emb/maloc.png"></div>
+</td>
+</tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evojamming class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">EvoJamming</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evojamming" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Скрывает миникарту при отсутствии у игрока радара, либо при наложении на его корабль эффекта ЭМ-помех.<br>
+<br>
+<div align="center">
+<img src="img/universe_evojamming.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evomabokit class="tooltip-right" data-tooltip="Авторы:&nbsp;Mik,&nbsp;Обер">EvoMabokit</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evomabokit" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+<div class="title-padding"><table width="442" border="0" cellspacing="0" cellpadding="0" height="18" background="img/title.gif">
+<tr><td class="title-blue">&nbsp;&nbsp; Мабокит</td></tr></table>
+</div>
+<table style="margin-top:4px; margin-bottom:0px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/universe_evomabokit.webm" type="video/webm"/>
+</video>
+</td>
+<td width=12px></td>
+<td>Новое ракетное оружие. Стреляет магнитными самонаводящимися сферами (2 сферы в каждом залпе).<br>
+Шанс сбить сферу: 70%. Снаряды сталкиваются с контейнерами: да.<br>
+Продается в любых магазинах с 1-го ГТУ.<br>
+Встречается производства: <div class=emblem-text><img src="img/emb/maloc.png"><img src="img/emb/peleng.png"><img src="img/emb/people.png"><img src="img/emb/fei.png"><img src="img/emb/gaal.png"><img src="img/emb/pirateclan.png"></div><br>
+<small>В гипере:</small> ракетомет.<br><br>
+</td>
+</tr>
+</table>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td></td>
+		<td><span class="nametop">A</span></td>
+		<td><span class="nametop">B</span></td>
+		<td><span class="nametop">C</span></td>
+		<td><span class="nametop">D</span></td>
+		<td><span class="nametop">E</span></td>
+		<td><span class="nametop">F</span></td>
+		<td><span class="nametop">G</span></td>
+		<td><span class="nametop">H</span></td>	
+		<td><span class="nametop">Сплэш</span></td>
+		<td><span class="nametop">Очередн.<br>выстрела</span></td>
+		<td><span class="nametop">% cохр.<br>минер.</span></td>	
+	</tr>	
+	<tr>
+		<td>Урон</td>
+		<td>2x(8-10)</td>
+		<td>2x(9-12)</td>
+		<td>2x(10-13)</td>
+		<td>2x(12-14)</td>
+		<td>2x(13-16)</td>
+		<td>2x(14-18)</td>
+		<td>2x(15-19)</td>
+		<td>2x(16-20)</td>		
+		<td rowspan="3">100</td>
+		<td rowspan="3">20</td>
+		<td rowspan="3">50%</td>
+	</tr>
+	<tr>
+		<td>Радиус</td>
+		<td colspan="8">800</td>
+	</tr>
+	<tr>
+		<td>Боезапас</td>
+		<td>30</td>
+		<td>35</td>
+		<td>40</td>
+		<td>45</td>
+		<td>50</td>
+		<td>55</td>
+		<td>60</td>
+		<td>65</td>
+	</tr>
+</table>
+</div><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evomc class="tooltip-right" data-tooltip="Авторы:&nbsp;Klaxons,&nbsp;Mik,&nbsp;Huk">EvoMC</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evomc" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Новые возможности на медицинских центрах:<br><br>
+<img src="img/universe_evomc_urinetincture.png" width="13" height="20" style="margin-right:9px; vertical-align: middle;"><span class="title-blue" style="vertical-align: middle;">Настойка урины</span><br><br>
+Имеет шанс избавить игрока от болезни (a в некоторых случаях и продлить болезнь). Помимо этого, может быть установлена в слот артефактов (эффектов не дает) или заряжена в <a href=universe_expansion.htm#expphysgun hidefocus="true">физган</a> (при применении по цели-npc реакция будет <span class="debuff">соответствующей</span>).<br><br>
+<img src="img/universe_evomc_vaccination.png" width="20" height="20" style="margin-right:7px; vertical-align: middle;"><span class="title-blue" style="vertical-align: middle;">Прививка</span><br><br>
+Обеспечивает полный иммунитет к выбранной болезни в течении некоторого времени (привиться от вихревой контузии, лучевой болезни, мышечного растяжения, наркозависимости, нового молизона, ослепления и уже наступившей болезни нельзя).<br><br>
+<img src="img/drugs1.jpg" width="20" height="14" style="margin-right:7px; vertical-align: middle;"><span class="title-blue" style="vertical-align: middle;">Покупка медикаментов</span><br><br>
+Теперь возможно купить стимуляторы/штаммы вируса/гормоны, облачённые в <span class="greenbeige">капсулу или баночку, и активировать их в любой момент игры</span> (продаются в малом количестве, лимит на покупку сбрасывается каждый год).<br>
+Каждые 30 ходов доступные для покупки медикаменты меняются на случайные.<br><br>
+<div align="left">
+<img src="img/universe_evomc.jpg" style="margin-left:-9px;" width="436" height="337">
+</div><br>
+<img src="img/drugs1.jpg" width="20" height="14" style="margin-right:7px; vertical-align: middle;"><span class="title-blue" style="vertical-align: middle;">Штамм вируса/гормона</span><br><br>
+Заражает игрока болезнью, имеющей положительные побочные эффекты.<br><br>
+Новые стимуляторы:<br><br>
+<img src="img/drugs.jpg" width="16" height="16" align="absbottom" style="margin-right:7px;"><span class="title-blue">Ностальгетик</span><br><br>
+Представляет собой небольшую фиолетовую сферу, принимаемую перорально. По мере крайне неспешного растворения сферы в желудочных соках, употребивший стимулятор испытывает частые приступы ностальгии, в ходе которых на время утрачивает связь с реальностью. Положительным же побочным эффектом является распространение ностальгических приступов на всех, кто тем или иным образом контактирует с таким гуманоидом. Так, например, грабитель, решивший покуситься на собственность "ностальгирующего", тут же начнёт вспоминать старые добрые деньки, и на время <span class="greenbeige">позабудет о желании ограбить потенциальную жертву</span>. Вызывает привыкание.<br><br>
+Доступен для установки только на коалиционных МЦ.<br><br>
+<span class="debuff">-1</span> навык точности<br>
+<span class="debuff">-1</span> навык маневренности<br>
+<span class="debuff">-1</span> навык торговли<br>
+<span class="debuff">-3</span> навык лидерства<br><br>
+<img src="img/drugs.jpg" width="16" height="16" align="absbottom" style="margin-right:7px;"><span class="title-blue">Чёрная кровь</span><br><br>
+Нелегальный пеленгский стимулятор, изменяющий состав крови пилота и вызывающий сильнейшее привыкание.<br>
+Употребляющий его гуманоид меняется в лице, буквально становясь более чёрным внешне, а также более мрачным и агрессивным, по мнению окружающих.<br>
+Едва ли кто-то захочет иметь дела с таким индивидом, но и откровенно переходить ему дорогу отважатся немногие.<br>
+Все торговцы, перевозчики и дипломаты будут <span class="greenbeige">куда охотнее расставаться со своими сбережениями или грузом</span>, едва завидев на мониторе вашу устрашающую физиономию.<br><br>
+Доступен для установки только на МЦ в пиратских системах (это ограничение снимается, если подключён мод <a href=universe_tweaks.htm#blockpirates hidefocus="true">BlockPirates</a>).<br><br>
+<span class="debuff">-10</span> навык торговли<br>
+<span class="debuff">-10</span> навык обаяния<br><br>
+<img src="img/disease.jpg" width="16" height="16" align="absbottom" style="margin-right:7px;"><b class="beige">Фанат народной медицины</b><br><br>
+Временный дебафф при употреблении настойки урины:<br><br>
+<span class="debuff">-3</span> навык обаяния<br>
+<span class="debuff">-3</span> навык лидерства<br>
+<span class="debuff">-2</span> <a href=universe_expansion.htm#expimplants hidefocus="true">выносливости</a><br>
+<br>
+<img src="img/universe_evomc_vaccination.png" width="20" height="20" style="margin-right:7px; vertical-align: middle;"><span class="title-blue" style="vertical-align: middle;">Удобный список болезней и стимуляторов</span><br><br>
+<div align="left">
+<img src="img/universe_evomc_notice.jpg" style="width: 100%; max-width: 841px; margin-left:-2px;"><br>
+</div><br>
+Теперь (если подключён мод <a href=universe_expansion.htm#exppilotbridge hidefocus="true">ExpPilotBridge</a>) на мостике в разделе настроек можно включить постоянное отображение на панели уведомлений списка действующих болезней и стимуляторов (а если экипирован артефакт "Биомир", в уведомлениях также будут отображаться сроки завершения болезней и стимуляторов).<br><br>
+Прочие особенности:
+<p class=sheet-spacing>- Переделана система излечения болезней</p>
+<p class=sheet-spacing>- Переделана система выбора доступных для установки стимуляторов</p>
+<p class=sheet-spacing>- На лимит установки стимуляторов теперь также влияет текущий иммунитет и раса игрока</p>
+<p class=sheet-spacing>- Стимулятор "Одноглазый Хамас" теперь доступен для установки только на МЦ в пиратских системах (это ограничение снимается, если подключён мод <a href=universe_tweaks.htm#blockpirates hidefocus="true">BlockPirates</a>)</p>
+<p class=sheet-spacing>- Добавлена возможность удаления стимуляторов из организма</p>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evomm class="tooltip-right" data-tooltip="Авторы:&nbsp;Mik,&nbsp;Ostap_Blender,&nbsp;blacksun,&nbsp;Klaxons">EvoMM</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evomm" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+<div style="margin-bottom:8px;">
+<img src="img/mm/mm_blue.png" width="28" height="28" style="margin-right:5px;"><img src="img/mm/mm_yellow.png" width="28" height="28" style="margin-right:5px;"><img src="img/mm/mm_red.png" width="28" height="28"></div>
+Добавляет 40 новых <a href=mmtables.htm#evomm target="_blank" hidefocus="true">микромодулей</a>.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evommunique class="tooltip-right" data-tooltip="Автор:&nbsp;Mik">EvoMMUnique</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evommunique" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+<div style="margin-bottom:8px;">
+<img src="img/mm/mm_green.png" width="28" height="28"></div>
+Выдача уникальных <a href=mmtables.htm#evommunique target="_blank" hidefocus="true">микромодулей</a> на всех типах баз при выполнении определенных условий.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evomusic class="tooltip-right" data-tooltip="Авторы:&nbsp;PlanB,&nbsp;theo,&nbsp;Gregory&nbsp;Semenov,&nbsp;NiKiNiT,&nbsp;Neon&nbsp;Fever">EvoMusic</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evomusic" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет новые <a class=external href="https://youtu.be/YgPtM2LmBw0" target="_blank" hidefocus="true">музыкальные треки</a>, как фанатские, так и оригинальные авторские, не вошедшие в релизную версию игры по различным причинам.<br>
+И возвращает в титры горячо любимую многими фанатами песню "Мы улетим" из оригинала "Космические рейнджеры 2: Доминаторы" (песня из титров, добавленная в "HD Революции", не была убрана полностью, однако теперь имеет очень низкий приоритет в списке воспроизведения).<br>
+<table style="margin-top:10px; margin-bottom:12px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=22px></td>
+<td>Внимание! Трек "Neon Fever - I Am Waiting for You Last Summer" может быть <span class="beige">с авторским правом</span>.<br>
+Будьте осмотрительны, включая его на стримах или размещая в видеороликах.</td>
+</tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evonewbeginnings class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">EvoNewBeginnings</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evonewbeginnings" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+<span class="beige">10 новых сценариев для старта игры</span> (6 уникальных, 4 стандартных роли переработаны, роль "корсар" удалена).<br><br>
+<div align="left">
+<img src="img/universe_evonewbeginnings.jpg" style="width: 100%; max-width: 506px; margin-left:-2px;"><br>
+</div><br>
+Теперь можно начать не просто "рядовым рейнджером", а, например, дипломатом (с уже открытым депозитом), контрабандистом (сразу имеющим доступ на Черный рынок).<br><br>
+Стартовый корпус также отличается: ученый начинает на корпусе "Таухито", военный - на корпусе военного.<br><br>
+Предыстория персонажа, стартовая локация, отношения с другими расами и содержимое инвентаря также зависят от выбранного "происхождения".<br>
+<table style="margin-top:14px; margin-bottom:14px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=20px></td>
+<td>Выбор стартовой роли со званием в пиратском клане (например, "юнга", "салага", "рейдер") <span class="debuff">блокирует</span> возможность получить <a href=universe_expansion.htm#expacryn hidefocus="true">трионное оборудование</a> и бесплатный корпус (который выдается при первом вступлении в пиратский клан).</td>
+</tr>
+</table>
+
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<th><span class="nametop">Роль</span></th>
+		<th><span class="nametop">Корпус</span></th>
+		<th><span class="nametop">Стартовая<br>локация</span></th>
+		<th><span class="nametop">Стартовое<br>звание</span></th>
+		<th style="text-align:left"><span class="nametop">Стартовый<br>инвентарь</span></th>
+	</tr>	
+	<tr>
+		<td>Военный</td>
+		<td><img src="img/h/fei_warrior.png" class="s69p"></td>
+		<td>Военная<br>база</td>
+		<td>Пилот</td>
+		<td style="text-align:left; padding:4px 8px">
+		<div style="display:flex; align-items:center; gap:22px; margin-left:6px;"><img src="img/usl/rvk.png" width="26" height="29"><span>Именная форма<br><small>(коллекционный предмет, можно продать)</small></span></div>
+		<div style="display:flex; align-items:center; gap:16px; margin-top:8px;"><img src="img/medal_10.png" class="u38p">Несколько медалей</div>
+		<div style="display:flex; align-items:center; gap:19px; margin-top:8px;"><img src="img/disk.png" width="35" height="36"><span class="nametop">Программа "Интерком" (3 шт.)<br>Программа "Аварийный сигнал" (3 шт.)</span></div>
+		</td>
+	</tr>
+	<tr>
+		<td>Дипломат</td>
+		<td><img src="img/h/maloc_diplomat.png" class="s69p"></td>
+		<td>Родная<br>планета</td>
+		<td>Новичок</td>	
+		<td style="text-align:left; padding:4px 8px">
+		<div style="display:flex; align-items:center; gap:16px"><img src="img/usl/USL55.png" class="u38p"><span>Аннигилятор материи*<br><small>(коллекционный предмет, можно продать)<br><br>*Кейс, письмо и документы можно уничтожить,<br>поместив их в аннигилятор.</small></span></div>
+		<div style="display:flex; align-items:center; gap:16px; margin-top:8px;"><img src="img/usl/scr_rnd_item_04.png" class="u38p"><span>Кейс с документами<br><small>(коллекционный предмет, можно продать)</small></span></div>
+		<div style="display:flex; align-items:center; gap:16px; margin-top:8px;"><img src="img/usl/scr_rnd_item_02.png" class="u38p"><span>Срочное письмо<br><small>(коллекционный предмет, можно продать)</small></span></div>
+		<div style="display:flex; align-items:center; gap:16px; margin-top:8px;"><img src="img/usl/USLPTQ68.png" class="u38p"><span>Секретные документы<br><small>(коллекционный предмет, можно продать)</small></span></div>
+		<div style="display:flex; align-items:center; gap:23px; margin-top:10px;"><img src="img/ship_info_2.png" width="31" height="30"><span class="nametop">Депозит (открыт в 3299 году)</span></div>
+		</td>		
+	</tr>
+	<tr>
+		<td><a href=universe_expansion.htm#exptraitors hidefocus="true">Изменник</a></td>
+		<td><img src="img/h/universe_exptraitors_hull.png" class="s69p"></td>
+		<td>Пиратская<br>база</td>
+		<td>Юнга</td>
+		<td style="text-align:left; padding:4px 8px">
+		<div style="display:flex; align-items:center; gap:22px; margin-top:3px; margin-left:0px;"><img src="img/universe_exptraitors_parrot.png" width="32" height="29"><span><a href=universe_expansion.htm#exptraitors hidefocus="true">Говорящий попугай</a><br></span></div>
+		<div style="display:flex; align-items:center; gap:16px; margin-top:9px;"><img src="img/medal_38.png" class="u38p">Отрицательная медаль</div>		
+		<div style="display:flex; align-items:center; gap:19px; margin-top:8px;"><img src="img/disk.png" width="35" height="36"><span class="nametop">Камуфляж блазероидов (1 шт.)<br>Камуфляж келлероидов (1 шт.)<br>Камуфляж терроноидов (1 шт.)</span></div>
+		</td>
+	</tr>
+	<tr>
+		<td><a href=universe_shusrangers.htm#shusmugglers hidefocus="true">Контрабандист</a></td>
+		<td><img src="img/h/universe_shusmugglers_peleng_hull.png" class="s69p"></td>
+		<td><a href=universe_expansion.htm#expblackmarket hidefocus="true">Черный<br>рынок</a></td>
+		<td>Салага</td>
+		<td style="text-align:left; padding:4px 8px">		
+		<div style="display:flex; align-items:center; gap:16px"><img src="img/universe_expblackmarket_symbol.png" class="u38p"><span class="nametop">Символ доверия<br> (пропуск на <a href=universe_expansion.htm#expblackmarket hidefocus="true">черный рынок</a>)</span></div>
+		<div style="display:flex; align-items:center; gap:24px; margin-left:9px; margin-top:10px;"><img src="img/goods_arms.png" width="22" height="30"><span>Товары</span></div>
+		<div style="display:flex; align-items:center; gap:27px; margin-left:6px; margin-top:8px;"><img src="img/usl/svarokok.png" width="21" height="31"><span>Сварококс<br><small>(коллекционный предмет, можно продать)</small></span></div>
+		<div style="display:flex; align-items:center; gap:21px; margin-left:1px; margin-top:9px;"><img src="img/usl/USLPTQ70.png" class="u32p"><span>Ящик с золотом<br><small>(коллекционный предмет, можно продать)</small></span></div>
+		<div style="display:flex; align-items:center; gap:23px; margin-top:10px;"><img src="img/ship_info_2.png" width="31" height="30"><span class="nametop">Кредит</span></div></td>
+	</tr>
+	<tr>
+		<td>Наемник</td>
+		<td><img src="img/h/universe_shumercs_atlantpeleng.png" class="s69p"></td>
+		<td><a href=universe_shusrangers.htm#shumercs hidefocus="true">Центр<br>наемников</a></td>
+		<td>Кадет</td>
+		<td style="text-align:left; padding:4px 8px"><div style="display:flex; align-items:center; gap:17px; margin-left:-1px;"><img src="img/usl/USL56.png" class="u38p"><span>Детектор лжи<br><small>(коллекционный предмет, можно продать)</small></span></div></td>
+	</tr>
+	<tr>
+		<td>Пират</td>
+		<td><img src="img/h/maloc_pirate.png" class="s69p"></td>
+		<td>Пиратская<br>база</td>
+		<td>Юнга</td>
+		<td style="text-align:left; padding:4px 8px">
+		<div style="display:flex; align-items:center; gap:22px; margin-top:3px; margin-left:0px;"><img src="img/universe_exptraitors_parrot.png" width="32" height="29"><span><a href=universe_expansion.htm#exptraitors hidefocus="true">Говорящий попугай</a><br></span></div>
+		<div style="display:flex; align-items:center; gap:24px; margin-left:9px; margin-top:13px;"><img src="img/goods_arms.png" width="22" height="30"><span>Товары</span></div>
+		<div style="display:flex; align-items:center; gap:16px; margin-top:9px;"><img src="img/medal_39.png" class="u38p">Отрицательная медаль</div></td>
+	</tr>
+	<tr>
+		<td>Революционер</td>
+		<td><img src="img/h/gaal_pirateclan.png" class="s69p"></td>
+		<td>Пиратская<br>база</td>
+		<td>Рейдер</td>
+		<td style="text-align:left; padding:4px 8px">
+		<div style="display:flex; align-items:center; gap:19px; margin-top:8px; margin-left:3px;"><img src="img/artefacts/2ArtBomb.png" class="u32p"><span>Бомба для уничтожения научной базы.<br><br><small>Если выбрать <span class="beige">спонсирование</span> научной базы и<br>поместить данный предмет в <span class="beige">ее трюм</span>,<br>станция взорвется на следующий ход.<br><br>Для уничтожения любых иных целей - не действует.</small></span></div>
+		<div style="display:flex; align-items:center; gap:24px; margin-left:9px; margin-top:13px;"><img src="img/goods_arms.png" width="22" height="30"><span>Товары</span></div>
+		<div style="display:flex; align-items:center; gap:16px; margin-top:9px;"><img src="img/medal_30.png" class="u38p">Медаль</div></td>
+	</tr>
+	<tr>
+		<td>Рейнджер</td>
+		<td><img src="img/h/people_ranger.png" class="s69p"></td>
+		<td>Центр<br>рейнджеров</td>
+		<td>Новичок</td>
+		<td style="text-align:left; padding:4px 8px">
+		<div style="display:flex; align-items:center; gap:16px"><img src="img/usl/USLPTQ63.png" class="u38p"><span>Диск с игрой<br><small>(коллекционный предмет, можно продать)</small></span></div></td>	
+	</tr>
+	<tr>
+		<td>Торговец</td>
+		<td><img src="img/h/gaal_trader.png" class="s69p"></td>
+		<td>Бизнес-центр</td>
+		<td>Новичок</td>
+		<td style="text-align:left; padding:4px 8px">
+		<div style="display:flex; align-items:center; gap:27px"><img src="img/usl/pilot.png" width="27" height="32"><span>Сертификат<br><small>(коллекционный предмет, можно продать)</small></span></div>
+		<div style="display:flex; align-items:center; gap:19px; margin-left:-2px; margin-top:8px;"><img src="img/usl/USL19.png" class="u38p"><span>Упаковка сигарет<br><small>(коллекционный предмет, можно продать)</small></span></div>
+		<div style="display:flex; align-items:center; gap:24px; margin-left:9px; margin-top:13px;"><img src="img/goods_arms.png" width="22" height="30"><span>Товары</span></div>
+		<div style="display:flex; align-items:center; gap:23px; margin-top:10px;"><img src="img/ship_info_2.png" width="31" height="30"><span class="nametop"><a href=universe_expansion.htm#expbk hidefocus="true">Торговая лицензия</a></span></div>
+		</td>
+	</tr>
+	<tr>
+		<td>Ученый</td>
+		<td><a href=universe_shusrangers.htm#shumm hidefocus="true">Таухито</a><br><br><img src="img/h/universe_shumm_tauhito.png" class="s69p"></td>
+		<td>Научная база</td>
+		<td><a href=universe_expansion.htm#expscienceranks hidefocus="true">Магистр</a></td>
+		<td style="text-align:left; padding:4px 8px">
+		<div style="display:flex; align-items:center; gap:23px;"><img src="img/usl/elus.png" width="31" height="22"><span>Малый элуни<br><small>(коллекционный предмет, можно продать)</small></span></div>
+		</td>
+	</tr>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evonoinflation class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">EvoNoInflation</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evonoinflation" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Данный мод позволяет полностью отключить галактическую инфляцию и закрепить единое значение цен и наград за задания до самого конца игры.<br>
+Базовое значение цен и наград определяется в зависимости от настройки сложности разброса цен на старте игры, но кроме этого никаких последующих изменений по ходу игры с ними происходить не будет.<br><br>
+Это окажет непосредственное влияние на:<br><br>
+- Цены товаров в магазинах<br>
+- Награды за задания<br>
+- Стоимость ошмётков и прочих квестовых предметов (поскольку их цены расти больше не будут, слегка повышена их базовая стоимость, а также уменьшен средний размер)<br>
+- Цены различных услуг и улучшений<br><br>
+Цены на оборудование в магазинах затронуты не будут, т.к. они никогда не были привязаны к инфляции и зависят исключительно от тех. уровня и качества самого предмета.<br>
+<br>
+<table style="margin-top:7px; margin-bottom:2px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=20px></td>
+<td>Рекомендуется подключать до начала новой партии игры.</td>
+</tr>
+</table><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evooldbeacon class="tooltip-right" data-tooltip="Автор:&nbsp;Klaxons">EvoOldBeacon</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evooldbeacon" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+<table cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtTransmitter.png"></div></td>
+<td width=37px></td>
+<td>Возвращает оригинальную механику применения трансфакторных маяков из КР2 (при их частом применении будет возникать лучевая болезнь, снижающая получаемый опыт).<br>
+При этом упраздняются штрафы на число призываемых маяками доминаторов (добавленные в "Космические рейнджеры HD Революция" вместо "лучевой болезни").</td>
+</tr>
+</table>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evorepairbox class="tooltip-right" data-tooltip="Авторы:&nbsp;Mik,&nbsp;noname">EvoRepairBox</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evorepairbox" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Научная база предлагает в продаже наборы ремонта, при помощи которых можно мгновенно отремонтировать оборудование на определенную степень прочности, даже находясь в космосе.<br>
+Данные наборы продаются в малом количестве (лимит на покупку сбрасывается каждый год).<br>
+Число и виды ремонтных наборов, доступных в продаже, зависят от текущего военного звания.<br><br>
+Эффективность починки зависит от навыка техники:<br><br>
+<span class="title-blue">Юный техник</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/universe_evorepairbox_techjunior.png" width="38" height="35"></div></td>
+<td width=37px></td>
+<td>Ремонт: от 4 до 15%.</td>
+</tr>
+</table>
+<span class="title-blue">Умелый техник</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/universe_evorepairbox_techskilful.png" width="38" height="35"></div></td>
+<td width=37px></td>
+<td>Ремонт: от 7 до 25%.</td>
+</tr>
+</table>
+<span class="title-blue">Искусный техник</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/universe_evorepairbox_techmaster.png" width="38" height="35"></div></td>
+<td width=37px></td>
+<td>Ремонт: от 14 до 50%.</td>
+</tr>
+</table>
+<span class="title-blue">Прочность-забиратор</span>
+<table style="margin-top:9px; margin-bottom:13px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/universe_evorepairbox_techzabirator.png" width="38" height="35"></div></td>
+<td width=37px></td>
+<td>Может изъять ремонтопригодные детали из одного оборудования для починки одного единственного.<br>
+Оборудование, которое стало "донором" деталей, больше <span class="debuff">невозможно восстановить</span>; оно не может быть экипировано, и единственное, что с ним остается сделать - продать или выбросить.</td>
+</tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evosb class="tooltip-right" data-tooltip="Авторы:&nbsp;Mik,&nbsp;Huk,&nbsp;Klaxons,&nbsp;LEOPARD">EvoSB</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evosb" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+<div align="left">
+<img src="img/station_sb.png" width="204" height="186">
+</div><br>
+Расширяет возможности научных баз:<br><br>
+<div class="title-padding"><table width="442" border="0" cellspacing="0" cellpadding="0" height="18" background="img/title.gif">
+<tr><td class="title-blue">&nbsp;&nbsp; Извлечение микромодулей</td></tr></table>
+</div><br>
+<div style="margin-bottom:12px;">
+<img src="img/mm/mm_blue.png" width="28" height="28" style="margin-right:5px;"><img src="img/mm/mm_yellow.png" width="28" height="28" style="margin-right:5px;"><img src="img/mm/mm_red.png" width="28" height="28"></div>
+Теперь можно извлекать микромодули из оборудования и корпусов.<br>
+Однако, в процессе может быть уничтожено или оборудование или микромодуль (или и то и другое разом).<br>
+Иногда и оборудование и микромодуль могут уцелеть, но вероятность такого события крайне мала.<br><br>
+Шанс успешного извлечения рассчитывается один раз при генерации данной вещи в галактике. Также влияют уровень квалификации специалистов, выбранная научная база для проведения операции и, в меньшей степени, ГТУ.<br><br>
+В микромодулях из некоторых модов может быть прописан параметр, запрещающий их извлечение. Невозможно и извлечение из скриптовых предметов (таких как гибридный дроид), кроме случаев, когда они имеют особую пометку, разрешающую это.<br><br>
+<div class="title-padding"><table width="442" border="0" cellspacing="0" cellpadding="0" height="18" background="img/title.gif">
+<tr><td class="title-blue">&nbsp;&nbsp; Увеличенный лимит зондов</td></tr></table>
+</div><br>
+За полное исследование 10, 20, 30 и 40 незаселённых планет, игрок получит награду: увеличение лимита исследовательских зондов на 1 шт. (то есть всего лимит можно расширить на 4).<br><br>
+<div class="title-padding"><table width="442" border="0" cellspacing="0" cellpadding="0" height="18" background="img/title.gif">
+<tr><td class="title-blue">&nbsp;&nbsp; Новые зонды</td></tr></table>
+</div><br>
+На 7 и 8 ГТУ в продаже появляются 2 новых исследовательских зонда (по характеристикам лучше стандартных):<br><br>
+<b class="beige">Акваматор</b>
+<table style="margin-top:7px; margin-bottom:12px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/universe_evosb_aquamator.png" width="36" height="36"></div></td>
+<td width=38px></td>
+<td>Низкоорбитальный спутник класса A.<br>
+Совершает периодические погружения с целью тщательного изучения жидкой или газообразной среды планеты. Долговечность закономерно невысока.</td>
+</tr>
+</table>
+<b class="beige">Оптиралл</b>
+<table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/universe_evosb_optirall.png" width="37" height="37"></div></td>
+<td width=37px></td>
+<td>Военный спутник класса A.<br>
+Почти одинаково эффективен при разведке любых типов местности. Надёжность высокая.</td>
+</tr>
+</table>
+<div class="title-padding"><table width="442" border="0" cellspacing="0" cellpadding="0" height="18" background="img/title.gif">
+<tr><td class="title-blue">&nbsp;&nbsp; Улучшенная сдача дом. вещей</td></tr></table>
+</div><br>
+Теперь сдавать доминаторские ошмётки станет удобнее:<br><br>
+<div align="left">
+<img src="img/universe_evosb2.jpg" width="433" height="630">
+</div><br>
+Прочие изменения:<br><br>
+- На научной базе теперь можно улучшать через диалог оборудование напарников и транклюкаторов.<br>
+- При покупке зондов, шанс выпадения зонда самого последнего технологического уровня теперь растёт вместе с ГТУ.<br><br>
+Также, при подключении данного мода, для улучшения оборудования клисан (из мода <a href=universe_shusrangers.htm#shuklissan hidefocus="true">ShuKlissan</a>) теперь потребуются не только кредиты, но и протоплазма.
+<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_evosb1.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evotranc class="tooltip-right" data-tooltip="Авторы:&nbsp;Mik,&nbsp;Huk,&nbsp;Klaxons,&nbsp;LEOPARD">EvoTranc</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evotranc" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Существенно расширяет игровые возможности и удобство применения транклюкаторов.<br>
+Новые возможности доступны на Технологическом центре из мода <a href=universe_expansion.htm#exptc hidefocus="true">ExpTC</a>, а если он не подключен, то на военной базе:<br><br>
+<span class="title-blue">Улучшение характеристик/открытие слотов</span><br><br>
+Возможность <span class="greenbeige">увеличивать размер и технологический уровень транклюкатора</span> (не может быть улучшен выше текущего ГТУ), а также <span class="greenbeige">открывать по умолчанию закрытые слоты</span> форсажа, радара и сканера.<br>
+Слоты возможно открыть на транклюкаторах, улучшенных по меньшей мере, до 3-4 ТУ.<br><br>
+<span class="title-blue">Перекраска</span><br><br>
+Теперь транклюкатор можно перекрасить в один из 6 новых цветов (помимо стандартного):<br><br>
+<div align="left">
+<img src="img/universe_evotranc_tranclucatorred.png" width="50" height="78" style="margin-right:9px;">
+<img src="img/universe_evotranc_tranclucatoryellow.png" width="50" height="78" style="margin-right:9px;">
+<img src="img/universe_evotranc_tranclucatorgreen.png" width="50" height="78" style="margin-right:9px;">
+<img src="img/universe_evotranc_tranclucatorblue.png" width="50" height="78" style="margin-right:9px;">
+<img src="img/universe_evotranc_tranclucatorviolet.png" width="50" height="78" style="margin-right:9px;">
+<img src="img/universe_evotranc_tranclucatorwhite.png" width="50" height="78">
+</div><br>
+
+<span class="title-blue">Боевые модификации</span><br><br>
+Возможность устанавливать особые <span class="greenbeige">боевые модификации</span> (после установки их можно настраивать через диалог с транклюкатором). Значительно улучшат огневую мощь и защиту робота.<br><br>
+Список модификаций:<br><br>
+
+<b class="beige">Дефлектор "Мангуст"</b><br><br>
+<table style="margin-top:8px; margin-bottom:18px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/universe_evotranc_mangust.png" width="38" height="38"></div></td>
+<td width=44px></td>
+<td>Снижает весь получаемый роботом урон на 25%.<br>
+Может быть установлен на транклюкатор, улучшенный по меньшей мере, до 4-го ТУ.</td>
+</tr>
+</table>
+
+<b class="beige">Защитная система "Херувим"</b><br><br>
+<table style="margin-top:8px; margin-bottom:18px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/universe_evotranc_kherub.png" width="38" height="38"></div></td>
+<td width=44px></td>
+<td>Полностью защищает робота от урона на 1 ход, после чего требуется время на перезарядку.<br>
+Может быть установлена на транклюкатор, улучшенный по меньшей мере, до 6-го ТУ.</td>
+</tr>
+</table>
+
+<b class="beige">Орудие "Мусаси"</b><br><br>
+<table style="margin-top:8px; margin-bottom:14px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/universe_evotranc_musasi.png" width="40" height="40"></div></td>
+<td width=42px></td>
+<td>"6-е орудие" осколочного типа. Наносит ощутимый разовый урон, после чего потребуется время на перезарядку.<br>
+Может быть установлено на транклюкатор, улучшенный по меньшей мере, до 4-го ТУ.<br>
+Разрушает броню цели. Урон и дальнобойность орудия зависят от ТУ транклюкатора:<br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td></td>
+		<td><span class="nametop">A</span></td>
+		<td><span class="nametop">B</span></td>
+		<td><span class="nametop">C</span></td>
+		<td><span class="nametop">D</span></td>
+		<td><span class="nametop">E</span></td>
+		<td><span class="nametop">F</span></td>
+		<td><span class="nametop">G</span></td>
+		<td><span class="nametop">H</span></td>
+		<td><span class="nametop">Сплэш</span></td>
+	</tr>	
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Урон</span></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td>100</td>
+		<td>125</td>
+		<td>160</td>
+		<td>200</td>
+		<td>260</td>
+		<td rowspan="3">Нет</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Радиус</span></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td>200</td>
+		<td>240</td>
+		<td>280</td>
+		<td>350</td>
+		<td>450</td>
+	</tr>
+</table>
+</div><br>
+</td>
+</tr>
+</table>
+
+<b class="beige">Снайперский модуль "Джэбэ"</b><br><br>
+<table style="margin-top:8px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/universe_evotranc_djebe.png" width="40" height="40"></div></td>
+<td width=42px></td>
+<td>Усиливает урон от следующего выстрела из выбранного орудия в 2 раза (кроме орудия "Мусаси"), после чего модулю требуется время на перезарядку.<br>
+Может быть установлен на транклюкатор, улучшенный по меньшей мере, до 5-го ТУ.</td>
+</tr>
+</table>
+
+<b class="title-blue">Навигационный компьютер</b><br><br>
+<table style="margin-top:8px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/universe_evotranc_navcomputer.png" width="38" height="38"></div></td>
+<td width=44px></td>
+<td>Позволяет транклюкатору совершать <span class="greenbeige">гиперпространственные прыжки</span>.<br>
+Может быть установлен на транклюкатор, улучшенный по меньшей мере, до 3-го ТУ.</td>
+</tr>
+</table>
+Помимо обычных прыжков по приказу игрока, у транклюкатора появляются 2 режима <span class="greenbeige">автоматического следования</span> за игроком, находящимся в других системах: следование только в свободные системы (пиратские и коалиционные) и следование в любые системы (в том числе захваченные).<br><br>
+На каждый прыжок транклюкатор будет расходовать топливо, которое игрок может восполнять вручную (клик цистерной или баком по транклюкатору в трюме).<br><br>
+Также можно активировать режим <span class="greenbeige">автоматического восполнения топлива</span>. В таком режиме транклюкатор будет самостоятельно переливать топливо из цистерн и неактивных баков в основной, а также сможет заправляться на планетах, оплачивая заправку кредитами со специального <span class="greenbeige">электронного кошелька</span>.<br>
+Также, при наличии средств на электронном кошельке, транклюкатор сможет <span class="greenbeige">автоматически восполнять (на планетах и базах) боезапас</span> собственных ракетных орудий.<br><br>
+<b class="title-blue">"Сжатие" оборудования/оружия</b><br><br>
+Возможность <span class="greenbeige">уменьшать вес оборудования и оружия в 2 раза</span> с целью дальнейшей установки на транклюкатора (нормально использовать уменьшенное оборудование на обычном корабле невозможно).
+<p class=sheet-spacing>Другие изменения:</p>
+<p class=sheet-spacing>- Под мини-карту добавлена <span class="greenbeige">панель</span>, аналогичная панели партнёров, но предназначенная исключительно для работы с транклюкаторами</p>
+<div align="left"><img src="img/universe_evotranc_panel.jpg" width="174" height="218"></div>
+<p class=sheet-spacing>- При запуске транклюкатора, игрок будет получать предложение одновременно <span class="greenbeige">запустить всех</span> (или нескольких) остальных роботов из трюма (с учётом лимита)</p>
+<p class=sheet-spacing>- При возвращении обратно на корабль игрока, транклюкатор больше не будет впустую пропускать ход, а постарается вернуться в трюм сразу и без задержек</p>
+<p class=sheet-spacing>- При уничтожении транклюкатором корабля/станции или получении им помощи в уничтожении корабля/станции, игрок будет получать <span class="greenbeige">бонусный опыт</span> в зависимости от своей текущей фракции (пираты или Коалиция)</p>
+<p class=sheet-spacing>- Расширены <span class="greenbeige">настройки сбора предметов</span>, теперь транклюкатор умеет собирать <span class="greenbeige">цистерны</span> (отдельная опция), а также может складировать собранные предметы <span class="greenbeige">на строго определённой планете и/или базе</span></p>
+<p class=sheet-spacing>- Добавлен приказ удобной активации форсажа из меню диалога, который становится доступен, если у транклюкатора открыт соответствующий слот</p>
+<p class=sheet-spacing>- Добавлено удобное переименование транклюкатора из меню диалога</p>
+<p class=sheet-spacing>- Введено <span class="beige">ограничение</span> на максимальное число одновременно запущенных транклюкаторов (до 6 штук), зависящее от навыка техники игрока, с целью сбалансировать расширившиеся возможности роботов</p>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_evotranc1.jpg">
+		<img src="img/universe_evotranc2.jpg"> 
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=evotrancnpc class="tooltip-right" data-tooltip="Авторы:&nbsp;Klaxons,&nbsp;LEOPARD">EvoTrancNPC</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_evotrancnpc" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+<div align="left"><br>
+<img src="img/universe_evotrancnpc.jpg" style="width: 100%; max-width: 496px;"><br>
+</div>
+Позволяет другим пилотам помимо игрока пользоваться транклюкаторами в качестве боевой поддержки.<br>
+Пилот, являющийся хозяином транклюкаторов, будет автоматически обновлять, чинить и применять их в бою, а также, время от времени, пополнять их количество вплоть до шести роботов на борту.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+</td> <!-- Финальная td -->
+</tr> <!-- Финальный tr -->
+</table> <!-- Финальный table -->
+</body></html> <!-- Конец страницы -->

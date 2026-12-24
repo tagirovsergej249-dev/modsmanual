@@ -1,0 +1,184 @@
+<html><head>
+<script language="Javascript"><!--
+if (self.name=="menu") {location.href="menu.htm"; parent.cont.location="steam.htm"}
+//--></script>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<link rel="stylesheet" type="text/css" href="styles.css">
+<SCRIPT language="Javascript"> 
+<!-- 
+if (document.images) 
+{  
+img1on = new Image ;img1off = new Image; 
+img2on = new Image ;img2off = new Image; 
+ 
+img1on.src = "img/back1.gif";img1off.src = "img/back.gif";
+img2on.src = "img/forward1.gif";img2off.src = "img/forward.gif";
+} 
+function img_act(imgName) { 
+if (document.images) 
+{ imgOn = eval (imgName + "on.src"); 
+document [imgName].src = imgOn; } } 
+function img_inact(imgName) { 
+if (document.images) 
+{ imgOff = eval(imgName + "off.src"); 
+document [imgName].src = imgOff; } } 
+//-->
+</SCRIPT>
+<style type=text/css><!--
+.b  { color:#d00; text-align:center;}
+.g  { color:#da28cb; text-align:center; }
+.place { color: #FFE4C4 }
+//-->
+</style>
+  <!-- jQuery -->
+  <script src="js/jquery-1.10.2.min.js"></script>
+
+  <!-- Fotorama -->
+  <link href="fotorama.css" rel="stylesheet">
+  <script src="js/fotorama.js"></script>
+  
+  <!-- checkbox -->
+  <script src="js/checkbox.js"></script>  
+
+</head>
+
+<body onselectstart="document.selection.empty()" oncontextmenu="return false" bgcolor="#000000" leftmargin="0" topmargin="0" rightmargin="0" bottommargin="0" marginwidth="0" marginheight="0">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr> 
+<td width="15"> </td>
+<td class="topnav"> 
+<div align="left"><a href="beginning.htm" onClick=parent.delay() hidefocus="true">Справочник</a> &gt; Steam 
+</div>
+</td>
+<td class="topnav" width="20">&nbsp;</td>
+<td class="topnav" width="79" valign="top"><a href="saved_mods.htm" onMouseOver="img_act('img1')" onMouseOut="img_inact('img1')" onClick=parent.delay() hidefocus="true"><img src="img/back.gif" width="79" height="20" name="img1" border="0" alt="Назад"></a></td>
+<td class="topnav" width="79" valign="top"><a href="universe.htm" onMouseOver="img_act('img2')" onMouseOut="img_inact('img2')" onClick=parent.delay() hidefocus="true"><img src="img/forward.gif" width="79" height="20" name="img2" alt="Вперед" border="0"></a></td>
+<td class="topnav" width="25">&nbsp;</td>
+</tr>
+</table>
+<br><br> <!-- Конец верхней панели -->
+<table width="95%" border="0" cellspacing="0" cellpadding="0"> <!-- Нет информации, почему тег оставлен открытым, но без него отступа слева и справа не будет. Так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<tr> <!-- Нет информации, почему тег оставлен открытым, влияния на функционал не оказывает. Но так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<td width="5%" valign="top"><img src="img/spacer.gif" width="25" height="1"></td> <!-- Регулируем сдвиг колонок вправо -->
+<td><span class="title2">Steam</span><br><br> <!-- Начальная td -->
+Данные моды встроены в официальную <a href="https://store.steampowered.com/app/214730/Space_Rangers_HD_A_War_Apart/" target="_blank" hidefocus="true">Steam</a>/<a class=external href="https://www.gog.com/en/game/space_rangers_hd_a_war_apart" target="_blank" hidefocus="true">GOG</a> версию игры и устанавливаются вместе с ней.<br><br>
+<button id="exportBtn">Экспорт списка выбранных модов</button><br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td><p class="place"></p></td>
+<td><p class="place"></p></td></tr>
+<tr><td valign="top">
+• <a href=#deutschmodifikation hidefocus="true">Deutsch Modifikation</a><br>
+• <a href=#leodomikshipsupdate15/30 hidefocus="true">LeoDomikShipsUpdate15/30</a><br>
+• <a href=#modificacionalespanol hidefocus="true">Modificacion al Espanol</a><br>
+• <a href=#sr2loadingscreen hidefocus="true">SR2LoadingScreen</a><br>
+• <a href=#sr2pqueststyle hidefocus="true">SR2PQuestStyle</a><br>
+</td></tr>
+</table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9"> <!-- Сепаратор из точек, отделяющий раздел якорей модов от всех прочих ячеек с заголовками и описаниями модов, которые идут ниже -->
+<tr> <!-- Начальный tr НЕ ТРОГАТЬ! -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0"> <!-- Используется как отступ над ячейкой 1, чтобы сепаратор из точек, расположенный на заглавием ячейки 1, не уехал на само заглавие -->
+</table>
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b style="vertical-align: middle;" class="title2"><a name=deutschmodifikation class="tooltip-right" data-tooltip="Автор:&nbsp;Johannes&nbsp;S.">Deutsch Modifikation</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_deutschmodifikation" class="checkbox">
+<br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Немецкий перевод игры.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=leodomikshipsupdate15/30 class="tooltip-right" data-tooltip="Автор:&nbsp;LEOPARD">LeoDomikShipsUpdate15/30</a></b> &gt; <a class=external href="https://youtu.be/2OPKlMfyyOQ" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_leodomikshipsupdate" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Более плавные анимации доминаторских кораблей (кроме берторов, клигов и боссов). Некоторые анимации получают альтернативный вид. Также меняется цвет келлерских контейнеров на бирюзовый.<br>
+LeoDomikShipsUpdate30 обеспечивает максимальную плавность. Однако, при подлагивании или долгих загрузках, оптимальнее использовать менее требовательный к ресурсам LeoDomikShipsUpdate15.<br>
+<br>
+<div align="center"> 
+<video loop autoplay muted playsinline style="width: 100%; max-width: 918px;">
+<source src="webm/steam_leodomikshipsupdate.webm" type="video/webm" />
+</video>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=modificacionalespanol class="tooltip-right" data-tooltip="Автор:&nbsp;Shadowman1">Modificacion al Espanol</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_modificacionalespanol" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Испанский перевод игры.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr2loadingscreen class="tooltip-right" data-tooltip="Авторы:&nbsp;PurMurTail,&nbsp;Klaxons">SR2LoadingScreen</a></b> &gt; <a class=external href="https://youtu.be/rdTUPbt6U_8" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr2loadingscreen" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Ремастер оригинальных анимированных загрузочных экранов из "Космические рейджеры 2: Доминаторы".<br>
+Все 15 оригинальных загрузочных фонов были тщательно дорисованы до широкоэкранного формата 16:9 (16:10 тоже поддерживается).<br>
+Также полностью восстановлена оригинальная полоса прогресса загрузки и анимация раздвижных створок.<br><br>
+<div align="center"> 
+<video loop autoplay muted playsinline style="width: 100%; max-width: 864px;">
+<source src="webm/steam_sr2dloadingscreen.webm" type="video/webm"/>
+</video>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=sr2pqueststyle class="tooltip-right" data-tooltip="Авторы:&nbsp;PurMurTail,&nbsp;Klaxons">SR2PQuestStyle</a></b> &gt; <a class=external href="https://youtu.be/i9SSs7hgdEA" target="_blank" hidefocus="true">Обзор</a>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_sr2pqueststyle" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Меняет стиль оформления интерфейса текстовых квестов, делая его более похожим на классическую версию из "Космические рейнджеры 2: Доминаторы".<br> Поддерживаются разрешения 1024x768-1920x1200. Для работы мода на разрешении 2K см. <a href=fairansvision.htm#fairansr2pqueststyle hidefocus="true">FairanSR2PQuestStyle</a><br>
+Управление цветовыми темами осуществляется через переключатели, находящиеся в нижней правой части экрана.<br>
+<br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/steam_sr2pqueststyle_grey.jpg">
+		<img src="img/steam_sr2pqueststyle_black.jpg">
+		<img src="img/steam_sr2pqueststyle_white.jpg">
+		<img src="img/steam_sr2pqueststyle_green.jpg">
+		<img src="img/steam_sr2pqueststyle_paper.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+</td> <!-- Финальная td -->
+</tr> <!-- Финальный tr -->
+</table> <!-- Финальный table -->
+<div id="notification"></div>
+</body></html> <!-- Конец страницы -->

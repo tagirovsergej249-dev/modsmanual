@@ -1,0 +1,659 @@
+<html><head>
+<script language="Javascript"><!--
+if (self.name=="menu") {location.href="menu.htm"; parent.cont.location="denmods.htm"}
+//--></script>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<link rel="stylesheet" type="text/css" href="styles.css">
+<SCRIPT language="Javascript"> 
+<!-- 
+if (document.images) 
+{  
+img1on = new Image ;img1off = new Image; 
+img2on = new Image ;img2off = new Image; 
+ 
+img1on.src = "img/back1.gif";img1off.src = "img/back.gif";
+img2on.src = "img/forward1.gif";img2off.src = "img/forward.gif";
+} 
+function img_act(imgName) { 
+if (document.images) 
+{ imgOn = eval (imgName + "on.src"); 
+document [imgName].src = imgOn; } } 
+function img_inact(imgName) { 
+if (document.images) 
+{ imgOff = eval(imgName + "off.src"); 
+document [imgName].src = imgOff; } } 
+//--> 
+</SCRIPT>
+<style type=text/css><!--
+.b  { color:#d00; text-align:center;}
+.g  { color:#da28cb; text-align:center; }
+.place { color: #FFE4C4 }
+//--></style>
+  <!-- jQuery -->
+  <script src="js/jquery-1.10.2.min.js"></script>
+  
+  <!-- checkbox -->
+  <script src="js/checkbox.js"></script>
+
+  <!-- Fotorama -->
+  <link href="fotorama.css" rel="stylesheet">
+  <script src="js/fotorama.js"></script>
+</head>
+
+<body onselectstart="document.selection.empty()" oncontextmenu="return false" bgcolor="#000000" leftmargin="0" topmargin="0" rightmargin="0" bottommargin="0" marginwidth="0" marginheight="0">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr> 
+<td width="15"> </td>
+<td class="topnav"> 
+<div align="left"><a href="beginning.htm" onClick=parent.delay() hidefocus="true">Справочник</a> &gt; Den Mods 
+</div>
+</td>
+<td class="topnav" width="20">&nbsp;</td>
+<td class="topnav" width="79" valign="top"><a href="zelmods.htm" onMouseOver="img_act('img1')" onMouseOut="img_inact('img1')" onClick=parent.delay() hidefocus="true"><img src="img/back.gif" width="79" height="20" name="img1" border="0" alt="Назад"></a></td>
+<td class="topnav" width="79" valign="top"><a href="fairansvision.htm" onMouseOver="img_act('img2')" onMouseOut="img_inact('img2')" onClick=parent.delay() hidefocus="true"><img src="img/forward.gif" width="79" height="20" name="img2" alt="Вперед" border="0"></a></td>
+<td class="topnav" width="25">&nbsp;</td>
+</tr>
+</table>
+<br><br> <!-- Конец верхней панели -->
+<table width="95%" border="0" cellspacing="0" cellpadding="0"> <!-- Нет информации, почему тег оставлен открытым, но без него отступа слева и справа не будет. Так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<tr> <!-- Нет информации, почему тег оставлен открытым, влияния на функционал не оказывает. Но так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<td width="5%" valign="top"><img src="img/spacer.gif" width="25" height="1"></td> <!-- Регулируем сдвиг колонок вправо -->
+<td><span class="title2">DenMods</span> (2,2 гб.)<br><br>
+Данный модпак возможно использовать. Но в случае возникновения багов при игре, техническая помощь со стороны команды сервера не гарантируется.<br><br>
+<button id="exportBtn">Экспорт списка выбранных модов</button><br><!-- Начальная td -->
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td><p class="place"></p></td>
+<td><p class="place"></p></td></tr>
+<tr><td valign="top">
+• <a href=#denbg hidefocus="true">DenBG</a><br>
+• <a href=#denbuttonspack hidefocus="true">DenButtonsPack</a><br>
+• <a href=#dendatversion hidefocus="true">DenDatVersion 2.1.2436/2.1.2424/2.1.2442</a><br>
+• <a href=#dendynamicbg hidefocus="true">DenDynamicBG</a><br>
+• <a href=#dengalaxymapklingcolors hidefocus="true">DenGalaxyMapKlingColors</a><br>
+• <a href=#dennightbg hidefocus="true">DenNightBG</a><br>
+• <a href=#densettingscontrol hidefocus="true">DenSettingsControl</a><br>
+• <a href=#denuirecolorexpinfocenter hidefocus="true">DenUIRecolor ExpInfoCenter</a><br>
+• <a href=#denuirecolorextraartslots hidefocus="true">DenUIRecolor ExtraArtSlots</a><br>
+• <a href=#denuirecolormodinterface hidefocus="true">DenUIRecolor Mod_Interface</a><br>
+• <a href=#denuirecolorshuklissan hidefocus="true">DenUIRecolor ShuKlissan</a><br>
+• <a href=#denuirecolorblue hidefocus="true">DenUIRecolorBlue</a><br>
+• <a href=#denuirecolorcyan hidefocus="true">DenUIRecolorCyan</a><br>
+• <a href=#denuirecolordarkgreen hidefocus="true">DenUIRecolorDarkGreen</a><br>
+• <a href=#denuirecolordarkgrey hidefocus="true">DenUIRecolorDarkGrey</a><br>
+</td>
+<td valign="top">
+• <a href=#denuirecolorfei hidefocus="true">DenUIRecolorFei</a><br>
+• <a href=#denuirecolorgreen hidefocus="true">DenUIRecolorGreen</a><br>
+• <a href=#denuirecolorgrey hidefocus="true">DenUIRecolorGrey</a><br>
+• <a href=#denuirecolorkling hidefocus="true">DenUIRecolorKling</a><br>
+• <a href=#denuirecolormagenta hidefocus="true">DenUIRecolorMagenta</a><br>
+• <a href=#denuirecolorneon hidefocus="true">DenUIRecolorNeon</a><br>
+• <a href=#denuirecolorneon2 hidefocus="true">DenUIRecolorNeon2</a><br>
+• <a href=#denuirecolorneon3 hidefocus="true">DenUIRecolorNeon3</a><br>
+• <a href=#denuirecolororange hidefocus="true">DenUIRecolorOrange</a><br>
+• <a href=#denuirecolorpeleng hidefocus="true">DenUIRecolorPeleng</a><br>
+• <a href=#denuirecolorpink hidefocus="true">DenUIRecolorPink</a><br>
+• <a href=#denuirecolorred hidefocus="true">DenUIRecolorRed</a><br>
+• <a href=#denuirecolorsuperwhite hidefocus="true">DenUIRecolorSuperWhite</a><br>
+• <a href=#denuirecoloryellow hidefocus="true">DenUIRecolorYellow</a><br>
+</td></tr>
+</table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9"> <!-- Сепаратор из точек, отделяющий раздел якорей модов от всех прочих ячеек с заголовками и описаниями модов, которые идут ниже -->
+<tr> <!-- Начальный tr НЕ ТРОГАТЬ! -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0"> <!-- Используется как отступ на ячейкой 1, чтобы сепаратор из точек, расположенный на заглавием ячейки 1, не уехал на само заглавие -->
+</table>
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denbg class="tooltip-right" data-tooltip="Авторы:&nbsp;denball,&nbsp;Arti">DenBG</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denbg" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Пак фонов, необходимый для работы мода <a href=#dendynamicbg hidefocus="true">DenDynamicBG</a>.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denbuttonspack class="tooltip-right" data-tooltip="Автор:&nbsp;denball">DenButtonsPack</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denbuttonspack" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Пак кнопок, необходимых для работы мода <a href=#densettingscontrol hidefocus="true">DenSettingsControl</a>.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=dendatversion class="tooltip-right" data-tooltip="Автор:&nbsp;denball">DenDatVersion 2.1.2436/2.1.2424/2.1.2442</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_dendatversion" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Возможность игры на *.dat файлах нескольких более ранних билдов "Космические рейнджеры: HD Революция".<br>
+Не добавляется ничего нового.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=dendynamicbg class="tooltip-right" data-tooltip="Автор:&nbsp;denball">DenDynamicBG</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_dendynamicbg" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Теперь у планет, населенных одной и той же расой, будет не один и тот же фон, а выборка из разных вариантов фонов.<br><br>
+Например, фон планеты Земля будет одним, а фоны Венеры и Марса - уже другими.<br>
+Подключение модов <a href=universe_tweaks.htm#klaxonscoalitionbg hidefocus="true">KlaxonsCoalitionBG</a>, <a href=universe_tweaks.htm#klaxonsstationsbg hidefocus="true">KlaxonsStationsBG</a> и <a href=fairansvision.htm#fairanbg hidefocus="true">FairanBG</a> расширит общую выборку.<br><br>
+Разные фоны получают планеты малоков, пеленгов, людей, фэян, гаальцев и планеты пиратского клана.<br><br>
+Станции, принадлежащие к одному и тому же типу, также получают разные варианты фонов.<br><br>
+Чтобы отключить мод во время партии, нужно вызвать консоль при помощи мода <a href=universe_tweaks.htm#devkit hidefocus="true">Devkit</a> или удерживая shift и ctrl, набрать чит SUDO.<br>
+И скопировать и вставить следующий код:<br><br>
+ShipDeleteCustomShipInfo(Player(),'Player_DynamicBG');<br><br>
+После этого необходимо сохраниться. Далее можно отключить мод, загрузить сейв и играть дальше (все фоны сбросятся на обычные).<br><br>
+<table style="margin-top:7px; margin-bottom:20px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=20px></td>
+<td>Избыточный размер фонов в моде и их количество могут перегружать игровую память, что может провоцировать периодические <span class="redbeige">краши игры</span>.<br></td>
+</tr>
+</table>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/denmods_dendynamicbg_maloc1.jpg" data-caption="Планета малоков [1]">
+		<img src="img/denmods_dendynamicbg_maloc2.jpg" data-caption="Планета малоков [2]">
+		<img src="img/denmods_dendynamicbg_maloc3.jpg" data-caption="Планета малоков [3]">
+		<img src="img/denmods_dendynamicbg_peleng1.jpg" data-caption="Планета пеленгов [1]">
+		<img src="img/denmods_dendynamicbg_peleng2.jpg" data-caption="Планета пеленгов [2]">
+		<img src="img/denmods_dendynamicbg_peleng3.jpg" data-caption="Планета пеленгов [3]">
+		<img src="img/denmods_dendynamicbg_people1.jpg" data-caption="Планета людей [1]">
+		<img src="img/denmods_dendynamicbg_people2.jpg" data-caption="Планета людей [2]">
+		<img src="img/denmods_dendynamicbg_people3.jpg" data-caption="Планета людей [3]">
+		<img src="img/denmods_dendynamicbg_fei1.jpg" data-caption="Планета фэян [1]">
+		<img src="img/denmods_dendynamicbg_fei2.jpg" data-caption="Планета фэян [2]">
+		<img src="img/denmods_dendynamicbg_fei3.jpg" data-caption="Планета фэян [3]">
+		<img src="img/denmods_dendynamicbg_gaal1.jpg" data-caption="Планета гаальцев [1]">
+		<img src="img/denmods_dendynamicbg_gaal2.jpg" data-caption="Планета гаальцев [2]">
+		<img src="img/denmods_dendynamicbg_gaal3.jpg" data-caption="Планета гаальцев [3]">
+		<img src="img/denmods_dendynamicbg_malocipirate1.jpg" data-caption="Планета малоков-пиратов [1]">
+		<img src="img/denmods_dendynamicbg_pelengipirate1.jpg" data-caption="Планета пеленгов-пиратов [1]">
+		<img src="img/denmods_dendynamicbg_peopleipirate1.jpg" data-caption="Планета людей-пиратов [1]">
+		<img src="img/denmods_dendynamicbg_feipirate1.jpg" data-caption="Планета фэян-пиратов [1]">
+		<img src="img/denmods_dendynamicbg_gaalipirate1.jpg" data-caption="Планета гаальцев-пиратов [1]">
+		<img src="img/denmods_dendynamicbg_rangerscentre.jpg" data-caption="Центр рейнджеров">
+		<img src="img/denmods_dendynamicbg_businesscenter.jpg" data-caption="Бизнес-центр">
+		<img src="img/denmods_dendynamicbg_medbase1.jpg" data-caption="Медицинский центр">
+		<img src="img/denmods_dendynamicbg_sciencebase1.jpg" data-caption="Научная база [1]">
+		<img src="img/denmods_dendynamicbg_sciencebase2.jpg" data-caption="Научная база [2]">
+		<img src="img/denmods_dendynamicbg_militarybase1.jpg" data-caption="Военная база [1]">
+		<img src="img/denmods_dendynamicbg_militarybase2.jpg" data-caption="Военная база [2]">
+		<img src="img/denmods_dendynamicbg_piratebase1.jpg" data-caption="Пиратская база">
+		<img src="img/denmods_dendynamicbg_dominion.jpg" data-caption="Доминион">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=dengalaxymapklingcolors class="tooltip-right" data-tooltip="Автор:&nbsp;denball">DenGalaxyMapKlingColors</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_dengalaxymapklingcolors" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Названия систем доминаторов теперь будут иметь дополнительные символы, по которым можно узнать серию владельца.<br>
+Мод содержит несколько вариантов индикации серии.<br><br>
+Чтобы выбрать нужный вам вариант, переименуйте файл "Lang-(...).dat" в "Lang.dat".<br><br>
+Чтобы отключить мод во время партии, нужно вызвать консоль при помощи мода <a href=universe_tweaks.htm#devkit hidefocus="true">Devkit</a> или удерживая shift и ctrl, набрать чит SUDO.<br>
+И скопировать и вставить следующий код:<br><br>
+ShipDeleteCustomShipInfo(Player(),'Player_GalaxyMapKlingColors');<br><br>
+После этого необходимо сохраниться. Далее можно отключить мод, загрузить сейв и играть дальше.<br><br>
+Доступные варианты:<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/denmods_dengalaxymapklingcolors_lang_asterisk_star.jpg" data-caption="lang-asterisk-star">
+		<img src="img/denmods_dengalaxymapklingcolors_lang_bracket_star_bracket.jpg" data-caption="lang-bracket-star-bracket">
+		<img src="img/denmods_dengalaxymapklingcolors_lang_hash_star.jpg" data-caption="lang-hash-star">
+		<img src="img/denmods_dengalaxymapklingcolors_lang_letter_star.jpg" data-caption="lang-letter-star">
+		<img src="img/denmods_dengalaxymapklingcolors_lang_light_letter_star.jpg" data-caption="lang-light-letter-star">
+		<img src="img/denmods_dengalaxymapklingcolors_lang_star_asterisk.jpg" data-caption="lang-star-asterisk">
+		<img src="img/denmods_dengalaxymapklingcolors_lang_star_hash.jpg" data-caption="lang-star-hash">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=dennightbg class="tooltip-right" data-tooltip="Автор:&nbsp;denball">DenNightBG</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_dennightbg" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет ночные версии фонов, которые могут случайным образом назначаться как коалиционным, так и пиратским планетам.<br>
+Обычных фонов мод не убирает, а лишь добавляет дополнительные.<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/denmods_nightbg_gaal2.jpg">
+		<img src="img/denmods_nightbg_gaal1.jpg">
+		<img src="img/denmods_nightbg_gaal3.jpg">
+		<img src="img/denmods_nightbg_people.jpg">
+		<img src="img/denmods_nightbg_maloc.jpg">
+		<img src="img/denmods_nightbg_peleng.jpg">
+		<img src="img/denmods_nightbg_fei.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=densettingscontrol class="tooltip-right" data-tooltip="Автор:&nbsp;denball">DenSettingsControl</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_densettingscontrol" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет панель на экран космоса, с помощью которой можно менять сложность партии и тонкие настройки прямо во время игры.<br>
+В космосе <span class="beige">в левом верхнем углу</span> появятся две кнопки: одна для изменения ТН, другая для изменения сложности.<br><br>
+Несмотря на визуальную возможность переключения, не все параметры могут изменяться в процессе игры. Например, противники в черных дырах не начнут сражаться друг с другом, если изначально было выбрано другое.<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"	
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/denmods_nightbg_densettingscontrol1.jpg">
+		<img src="img/denmods_nightbg_densettingscontrol2.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolorexpinfocenter class="tooltip-right" data-tooltip="Автор:&nbsp;denball">DenUIRecolor ExpInfoCenter</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolorexpinfocenter" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет совместимость с модом <a href=universe_expansion.htm#expinfocenter hidefocus="true">ExpInfoCenter</a> для DenUIRecolor.
+<table style="margin-top:10px; margin-bottom:10px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=20px></td>
+<td>Внимание! Не включать без одного из модов на перекраску интерфейса:<br>DenUIRecolorBlue/Cyan/DarkGreen/DarkGrey/Fei/Green/Grey/Kling/Magenta/Neon/Orange/Peleng/Red/Yellow.</td>
+</tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolorextraartslots class="tooltip-right" data-tooltip="Автор:&nbsp;denball">DenUIRecolor ExtraArtSlots</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolorextraartslots" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет совместимость с модом <a href=universe_tweaks.htm#extraartslots hidefocus="true">ExtraArtSlots</a> для DenUIRecolor.
+<table style="margin-top:10px; margin-bottom:10px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=20px></td>
+<td>Внимание! Не включать без одного из модов на перекраску интерфейса:<br>DenUIRecolorBlue/Cyan/DarkGreen/DarkGrey/Fei/Green/Grey/Kling/Magenta/Neon/Orange/Peleng/Red/Yellow.</td>
+</tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolormodinterface class="tooltip-right" data-tooltip="Автор:&nbsp;denball">DenUIRecolor Mod_Interface</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolormodinterface" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет совместимость с модом <a href=miscellaneous.htm#mod_interface hidefocus="true">ModInterface</a> для DenUIRecolor.
+<table style="margin-top:10px; margin-bottom:10px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=20px></td>
+<td>Внимание! Не включать без одного из модов на перекраску интерфейса:<br>DenUIRecolorBlue/Cyan/DarkGreen/DarkGrey/Fei/Green/Grey/Kling/Magenta/Neon/Orange/Peleng/Red/Yellow.</td>
+</tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolorshuklissan class="tooltip-right" data-tooltip="Автор:&nbsp;denball">DenUIRecolor ShuKlissan</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolorshuklissan" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет совместимость с модом <a href=universe_shusrangers.htm#shuklissan hidefocus="true">ShuKlissan</a> для DenUIRecolor.
+<table style="margin-top:10px; margin-bottom:10px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=20px></td>
+<td>Внимание! Не включать без одного из модов на перекраску интерфейса:<br>DenUIRecolorBlue/Cyan/DarkGreen/DarkGrey/Fei/Green/Grey/Kling/Magenta/Neon/Orange/Peleng/Red/Yellow.</td>
+</tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolorblue class="tooltip-right" data-tooltip="Авторы:&nbsp;denball,&nbsp;Killi">DenUIRecolorBlue</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolorblue" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Перекрашивает интерфейс в синий цвет.<br>
+<div align="center"><br>
+<img src="img/denmods_denuirecolor_blue.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolorcyan class="tooltip-right" data-tooltip="Авторы:&nbsp;denball,&nbsp;Killi">DenUIRecolorCyan</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolorcyan" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Перекрашивает интерфейс в голубой цвет.<br>
+<div align="center"><br>
+<img src="img/denmods_denuirecolor_cyan.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolordarkgreen class="tooltip-right" data-tooltip="Авторы:&nbsp;denball,&nbsp;Killi">DenUIRecolorDarkGreen</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolordarkgreen" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Перекрашивает интерфейс в зеленый цвет.<br>
+<div align="center"><br>
+<img src="img/denmods_denuirecolor_darkgreen.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolordarkgrey class="tooltip-right" data-tooltip="Авторы:&nbsp;denball,&nbsp;Killi">DenUIRecolorDarkGrey</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolordarkgrey" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Перекрашивает интерфейс в темно-cерый цвет.<br>
+<div align="center"><br>
+<img src="img/denmods_denuirecolor_darkgrey.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolorfei class="tooltip-right" data-tooltip="Авторы:&nbsp;denball,&nbsp;Killi">DenUIRecolorFei</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolorfei" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Перекрашивает интерфейс в фэянский цвет.<br>
+<div align="center"><br>
+<img src="img/denmods_denuirecolor_fei.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolorgreen class="tooltip-right" data-tooltip="Авторы:&nbsp;denball,&nbsp;Killi">DenUIRecolorGreen</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolorgreen" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Перекрашивает интерфейс в зеленый цвет.<br>
+<div align="center"><br>
+<img src="img/denmods_denuirecolor_green.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolorgrey class="tooltip-right" data-tooltip="Авторы:&nbsp;denball,&nbsp;Killi">DenUIRecolorGrey</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolorgrey" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Перекрашивает интерфейс в серый цвет.<br>
+<div align="center"><br>
+<img src="img/denmods_denuirecolor_grey.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolorkling class="tooltip-right" data-tooltip="Авторы:&nbsp;denball,&nbsp;Killi">DenUIRecolorKling</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolorkling" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Перекрашивает интерфейс в клисанский цвет.<br>
+<div align="center"><br>
+<img src="img/denmods_denuirecolor_kling.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolormagenta class="tooltip-right" data-tooltip="Авторы:&nbsp;denball,&nbsp;Killi">DenUIRecolorMagenta</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolormagenta" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Перекрашивает интерфейс в пурпурный цвет.<br>
+<div align="center"><br>
+<img src="img/denmods_denuirecolor_magenta.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolorneon class="tooltip-right" data-tooltip="Авторы:&nbsp;denball,&nbsp;Killi">DenUIRecolorNeon</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolorneon" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Перекрашивает интерфейс в неоновый цвет.<br>
+<div align="center"><br>
+<img src="img/denmods_denuirecolor_neon.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolorneon2 class="tooltip-right" data-tooltip="Авторы:&nbsp;denball,&nbsp;Killi">DenUIRecolorNeon2</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolorneon2" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Перекрашивает интерфейс в ярко-оранжевый цвет.<br>
+<div align="center"><br>
+<img src="img/denmods_denuirecolor_neon2.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolorneon3 class="tooltip-right" data-tooltip="Авторы:&nbsp;denball,&nbsp;Killi">DenUIRecolorNeon3</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolorneon3" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Перекрашивает интерфейс в неоново-синий цвет.<br>
+<div align="center"><br>
+<img src="img/denmods_denuirecolor_neon3.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolororange class="tooltip-right" data-tooltip="Авторы:&nbsp;denball,&nbsp;Killi">DenUIRecolorOrange</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolororange" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Перекрашивает интерфейс в оранжевый цвет.<br>
+<div align="center"><br>
+<img src="img/denmods_denuirecolor_orange.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolorpeleng class="tooltip-right" data-tooltip="Авторы:&nbsp;denball,&nbsp;Killi">DenUIRecolorPeleng</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolorpeleng" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Перекрашивает интерфейс в пеленгский цвет.<br>
+<div align="center"><br>
+<img src="img/denmods_denuirecolor_peleng.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolorpink class="tooltip-right" data-tooltip="Авторы:&nbsp;denball,&nbsp;Killi">DenUIRecolorPink</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolorpink" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Перекрашивает интерфейс в розовый цвет.<br>
+<div align="center"><br>
+<img src="img/denmods_denuirecolor_pink.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolorred class="tooltip-right" data-tooltip="Авторы:&nbsp;denball,&nbsp;Killi">DenUIRecolorRed</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolorred" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Перекрашивает интерфейс в красный цвет.<br>
+<div align="center"><br>
+<img src="img/denmods_denuirecolor_red.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecolorsuperwhite class="tooltip-right" data-tooltip="Авторы:&nbsp;denball,&nbsp;Killi">DenUIRecolorSuperWhite</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecolorsuperwhite" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Перекрашивает интерфейс в белый цвет.<br>
+<div align="center"><br>
+<img src="img/denmods_denuirecolor_superwhite.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=denuirecoloryellow class="tooltip-right" data-tooltip="Авторы:&nbsp;denball,&nbsp;Killi">DenUIRecolorYellow</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_denuirecoloryellow" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Перекрашивает интерфейс в желтый цвет.<br>
+<div align="center"><br>
+<img src="img/denmods_denuirecolor_yellow.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+</td> <!-- Финальная td -->
+</tr> <!-- Финальный tr -->
+</table> <!-- Финальный table -->
+</body></html> <!-- Конец страницы -->

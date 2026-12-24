@@ -1,0 +1,1141 @@
+body  {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px; /* шрифт некоторых заголовков в теле страницы */
+	color : #F1F1F1;
+	margin: 0px;
+	background-color: #000000; /* цвет задника всей страницы */
+
+/*Не надо закрывать этот блок с } иначе скроллер сломается */
+
+/* === Блок, определявший стилизацию скроллера в ранних IE. Сейчас он не актуален, хотя на всякий случай пусть останется === */
+
+	scrollbar-face-color:#000000; /*Цвет прокруточной полосы скроллера (thumb) */
+	scrollbar-arrow-color:#1A889D; /*Цвет стрелок прогрутки (arrow buttons) */
+	scrollbar-track-color:#000000; /*Цвет пустой скроллерной полосы (track, вне активного скролла) */
+	scrollbar-shadow-color:#1A889D; /*Контурная обводка активных элементов скроллерной полосы снизу и справа */
+	scrollbar-highlight-color:#1A889D; /*Контурная обводка активных элементов скроллерной полосы сверху и слева */
+	scrollbar-3dlight-color:#000000; /*Тень слева и сверху над активными элементами скроллера */
+	scrollbar-darkshadow-Color:#000000; /*Тень под активными элементами скроллера */
+}
+
+/* _________________________________________________________________________________________________________________________ */
+
+/* === Настраиваем скроллер === */
+
+body::-webkit-scrollbar {
+	width: 15px; /*Определяем общую ширину скроллера по вертикали */
+	height: 15px; /*Определяем общую высоту скроллера по горизонтали */
+}
+
+body::-webkit-scrollbar-thumb {
+	background: #000000; /*Заливка акт. полосы скроллера под Chrome */
+	border: 1px solid #1A889D; /*Граница голубым цветом */
+	box-shadow: 10px 0px 57px 20px #1A889D; /*Мягкий синий свет от полосы скроллера. Стильненько! */
+}
+
+body::-webkit-scrollbar-button {
+	background-color: #000000; /*Кнопки скроллера под Chrome */
+	border: 1px solid #1A889D;
+	box-shadow: inset 0 0 1px rgba(0, 0, 0, 0.3);
+}
+
+body::-webkit-scrollbar-corner { /*Уголок пересечения между горизонтальным и вертикальным скроллером*/
+    background-color: #000000;
+}
+
+/* Buttons */
+::-webkit-scrollbar-button:single-button {
+	background-color: #000000;
+    display: block;
+    background-size: 10px;
+	background-repeat: no-repeat;
+}
+
+/* _____________________________________ */
+
+/* === Настраиваем стрелки скроллера === */
+
+/* Left */
+::-webkit-scrollbar-button:single-button:horizontal:decrement { /*Код отрисовки стрелок на кнопках, нужен, поскольку при кастомном скроллере браузер прячет стрелки, вставляющиеся по умолчанию, стрелки треугольников рисуются через polygon points */
+    height: 15px;
+    width: 15px;
+    background-position: 3px 2px;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='110' fill='rgb(26, 136, 157)'><polygon points='0,50 50,100 50,0'/></svg>");
+}
+
+::-webkit-scrollbar-button:single-button:horizontal:decrement:active {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='110' fill='rgb(31, 158, 184)'><polygon points='0,50 50,100 50,0'/></svg>");
+}
+
+/* Right */
+::-webkit-scrollbar-button:single-button:horizontal:increment {
+    height: 15px;
+    width: 15px;
+    background-position: 5px 2px;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='110' fill='rgb(26, 136, 157)'><polygon points='0,0 0,100 50,50'/></svg>");
+}
+
+::-webkit-scrollbar-button:single-button:horizontal:increment:active {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='110' fill='rgb(31, 158, 184)'><polygon points='0,0 0,100 50,50'/></svg>");
+}
+
+/* Up */
+::-webkit-scrollbar-button:single-button:vertical:decrement {
+    height: 15px;
+    width: 15px;
+    background-position: center 4px;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='110' fill='rgb(26, 136, 157)'><polygon points='50,00 0,50 100,50'/></svg>");
+}
+
+::-webkit-scrollbar-button:single-button:vertical:decrement:active {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='110' fill='rgb(31, 158, 184)'><polygon points='50,00 0,50 100,50'/></svg>");
+}
+
+/* Down */
+::-webkit-scrollbar-button:single-button:vertical:increment {
+    height: 15px;
+    width: 15px;
+    background-position: center 5px;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='110' fill='rgb(26, 136, 157)'><polygon points='0,0 100,0 50,50'/></svg>");
+}
+
+::-webkit-scrollbar-button:single-button:vertical:increment:active {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='110' fill='rgb(31, 158, 184)'><polygon points='0,0 100,0 50,50'/></svg>");
+}
+
+/* _____________________________________ */
+
+/* === Настраиваем общую верстку, цвет, текст === */
+
+.fotorama-flex { /*Этот блок обязательно необходим, чтобы 2 и более блоков fotorama скалировались под размер окна, а не разворачивали изображения в 100%. Все блоки fotorama обязательно необходимо обернуть в данный div (кроме видео) */
+	width: 100%;
+	position: relative;
+	display: table;
+	table-layout: fixed;
+}
+
+table, td { /*Этот блок отвечает за настройку обычного текста во всем мануале (кроме всяких спецзаголовков), т.к. в нем табличная верстка */
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	text-decoration: none;
+	font-size: 12px;
+	color : #D4D4D4;
+	text-align: justify}
+
+A:link  { /*Настройка оформления непосещенных ссылок*/
+	color : #38C9FF; text-decoration: underline; }
+
+A:visited  { /*Настройка оформления посещенных ссылок*/
+	color : #38C9FF; text-decoration: underline; }
+
+A:hover  { /*Настройка оформления ссылок при наведении курсора*/
+	color : #C9FF73; text-decoration: underline; }
+	
+A.external:after { /*Стрелки справа от внешних ссылок (если отступ справа нежелателен). А если нужен, то после стрелки используется конструкция <div style="display: inline-block; margin-right:2px;"></div> */
+	content: "";
+    background: url("img/external.svg") center right no-repeat;
+	background-size: 34%;
+    padding-right: 20px;
+	padding-top: 11px;
+	margin-right: 0px;
+	margin-left: -10px;
+    }
+	
+A.external:hover:after { /*Стрелки справа от внешних ссылок (наведение, если отступ справа нежелателен)*/
+	content: "";
+    background: url("img/external_yellow.svg") center right no-repeat;
+	background-size: 34%;
+    padding-right: 20px;
+	padding-top: 11px;
+	margin-right: 0px;
+	margin-left: -10px;
+    }
+
+A.externallowheight:after { /*Стрелки справа от внешних ссылок (нужен для случаев, если над значком стрелки идет строка, чтобы стрелка не "упиралась" в нее)*/
+	content: "";
+    background: url("img/external.svg") center right no-repeat;
+	background-size: 34%;
+    padding-right: 20px;
+	padding-top: 5px;
+	margin-right: 0px;
+	margin-left: -10px;
+    }
+	
+A.externallowheight:hover:after { /*Стрелки справа от внешних ссылок (наведение, нужен для случаев, если над значком стрелки идет строка, чтобы стрелка не "упиралась" в нее)*/
+	content: "";
+    background: url("img/external_yellow.svg") center right no-repeat;
+	background-size: 34%;
+    padding-right: 20px;
+	padding-top: 5px;
+	margin-right: 0px;
+	margin-left: -10px;
+    }
+
+.copyrights {  /*Используется в beginning.htm: шрифт надписей внизу с авторами и датой выпуска */
+	font-size : 11px; 
+	text-decoration : none; color: #80909A}
+.copyrights  A  {color: #80909A; text-decoration: none}
+.copyrights  A:Visited {color: #80909A; text-decoration: none}
+.copyrights  A:Hover {color: #F26522; text-decoration: none}
+
+.topnav {  /*Шрифт верхней левой панели навигации "Справочник->Мод" */
+	font-size : 10px;
+	text-decoration : none; color: #136C87}
+.topnav  A  {color: #136C87; text-decoration: none}
+.topnav  A:Visited {color: #136C87; text-decoration: none}
+.topnav  A:Hover {color: #00FFFF; text-decoration: none}
+
+.exit {  /*Оформления шрифта и ссылок нижней правой кнопки закрытия*/
+	font-size : 10px; 
+	text-decoration : none; color: #000000; font-weight: bold}
+.exit  A  {color: #000000; text-decoration: none}
+.exit  A:Visited {color: #000000; text-decoration: none}
+.exit  A:Hover {color: #00FFFF; text-decoration: none}
+
+.title-blue { /*Голубые заголовки*/
+	text-decoration : none; color: #A5F9FF; font-weight: bold}
+
+.title2 { /*Желтые заголовки*/
+	text-decoration : none; color: #FFBC3D; font-weight: bold}
+
+.beige { color: #FFF5B0} /*Бежевое выделение текста */
+	
+.greenbeige { color:#8FBC8F; font-weight:normal; } /*Зеленое выделение текста */
+
+.redbeige { color:#ca1d1c; font-weight:bold; text-align:center; } /*Критически важные уведомления красным */
+
+.param { color:#ca1d1c; font-weight:normal; text-align:center; } /*Просто обычный красный */
+
+.debuff { color:#DAA520; } /*Светло-оранжевый текст, используется для дебаффов, т.к. красный все таки смотрится на черном ужасно */
+
+.center { background-position: center} /*На всякий случай лучше оставить */
+	
+.float { float: left; margin-right: 20px; margin-bottom: 10px } /*Отступ от некоторых элементов */
+
+.tablespace { margin-bottom: 6px } /*Небольшой отступ от таблиц до следующего названия или следующей таблицы, когда <br> это слишком много*/
+
+/* === Настраиваем эмблемы игровых рас === */
+
+.emblem-text {  /*выравнивание расовых эмблем, встроенных в текст*/
+	vertical-align: middle;
+	display: inline;
+}
+
+.emblem-text img {  /*регулирует непосредственно ширину эмблемы*/
+	width:21px;
+}
+
+.emblem-blazer {  /*для таблиц микромодулей*/
+	vertical-align: middle;
+	display: inline;
+}
+
+.emblem-blazer img {  /*для таблиц микромодулей*/
+	width:19px;
+}
+
+.emblem-keller {  /*для таблиц микромодулей*/
+	vertical-align: middle;
+	display: inline;
+}
+
+.emblem-keller img {  /*для таблиц микромодулей*/
+width:23px;
+}
+
+/* ============================================ */
+
+/* === Настраиваем оборудование/генератор защиты === */
+
+.equip img {
+	width:75px;
+	height:75px;
+	margin-right:6px;
+}
+
+/* === Настраиваем ММ === */
+
+.mm img {  /*фиксированная ширина ММ для таблиц микромодулей*/
+	width:20px;
+}
+
+.mm {  /*для таблиц микромодулей*/
+	vertical-align: middle;
+	display: inline;
+}
+
+/* ============================================ */
+
+/* === Настраиваем медали === */
+
+.medal img {  /*фиксированная ширина медалей*/
+	width:43px;
+}
+
+.medal {  /*для таблиц медалей*/
+	vertical-align: middle;
+	display: inline;
+}
+
+/* ============================================ */
+
+.div-video { /*Специальный класс, чтобы блоки с webm в горизонтальном ряду не переносились на следующую строку при уменьшении окна браузера*/
+	min-width: 500px;
+}
+
+.portrait { /*Специальный класс для размещения портретов относительно друг друга и отступы под них*/
+	width:93px;
+	height:104px;
+	margin-right:6px;
+	margin-top:8px;
+	margin-bottom:8px;
+}
+
+.artefact { /*Специальный класс для артефактов*/
+	width:38px;
+	height:38px;
+}
+
+.cur { /*Специальный класс для курсоров*/
+	width:26px;
+	height:31px;
+}
+
+.u38p { /*Специальный класс для юзлессов 38x38*/
+	width:38px;
+	height:38px;
+}
+
+.u35p { /*Специальный класс для юзлессов 35x35*/
+	width:35px;
+	height:35px;
+}
+
+.u32p { /*Специальный класс для юзлессов 32x32*/
+	width:32px;
+	height:32px;
+}
+
+.u24p { /*Специальный класс для юзлессов 24x24*/
+	width:24px;
+	height:24px;
+}
+
+.s69p { /*Специальный класс для кораблей 69x69 для EvoNewBeginnings*/
+	width:69px;
+	height:69px;
+}
+
+.sheet-spacing { /* В описаниях модов иногда встречались огромные простыни текста. Для простоты чтения, в них и используется данный класс через <p>. Да, для чистоты кода стоило бы убрать все эти <br><br> и сделать все отступы через <p>, но в исходном коде везде отступы были реализованы через <br>. Перелопачивать всю html структуру под <p> смысла было мало - работы вагон, а для пользователя визуальной разницы в итоге никакой. <br> также свою задачу выполняет. Времязатраты на переделку всех <br> под <p> по моему мнению, стоят того только в том случае, если переделывать весь движок мануала с нуля под современные html стандарты, т.к. старая табличная верстка проблема явно поболее чем <br> */
+	margin-top:22px;
+	margin-bottom:22px;
+}
+
+.title-button {  /* Для более визуально интересных заголовков над анимациями кораблей в SR1Equipment, также используется как подложка под эмблемы ShuMercs */
+	background-image: linear-gradient(0.5deg,rgba(1,67,125,0.3),rgba(2,12,22,0.5) 3px,rgba(0,0,0,0.3) 30px),linear-gradient(88deg,rgba(1,67,125,1),rgba(15,26,36,1) 3px,rgba(0,0,0,0) 31px);
+	padding:8px; /*Отступ сверху, по бокам, снизу*/
+	border:1px dashed #083159;
+	border-radius:8px;
+	text-align:center;
+	vertical-align:middle;
+	display: inline-block; /* Добавлено для ограничения ширины кнопки */	
+}
+
+/* === Настраиваем оформление кнопок экспорта списка выбранных модов === */
+
+#exportBtn {
+    /* Основные стили */
+    background: #000000;
+    padding: 16px 10px;
+    font-size: 18px;
+    font-weight: 900;
+    color: transparent;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-family: monospace, sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    text-shadow: 0 0 10px rgba(1, 67, 125, 0.3);
+    transition: all 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+    outline: none;
+    will-change: transform, filter;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.8) inset;
+    width: auto;
+    min-width: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+
+    /* Объединенный фоновый градиент */
+    background-image:
+        radial-gradient(circle at 50% 50%, rgba(1, 67, 125, 0.05) 0%, transparent 40%),
+        radial-gradient(circle at 30% 70%, rgba(56, 201, 255, 0.03) 0%, transparent 50%),
+        linear-gradient(135deg, rgba(2, 12, 22, 0.9), rgba(0, 0, 0, 0.95)),
+        url("data:image/svg+xml,%3Csvg width='100' height='100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0,0 L100,100 M100,0 L0,100' stroke='%23000000' stroke-width='0.5' opacity='0.03'/%3E%3C/svg%3E") repeat;
+}
+
+#exportBtn::before {
+	content: '\042D\043A\0441\043F\043E\0440\0442\0020\0441\043F\0438\0441\043A\0430\0020\0432\044B\0431\0440\0430\043D\043D\044B\0445\0020\043C\043E\0434\043E\0432'; /*unicode-escape-последовательность для текста "Экспорт списка модов" на кнопке exportBtn в html потому что css принято cохранять в UTF-8, а страницы мануала сохранены разработчиками игры в windows-1251, при несовпадении ожидаемой браузером кодировки отображались бы кракозябры. Конечно, текст можно было бы написать кириллицей в html, но тогда сломается стиль оформления. Текст "Экспорт списка выбранных модов" на html странице на самом деле, используется лишь как заглушка для верной отрисовки границ кнопки, реальный текст на кнопке указывается в css*/
+    font-family: inherit;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #38C9FF;
+    font-weight: 900;
+    text-shadow: 0 0 15px rgba(56, 201, 255, 0.8);
+    background: linear-gradient(90deg, rgba(1, 67, 125, 0), #38C9FF 30%, rgba(1, 67, 125, 0));
+    background-size: 400% 100%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    animation: textCrack 2.5s ease-in-out infinite alternate;
+    z-index: 2;
+    opacity: 0.8;
+    pointer-events: none;
+    padding: 0 5px;
+    box-sizing: border-box;
+}
+
+#exportBtn::after {
+    content: '';
+    position: absolute;
+    top: -15px;
+    left: -15px;
+    right: -15px;
+    bottom: -15px;
+    border: 1px solid transparent;
+    border-radius: 22px;
+    background: radial-gradient(circle, rgba(56, 201, 255, 0.1) 0%, transparent 70%);
+    box-shadow: 0 0 40px rgba(56, 201, 255, 0.2),
+                0 0 100px rgba(1, 67, 125, 0.15);
+    animation: warpField 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+/* Анимации */
+@keyframes textCrack {
+    0% {
+        background-position: 0% 50%;
+        text-shadow: 0 0 15px rgba(56, 201, 255, 0.8);
+    }
+    50% {
+        background-position: 100% 50%;
+        text-shadow: 0 0 25px rgba(56, 201, 255, 1),
+                    0 0 40px rgba(1, 67, 125, 0.9);
+        transform: scale(1.02) rotate(0.5deg);
+    }
+    100% {
+        background-position: 0% 50%;
+        text-shadow: 0 0 15px rgba(56, 201, 255, 0.7);
+        transform: scale(1) rotate(-0.3deg);
+    }
+}
+
+@keyframes warpField {
+    0%, 100% {
+        transform: scale(1) rotate(0deg);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(1.15) rotate(2deg);
+        opacity: 0.7;
+    }
+}
+
+/* Состояния */
+#exportBtn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow:
+        0 0 20px rgba(56, 201, 255, 0.9),
+        0 0 60px rgba(1, 67, 125, 0.8),
+        0 0 120px rgba(56, 201, 255, 0.6),
+        0 0 200px rgba(255, 255, 255, 0.05) inset;
+    text-shadow: 0 0 25px rgba(56, 201, 255, 1);
+}
+
+#exportBtn:hover::after {
+    opacity: 0.9;
+    animation: warpEcho 2s ease-out infinite;
+}
+
+@keyframes warpEcho {
+    0% { transform: scale(1.15) rotate(2deg); opacity: 0.9; }
+    50% { transform: scale(1.25) rotate(1deg); opacity: 0.6; }
+    100% { transform: scale(1.35) rotate(0deg); opacity: 0; }
+}
+
+#exportBtn:active {
+    transform: translateY(-1px) scale(0.98);
+    box-shadow: 0 0 10px rgba(56, 201, 255, 0.5), inset 0 0 20px rgba(1, 67, 125, 0.5);
+}
+
+/* === Настраиваем оформление таблиц с переключаемыми вкладками === */
+
+.tab {
+	display: none; /* Скрываем вкладки по умолчанию */
+}
+		
+/* Стили для кнопок вкладок */
+.tab-button {
+	background-image: linear-gradient(0.5deg,rgba(1,67,125,0.3),rgba(2,12,22,0.5) 3px,rgba(0,0,0,0.3) 30px),linear-gradient(88deg,rgba(1,67,125,1),rgba(15,26,36,1) 3px,rgba(0,0,0,0) 31px);
+	padding:8px; /*Отступ сверху, по бокам, снизу*/
+	border:1px dashed #083159;
+	border-radius:8px;
+	text-align:center;
+	vertical-align:middle;			
+	cursor: pointer; /* Указатель при наведении */
+	margin-right: 5px; /* Отступ между кнопками */
+	display: inline-block; /* Отображение кнопок в строку */
+}
+		
+/* Стили для активной кнопки вкладки */
+.tab-button.active {
+	background-image: linear-gradient(0.5deg,rgba(1,67,125,0.3),rgba(2,12,22,0.5) 3px,rgba(0,0,0,0.3) 30px),linear-gradient(88deg,rgba(1,67,125,1),rgba(15,26,36,1) 3px,rgba(0,0,0,0) 31px);
+	display:inline-block;
+	color:#38C9FF;
+	border:1px dashed #083159;
+	padding:8px;
+	border-radius:8px;
+	outline:none;
+}
+		
+/* Стили для кнопки вкладки при наведении */
+.tab-button:hover {
+	background-image: linear-gradient(0.5deg,rgba(1,67,125,0.3),rgba(2,12,22,0.5) 3px,rgba(0,0,0,0.3) 30px),linear-gradient(88deg,rgba(1,67,125,1),rgba(15,26,36,1) 3px,rgba(0,0,0,0) 31px);
+	display:inline-block;
+	color:#38C9FF;
+	border:1px dashed #237d9e;
+	box-shadow: 0px 0px 20px 2px #1A889D;
+	padding:8px;
+	border-radius:8px;
+	outline:none;
+}
+		
+/* Стили для содержимого вкладок */
+.tab-content {
+	margin-left: 0px; /* Отступ между кнопками */
+	margin-top: 15px; /* Отступ сверху содержимого */
+	margin-bottom: 20px; /* Отступ сверху содержимого */
+}
+
+/* === Настраиваем оформление спойлера === */
+
+.spoiler-trigger{
+	color: #d4d4d4;
+	text-decoration: none;
+	padding-left: 15px; /*Отступ справа от плюса в спойлере*/
+	background: url("img/toc/spoilernode.gif") no-repeat 0 50%;
+}
+
+.spoiler-trigger.active{
+	background-image: url("img/toc/spoilerminusnode.gif");
+}
+
+.spoiler-trigger>span{
+	border-bottom: 1px dashed #000000; /*Будет ли спойлер подчеркнут*/
+	padding:0 3px; /*Отступ справа от плюса в спойлере*/
+}
+
+.spoiler-trigger:hover>span{
+	border-bottom-style: solid;
+}
+
+.spoiler-block{
+	display: none;
+	padding:24px 0px 0px; /*Отступ от верхнего края развернутого спойлера*/
+}
+
+/* === Настраиваем оформление серий корпусов === */
+
+.hulls-icons-header {  /*шапка таблицы серий корпусов, расшифровка значков, настройка отступов и позиционирования элементов в шапке*/
+	margin-top: 11px;
+	margin-left: 14px;
+	vertical-align: middle;
+	display: inline;
+	font-weight:normal;
+	font-size: 12px;
+	line-height: 1.0;
+}
+
+.hulls-inf {  /*контейнер для свойств серии корпуса*/
+	margin-top: 0px;
+	margin-left: 2px;
+	vertical-align: middle;
+	display: inline;
+	font-weight:normal;
+	font-size: 12px;
+}
+
+.hulls-inf img {  /*задаем размер иконок типов корпусов */
+	height:9px;
+	width:9px;
+}
+
+.hulls-name {  /*контейнер для названия серии корпусов*/
+	margin-top: 0px;
+	margin-bottom: 12px;
+	font-weight:normal;
+	font-size: 12px;
+}
+
+.hulls-c {  /*табличная ячейка, в которую оборачивается графический конструктор серии корпуса, ее иконка и описание, он необходим для их правильного позиционирования*/
+	display: flex; 
+	align-items: center; 
+	box-sizing: border-box;
+}
+
+.hull-s { /*графический контейнер для отрисовки серий корпусов, задний план*/
+	position: relative;
+	margin-top: 26px;
+	margin-left: 6px;
+	margin-bottom: -15px;
+	margin-right: 10px;
+	width: 80px;
+	height: 90px;
+	z-index: 1;
+}
+
+.hull-s-bg { /*выравнивание главной подложки серии корпусов (на которой все слоты открыты), необходимо, чтобы картинка не уезжала в правый нижний угол относительно контейнера выше*/
+	margin-top: -21px;
+	margin-left: -10px;
+	position: absolute;
+	z-index: 100;
+}		
+
+.slot { /*контейнер для любого слота, накладывается сверху основной подложки*/
+	position: absolute;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	z-index: 101;
+}
+		
+/* Слоты оружия/оборудования */
+		
+/* Слот оружия 1 всегда открыт
+	.weapon1-closed {
+	background: url("img/hls/W1_closed.png") no-repeat center; 
+	width: 16px;
+	height: 13px;
+	top: -2px;
+	left: 6px;
+} */
+		
+.weapon2-closed {
+	background: url("img/hls/W2_closed.png") no-repeat center; 
+	width: 15px;
+	height: 13px;
+	top: -2px;
+	left: 23px;
+}
+
+.weapon2-unknown {
+	background: url("img/hls/W2_unknown.png") no-repeat center; 
+	width: 15px;
+	height: 13px;
+	top: -2px;
+	left: 23px;
+	z-index: 0; /* чтобы легло под слой основной формы корабля */
+}
+        
+.weapon3-closed {
+	background: url("img/hls/W3_closed.png") no-repeat center; 
+	width: 18px;
+	height: 13px;
+	top: -2px;
+	left: 38px;
+}
+
+.weapon3-unknown {
+	background: url("img/hls/W3_unknown.png") no-repeat center; 
+	width: 18px;
+	height: 13px;
+	top: -2px;
+	left: 38px;
+	z-index: 0;
+}
+
+.weapon4-closed {
+	background: url("img/hls/W4_closed.png") no-repeat center; 
+	width: 16px;
+	height: 13px;
+	top: -15px;
+	left: 15px;
+}
+
+.weapon4-unknown {
+	background: url("img/hls/W4_unknown.png") no-repeat center; 
+	width: 16px;
+	height: 13px;
+	top: -15px;
+	left: 15px;
+	z-index: 0;
+}
+
+.weapon5-closed {
+	background: url("img/hls/W5_closed.png") no-repeat center; 
+	width: 15px;
+	height: 13px;
+	top: -15px;
+	left: 31px;
+}
+
+.weapon5-unknown {
+	background: url("img/hls/W5_unknown.png") no-repeat center; 
+	width: 15px;
+	height: 13px;
+	top: -15px;
+	left: 31px;
+	z-index: 0;
+}
+
+/* Слот форсажа */
+.forsage-opened {
+	background: url("img/hls/forsage_opened.png") no-repeat center; 
+	width: 14px;
+	height: 15px;
+	top: 11px;
+	left: -10px;
+}
+		
+.forsage-unknown {
+	background: url("img/hls/forsage_unknown.png") no-repeat center; 
+	width: 14px;
+	height: 15px;
+	top: 11px;
+	left: -10px;
+}
+		
+/* Слоты двигателя и топливного бака всегда открыты
+.engine {
+	background-color: blue;
+	width: 12px;
+	height: 13px;
+	top: 16px;
+	left: 3px;
+}
+		
+.fueltank {
+	background-color: blue;
+	width: 12px;
+	height: 13px;
+	top: 32px;
+	left: 3px; 
+} */
+
+.radar-closed {
+	background: url("img/hls/radar_closed.png") no-repeat center; 
+	width: 17px;
+	height: 14px;
+	top: 16px;
+	left: 45px;
+}
+
+.radar-unknown {
+	background: url("img/hls/radar_unknown.png") no-repeat center; 
+	width: 17px;
+	height: 14px;
+	top: 16px;
+	left: 45px;
+	z-index: 0;
+}
+
+.scanner-closed {
+	background: url("img/hls/scanner_closed.png") no-repeat center; 
+	width: 17px;
+	height: 14px;
+	top: 31px;
+	left: 45px;
+}
+
+.scanner-unknown {
+	background: url("img/hls/scanner_unknown.png") no-repeat center; 
+	width: 17px;
+	height: 14px;
+	top: 31px;
+	left: 45px;
+	z-index: 0;
+}
+
+.droid-closed {
+	background: url("img/hls/droid_closed.png") no-repeat center; 
+	width: 17px;
+	height: 13px;
+	top: 49px;
+	left: 5px;
+}
+
+.droid-unknown {
+	background: url("img/hls/droid_unknown.png") no-repeat center; 
+	width: 17px;
+	height: 13px;
+	top: 49px;
+	left: 5px;
+	z-index: 0;
+}
+
+.cargohook-closed {
+	background: url("img/hls/cargohook_closed.png") no-repeat center; 
+	width: 15px;
+	height: 13px;
+	top: 49px;
+	left: 23px;
+}
+
+.cargohook-unknown {
+	background: url("img/hls/cargohook_unknown.png") no-repeat center; 
+	width: 15px;
+	height: 13px;
+	top: 49px;
+	left: 23px;
+	z-index: 0;
+}
+
+.defgenerator-closed {
+	background: url("img/hls/defcenerator_closed.png") no-repeat center; 
+	width: 18px;
+	height: 13px;
+	top: 49px;
+	left: 38px;
+}
+
+.defgenerator-unknown {
+	background: url("img/hls/defcenerator_unknown.png") no-repeat center; 
+	width: 18px;
+	height: 13px;
+	top: 49px;
+	left: 38px;
+	z-index: 0;
+}
+
+.artifact1-closed {
+	background: url("img/hls/A1_closed.png") no-repeat center; 
+	width: 13px;
+	height: 7px;
+	top: 4px;
+	left: -6px;
+}
+
+.artifact2-closed {
+	background: url("img/hls/A2_closed.png") no-repeat center; 
+	width: 13px;
+	height: 8px;
+	top: 4px;
+	left: 55px;
+}
+
+.artifact3-closed {
+	background: url("img/hls/A3_closed.png") no-repeat center; 
+	width: 12px;
+	height: 7px;
+	top: 49px;
+	left: -6px;
+}
+
+.artifact4-closed {
+	background: url("img/hls/A4_closed.png") no-repeat center; 
+	width: 11px;
+	height: 8px;
+	top: 49px;
+	left: 55px;
+}
+
+.artifact1-unknown {
+	background: url("img/hls/A1_unknown.png") no-repeat center; 
+	width: 13px;
+	height: 7px;
+	top: 4px;
+	left: -6px;
+}
+
+.artifact2-unknown {
+	background: url("img/hls/A2_unknown.png") no-repeat center; 
+	width: 13px;
+	height: 8px;
+	top: 4px;
+	left: 55px;
+}
+
+.artifact3-unknown {
+	background: url("img/hls/A3_unknown.png") no-repeat center; 
+	width: 12px;
+	height: 7px;
+	top: 49px;
+	left: -6px;
+}
+
+.artifact4-unknown {
+	background: url("img/hls/A4_unknown.png") no-repeat center; 
+	width: 11px;
+	height: 8px;
+	top: 49px;
+	left: 55px;
+}
+
+/* ======================================= */
+
+.hull-pic img { /* Картинки корпусов в EvoBalance */
+	width:48px;
+}
+
+/* ======================================= */
+
+/* === Настраиваем оформление подсказок об авторах модов при наведении курсора === */
+
+/* Base styles for the element that has a tooltip */
+[data-tooltip],
+.tooltip {
+position: relative;
+}
+
+/* Base styles for the entire tooltip */
+[data-tooltip]:before,
+[data-tooltip]:after,
+.tooltip:before,
+.tooltip:after {
+  position: absolute;
+  visibility: hidden;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
+  filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=0);
+  opacity: 0;
+  -webkit-transition: 
+    opacity 0.2s ease-in-out,
+    visibility 0.2s ease-in-out,
+    -webkit-transform 0.2s cubic-bezier(0.71, 1.7, 0.77, 1.24);
+  -moz-transition:    
+    opacity 0.2s ease-in-out,
+    visibility 0.2s ease-in-out,
+    -moz-transform 0.2s cubic-bezier(0.71, 1.7, 0.77, 1.24);
+  transition:         
+    opacity 0.2s ease-in-out,
+    visibility 0.2s ease-in-out,
+    transform 0.2s cubic-bezier(0.71, 1.7, 0.77, 1.24);
+  -webkit-transform: translate3d(0, 0, 0);
+  -moz-transform:    translate3d(0, 0, 0);
+  transform:         translate3d(0, 0, 0);
+  pointer-events: none;
+}
+
+/* Show the entire tooltip on hover and focus */
+[data-tooltip]:hover:before,
+[data-tooltip]:hover:after,
+[data-tooltip]:focus:before,
+[data-tooltip]:focus:after,
+.tooltip:hover:before,
+.tooltip:hover:after,
+.tooltip:focus:before,
+.tooltip:focus:after {
+  visibility: visible;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=100)";
+  filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=100);
+  opacity: 1;
+}
+
+/* Base styles for the tooltip's directional arrow */
+.tooltip:before,
+[data-tooltip]:before {
+  z-index: 1001;
+  border: 1px dashed rgba(26, 136, 157, 0.9);
+  background: transparent;
+  content: "";
+}
+
+/* Base styles for the tooltip's content area */
+.tooltip:after,
+[data-tooltip]:after {
+  z-index: 1000;
+  padding: 8px;
+  width: auto;
+  background-color: #000000;
+  box-shadow: 0px 0px 22px 3px #1A889D; /*Стильненько! */
+  border: 1px dashed rgba(26, 136, 157, 0.9);
+  border-radius: 10pt;
+  color: #f1f1f1;
+  content: attr(data-tooltip);
+  font-size: 13px;
+  line-height: 1.2;
+}
+
+/* Directions */
+
+/* Top (default) */
+[data-tooltip]:before,
+[data-tooltip]:after,
+.tooltip:before,
+.tooltip:after,
+.tooltip-top:before,
+.tooltip-top:after {
+  bottom: 100%;
+  left: 50%;
+}
+
+[data-tooltip]:before,
+.tooltip:before,
+.tooltip-top:before {
+  margin-left: -6px;
+  margin-bottom: -12px;
+  border-top-color: #000;
+  border-top-color: hsla(0, 0%, 20%, 0.9);
+}
+
+/* Horizontally align top/bottom tooltips */
+[data-tooltip]:after,
+.tooltip:after,
+.tooltip-top:after {
+  margin-left: -80px;
+}
+
+[data-tooltip]:hover:before,
+[data-tooltip]:hover:after,
+[data-tooltip]:focus:before,
+[data-tooltip]:focus:after,
+.tooltip:hover:before,
+.tooltip:hover:after,
+.tooltip:focus:before,
+.tooltip:focus:after,
+.tooltip-top:hover:before,
+.tooltip-top:hover:after,
+.tooltip-top:focus:before,
+.tooltip-top:focus:after {
+  -webkit-transform: translateY(-12px);
+  -moz-transform:    translateY(-12px);
+  transform:         translateY(-12px); 
+}
+
+/* Left */
+.tooltip-left:before,
+.tooltip-left:after {
+  right: 100%;
+  bottom: 50%;
+  left: auto;
+}
+
+.tooltip-left:before {
+  margin-left: 0;
+  margin-right: -12px;
+  margin-bottom: 0;
+  border-top-color: transparent;
+  border-left-color: #000;
+  border-left-color: hsla(0, 0%, 20%, 0.9);
+}
+
+.tooltip-left:hover:before,
+.tooltip-left:hover:after,
+.tooltip-left:focus:before,
+.tooltip-left:focus:after {
+  -webkit-transform: translateX(-12px);
+  -moz-transform:    translateX(-12px);
+  transform:         translateX(-12px); 
+}
+
+/* Bottom */
+.tooltip-bottom:before,
+.tooltip-bottom:after {
+  top: 100%;
+  bottom: auto;
+  left: 50%;
+}
+
+.tooltip-bottom:before {
+  margin-top: -12px;
+  margin-bottom: 0;
+  border-top-color: transparent;
+  border-bottom-color: #000;
+  border-bottom-color: hsla(0, 0%, 20%, 0.9);
+}
+
+.tooltip-bottom:hover:before,
+.tooltip-bottom:hover:after,
+.tooltip-bottom:focus:before,
+.tooltip-bottom:focus:after {
+  -webkit-transform: translateY(12px);
+  -moz-transform:    translateY(12px);
+  transform:         translateY(12px); 
+}
+
+/* Right */
+.tooltip-right:before,
+.tooltip-right:after {
+  bottom: 50%;
+  left: 100%;
+}
+
+.tooltip-right:before {
+  margin-bottom: 0;
+  margin-left: -12px;
+  border-top-color: transparent;
+  border-right-color: #000;
+  border-right-color: hsla(0, 0%, 20%, 0.9);
+}
+
+.tooltip-right:hover:before,
+.tooltip-right:hover:after,
+.tooltip-right:focus:before,
+.tooltip-right:focus:after {
+  -webkit-transform: translateX(12px);
+  -moz-transform:    translateX(12px);
+  transform:         translateX(12px); 
+}
+
+/* Move directional arrows down a bit for left/right tooltips */
+.tooltip-left:before,
+.tooltip-right:before {
+  top: 3px;
+}
+
+/* Vertically center tooltip content for left/right tooltips */
+.tooltip-left:after,
+.tooltip-right:after {
+  margin-left: 0;
+  margin-bottom: -16px;
+}
+
+/* === Настраиваем оформление чекбоксов, через которые пользователь добавляет моды в "избранное" === */
+
+.checkbox-container {
+    display: flex; /* Позволяет оставаться на одной строке */
+    position: relative;
+    margin-right: 10px; /* Добавляем отступ справа для разделения чекбоксов */
+}
+
+.checkbox {
+    appearance: none; /* Убираем стандартный стиль чекбокса */
+    width: 20px; /* Размер чекбокса */
+    height: 20px;
+    border: 1px dashed #005B5C;
+	box-shadow: inset 0 0 5px rgb(0 0 0 / 0.2);
+	border-radius: 6px;
+    background-color: black;
+    cursor: pointer;
+    outline: none; /* Убираем обводку при фокусе */
+    position: relative;
+    transition: background-color 0.3s, border-color 0.3s; /* Плавный переход */
+}
+
+.checkbox:checked {
+    background-color: #002147; /* Цвет фона при нажатом состоянии */
+    border-color: #005B5C; /* Цвет границы при нажатом состоянии */
+}
+
+.checkbox:checked::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 13px; /* Ширина звезды */
+    height: 13px; /* Высота звезды */
+    background-color: transparent; /* Прозрачный фон */
+    transform: translate(-50%, -50%); /* Центрируем звезду */
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 47.94 47.94"><path style="fill:%23FFA500;" d="M26.285,2.486l5.407,10.956c0.376,0.762,1.103,1.29,1.944,1.412l12.091,1.757c2.118,0.308,2.963,2.91,1.431,4.403l-8.749,8.528c-0.608,0.593-0.886,1.448-0.742,2.285l2.065,12.042c0.362,2.109-1.852,3.717-3.746,2.722l-10.814-5.685c-0.752-0.395-1.651-0.395-2.403,0l-10.814,5.685c-1.894,0.996-4.108-0.613-3.746-2.722l2.065-12.042c0.144-0.837-0.134-1.692-0.742-2.285l-8.749-8.528c-1.532-1.494-0.687-4.096,1.431-4.403l12.091-1.757c0.841-0.122,1.568-0.65,1.944-1.412l5.407-10.956C22.602,0.567,25.338,0.567,26.285,2.486z"/></svg>');
+    background-size: contain; /* Подгоняем размер фона */
+    background-repeat: no-repeat; /* Не повторять фоновое изображение */
+}

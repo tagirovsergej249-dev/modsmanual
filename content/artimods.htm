@@ -1,0 +1,1142 @@
+<html><head>
+<script language="Javascript"><!--
+if (self.name=="menu") {location.href="menu.htm"; parent.cont.location="artimods.htm"}
+//--></script>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<link rel="stylesheet" type="text/css" href="styles.css">
+<link rel="stylesheet" type="text/css" href="table.css">
+<SCRIPT language="Javascript"> 
+<!-- 
+if (document.images) 
+{  
+img1on = new Image ;img1off = new Image; 
+img2on = new Image ;img2off = new Image; 
+ 
+img1on.src = "img/back1.gif";img1off.src = "img/back.gif";
+img2on.src = "img/forward1.gif";img2off.src = "img/forward.gif";
+} 
+function img_act(imgName) { 
+if (document.images) 
+{ imgOn = eval (imgName + "on.src"); 
+document [imgName].src = imgOn; } } 
+function img_inact(imgName) { 
+if (document.images) 
+{ imgOff = eval(imgName + "off.src"); 
+document [imgName].src = imgOff; } } 
+//--> 
+</SCRIPT>
+<style type=text/css><!--
+.b  { color:#d00; text-align:center;}
+.g  { color:#da28cb; text-align:center; }
+.place { color: #FFE4C4 }
+//--></style>
+  <!-- jQuery -->
+  <script src="js/jquery-1.10.2.min.js"></script>
+  
+  <!-- checkbox -->
+  <script src="js/checkbox.js"></script>
+
+  <!-- Fotorama -->
+  <link href="fotorama.css" rel="stylesheet">
+  <script src="js/fotorama.js"></script>
+</head>
+
+<body onselectstart="document.selection.empty()" oncontextmenu="return false" bgcolor="#000000" leftmargin="0" topmargin="0" rightmargin="0" bottommargin="0" marginwidth="0" marginheight="0">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr> 
+<td width="15"> </td>
+<td class="topnav"> 
+<div align="left"><a href="beginning.htm" onClick=parent.delay() hidefocus="true">Справочник</a> &gt; Arti mods Pack
+</div>
+</td>
+<td class="topnav" width="20">&nbsp;</td>
+<td class="topnav" width="79" valign="top"><a href="fairansvision.htm" onMouseOver="img_act('img1')" onMouseOut="img_inact('img1')" onClick=parent.delay() hidefocus="true"><img src="img/back.gif" width="79" height="20" name="img1" border="0" alt="Назад"></a></td>
+<td class="topnav" width="79" valign="top"><a href="miscellaneous.htm" onMouseOver="img_act('img2')" onMouseOut="img_inact('img2')" onClick=parent.delay() hidefocus="true"><img src="img/forward.gif" width="79" height="20" name="img2" alt="Вперед" border="0"></a></td>
+<td class="topnav" width="25">&nbsp;</td>
+</tr>
+</table>
+<br><br> <!-- Конец верхней панели -->
+<table width="95%" border="0" cellspacing="0" cellpadding="0"> <!-- Нет информации, почему тег оставлен открытым, но без него отступа слева и справа не будет. Так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<tr> <!-- Нет информации, почему тег оставлен открытым, влияния на функционал не оказывает. Но так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<td width="5%" valign="top"><img src="img/spacer.gif" width="25" height="1"></td> <!-- Регулируем сдвиг колонок вправо -->
+<td><span class="title2">Arti mods Pack</span> (457 мб.)<br><br>
+Данный модпак возможно использовать. Но в случае возникновения багов при игре, техническая помощь со стороны команды сервера не гарантируется.<br><br><button id="exportBtn">Экспорт списка выбранных модов</button><br><!-- Начальная td -->
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td><p class="place"></p></td>
+<td><p class="place"></p></td></tr>
+<tr><td valign="top">
+• <a href=#artidesigndepartment hidefocus="true">ArtiDesignDepartment</a><br>
+• <a href=#artiuniqueshipspack hidefocus="true">ArtiUniqueShipsPack</a><br>
+• <a href=#artiuniqueshipspackplus hidefocus="true">ArtiUniqueShipsPackPlus</a><br></td>
+</tr>
+</table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9"> <!-- Сепаратор из точек, отделяющий раздел якорей модов от всех прочих ячеек с заголовками и описаниями модов, которые идут ниже -->
+<tr> <!-- Начальный tr НЕ ТРОГАТЬ! -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0"> <!-- Используется как отступ на ячейкой 1, чтобы сепаратор из точек, расположенный на заглавием ячейки 1, не уехал на само заглавие -->
+</table>
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=artidesigndepartment class="tooltip-right" data-tooltip="Авторы:&nbsp;Huk,&nbsp;MLG&nbsp;кошка,&nbsp;Klaxons,&nbsp;Elemental&nbsp;Games,&nbsp;Fairan,&nbsp;Arti">ArtiDesignDepartment</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_artidesigndepartment" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<div align="left"> 
+<video loop autoplay muted playsinline style="margin-top:6px">
+<source src="webm/artimods_artidesigndepartment_constburo.webm" type="video/webm"/>
+</video>
+</div>
+Добавляет новую базу - <span class="beige">Конструкторское Бюро</span>.<br>
+Конструкторское Бюро позволяет крафтить своё оборудование, оружие и корпуса.<br><br>
+При этом, их характеристики, бонусы или дебаффы вы выбираете сами.<br>
+На каждый параметр рассчитывается собственная цена. Помимо обычных кредитов, могут требоваться и другие ресурсы (Ниргенд Азур, НаН, ноды, роскошь, оружие, техника, вещества и прочее). Кроме того, проектирование потребует и определенного количества времени.<br><br>
+Также в магазине КБ можно приобрести корабли, оружие и оборудование более высокого тех. уровня чем в любом другом месте (а также со вставленными микромодулями).<br><br>
+Чтобы получить доступ к услугам базы, необходимо иметь более 1 млн. на счету (эти средства не спишутся, они необходимы как "подтверждение состоятельности").<br><br>
+Кроме того, с момента получения вами клиентской карты, база будет <span class="beige">ежемесячно списывать с вашего счета 10000 cr.</span><br>
+Если на счету окажется недостаточно средств для следующего списания, в доступе к услугам будет отказано.<br><br>
+База появляется спустя пару лет в любой системе коалиции/пиратов (кроме скрытого сектора), если в ней меньше 3 станций.<br>
+Если ее уничтожат, через некоторое время она будет построена вновь.<br><br>
+<span class="title-blue">Микромодули</span><br><br>
+<div style="margin-bottom:6px;">
+<img src="img/mm/artimods_mm_black.png" width="28" height="28" style="margin-right:5px;"><img src="img/mm/artimods_mm_black_grey.png" width="28" height="28" style="margin-right:5px;"><img src="img/mm/artimods_mm_black_white.png" width="28" height="28"><img src="img/mm/artimods_mm_gold_black.png" width="28" height="28" style="margin-right:5px;"><img src="img/mm/artimods_mm_gold_grey.png" width="28" height="28" style="margin-right:5px;"><img src="img/mm/artimods_mm_gold_white.png" width="28" height="28"><br></div>
+<a href="mmtables.htm#artidesigndepartment" target="_blank" hidefocus="true">Микромодули</a> компании "Stellar" (продаются в Конструкторском бюро за ресурс "Ниргенд Азур").<br><br>
+<span class="title-blue">Stellar</span>
+<table style="margin-top:9px; margin-bottom:15px;" cellspacing=0 cellpadding=0>
+	<tr>
+		<td><div align="center"><img src="img/emb/artimods_artidesigndepartment_stellar.png" width="31" height="23"></div></td>
+		<td width=26px></td>
+		<td>Все оборудование в Конструкторском бюро продается c маркировкой данного производителя.<br>
+		К нему не подходят другие микромодули, кроме микромодулей компании "Stellar".
+		</td>
+	</tr>
+</table>
+<span class="title-blue">Чертежи</span>
+<table style="margin-top:9px; margin-bottom:15px;" cellspacing=0 cellpadding=0>
+	<tr>
+		<td><div align="center"><img src="img/artimods_artidesigndepartment_blueprint.png" width="38" height="38"></div></td>
+		<td width=20px></td>
+		<td>Можно получить в Колесе фортуны, при уничтожении некоторых npc или исследуя незаселённые планеты.<br>
+		Если сдать данные чертежи в Конструкторское Бюро, то можно создавать оборудование, оружие и корабли на их основе.<br>
+		</td>
+	</tr>
+</table>
+<span class="title-blue">Колесо фортуны</span>
+<table style="margin-top:9px; margin-bottom:15px;" cellspacing=0 cellpadding=0>
+	<tr>
+		<td><div align="center"><img src="img/wheel.jpg" width="38" height="38"></div></td>
+		<td width=20px></td>
+		<td>Рулетка, в которую можно выиграть случайные призы (деньги, товары, чертежи, артефакты и так далее).<br>
+		Для игры понадобится ресурс "Ниргенд Азур". Число игр, которые можно провести каждый месяц, ограничено (5).
+		</td>
+	</tr>
+</table>
+<span class="title-blue">Ниргенд Азур</span>
+<div class="div-video" div align="left" style="margin-top:6px; margin-bottom:2px">
+<table>
+	<tr>
+		<td>
+		<video loop autoplay muted playsinline width="38" height="38">
+		<source src="webm/artimods_artidesigndepartment_nirgendazur.webm" video/webm"/>
+		</video>
+		</td>
+		<td width="9">
+		</td>
+		<td>Новый ресурс, добавленный в моде. Может требоваться при проектировании.<br>
+		Его можно получить, уничтожая флагманы и берторы или покупая в Бюро кейсы.<br>
+		Также он самостоятельно "накапливается" на кораблях размером более 2000 при гиперперелетах.<br>
+		Однако, при этом он попадает не в трюм, а невидимым для игрока образом "прилипает к обшивке".<br>
+		Собрать накопленный ресурс с корпуса можно, обратившись в Бюро (в отдел переработки).
+		</td>
+	</tr>
+</table>
+</div>
+<span class="title-blue">НаН</span>
+<table style="margin-top:9px; margin-bottom:15px;" cellspacing=0 cellpadding=0>
+	<tr>
+		<td><div align="center"><img src="img/artimods_artidesigndepartment_nan.png" width="38" height="38"></div></td>
+		<td width=20px></td>
+		<td>Новый ресурс, добавленный в моде. Может требоваться при проектировании.<br>
+		Его можно получить, сдавая ЧД (без расы-производителя) оборудование в отдел переработки в Конструкторском Бюро.<br>
+		</td>
+	</tr>
+</table>
+Помимо этого, на станции можно перерабатывать и оборудование доминаторов - в <span class="beige">ноды</span>, а оборудование клисан (из мода <a href=universe_shusrangers.htm#shuklissan hidefocus="true">ShuKlissan</a>) - в <span class="beige">протоплазму</span>.<br>
+Количество ресурса, который можно получить, зависит от целостности перерабатываемого оборудования.<br><br>
+<span class="title-blue">Кейсы</span>
+<div class="div-video" div align="left" style="margin-top:8px; margin-bottom:14px;">
+<table>
+	<tr>
+		<td>
+		<img src="img/artimods_artidesigndepartment_blue.png" width="30" height="32">
+		<img src="img/artimods_artidesigndepartment_pink.png" width="32" height="32">
+		<img src="img/artimods_artidesigndepartment_green.png" width="32" height="32">
+		<img src="img/artimods_artidesigndepartment_yellow.png" width="32" height="32">
+		<img src="img/artimods_artidesigndepartment_orange.png" width="32" height="32">
+		<img src="img/artimods_artidesigndepartment_purple.png" width="32" height="32">
+		</td>
+	</tr>
+</table>
+</div>
+"Лутбоксы", в которых содержится случайное количество ресурса "Ниргенд Азур".<br>
+Можно приобрести в магазине Бюро за кредиты.<br><br>
+<span class="title-blue">Крипторы</span>
+<div class="div-video" div align="left" style="margin-top:8px; margin-bottom:14px;">
+<table>
+	<tr>
+		<td>
+		<img src="img/artimods_artidesigndepartment_accessory0.png" width="34" height="37">
+		<img src="img/artimods_artidesigndepartment_accessory2.png" width="37" height="37" style="margin-right:2px">
+		<img src="img/artimods_artidesigndepartment_accessory1.png" width="37" height="37">
+		</td>
+	</tr>
+</table>
+</div>
+Предметы с <span class="beige">отрицательной массой</span>, увеличивающие свободное место на корабле за счет своего нахождения в трюме.<br>
+Можно приобрести в магазине Бюро за кредиты и "Ниргенд Азур" (кольцо "Султан", амулет "Странник" и браслет "Аластор").<br>
+После покупки их можно улучшать, однако, общая емкость крипторов не может превышать 500 ед.<br><br>
+<span class="title-blue">Корпус "Стеллар" (без специализации)</span><br><br>
+<table style="margin-top:0px; margin-bottom:12px">
+	<tr>
+		<td><video loop autoplay muted playsinline>
+		<source src="webm/artimods_artidesigndepartment_hull_neutral.webm" type="video/webm"/>
+		</video>
+		</td>
+		<td width=12px></td>
+		<td>Обычный корпус.<br>
+		Можно найти в магазине Бюро.
+		</td>
+	</tr>
+</table>
+
+<span class="title-blue">Корпус "Стеллар" (военный)</span><br><br>
+<table style="margin-top:0px; margin-bottom:12px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/artimods_artidesigndepartment_hull_war.webm" type="video/webm"/>
+</video>
+</td>
+<td width=12px></td>
+<td>Можно найти в магазине Бюро.<br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость двигателя:</span></td>
+		<td>-150 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность радара:</span></td>
+		<td>-1000</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила энерг. оружия:</span></td>
+		<td>+10 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила оскол. оружия:</span></td>
+		<td>+10 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила ракетн. оружия:</span></td>
+		<td>+10 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность стрельбы:</span></td>
+		<td>+10 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Генератор поля:</span></td>
+		<td>+5%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность захвата:</span></td>
+		<td>-100 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность захвата:</span></td>
+		<td>-100 ед.</td>
+	</tr>
+</table>
+</div><br>
+</td>
+</tr>
+</table>
+
+<span class="title-blue">Корпус "Стеллар" (мирный)</span><br><br>
+<table style="margin-top:0px; margin-bottom:12px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/artimods_artidesigndepartment_hull_mir.webm" type="video/webm"/>
+</video>
+</td>
+<td width=12px></td>
+<td>Можно найти в магазине Бюро.<br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость двигателя:</span></td>
+		<td>+200 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность прыжка:</span></td>
+		<td>+10 пк.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность радара:</span></td>
+		<td>+1500</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность сканера:</span></td>
+		<td>+15%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила энерг. оружия:</span></td>
+		<td>-30 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила оскол. оружия:</span></td>
+		<td>-30 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила ракетн. оружия:</span></td>
+		<td>-30 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность стрельбы:</span></td>
+		<td>-50 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Генератор поля:</span></td>
+		<td>-10%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность захвата:</span></td>
+		<td>+150 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность захвата:</span></td>
+		<td>+150 ед.</td>
+	</tr>
+</table>
+</div><br>
+</td>
+</tr>
+</table>
+
+<div class="title-padding"><table width="442" border="0" cellspacing="0" cellpadding="0" height="18" background="img/title.gif">
+<tr><td class="title-blue">&nbsp;&nbsp; Аркон "Стеллар"</td></tr></table>
+</div>
+<table style="margin-top:4px; margin-bottom:2px">
+	<tr>
+		<td><video loop autoplay muted playsinline>
+		<source src="webm/artimods_artidesigndepartment_splinter2.webm" type="video/webm"/>
+		</video>
+		</td>
+		<td width=12px></td>
+		<td>Один из вариантов внешнего вида спроектированного оружия.<br><br>
+		</td>
+	</tr>
+</table>
+
+<div class="title-padding"><table width="442" border="0" cellspacing="0" cellpadding="0" height="18" background="img/title.gif">
+<tr><td class="title-blue">&nbsp;&nbsp; Джавелин "Стеллар"</td></tr></table>
+</div>
+<table style="margin-top:4px; margin-bottom:2px">
+	<tr>
+		<td><video loop autoplay muted playsinline>
+		<source src="webm/artimods_artidesigndepartment_torpedo.webm" type="video/webm"/>
+		</video>
+		</td>
+		<td width=12px></td>
+		<td>Один из вариантов внешнего вида спроектированного оружия.<br>
+		</td>
+	</tr>
+</table>
+
+<div class="title-padding"><table width="442" border="0" cellspacing="0" cellpadding="0" height="18" background="img/title.gif">
+<tr><td class="title-blue">&nbsp;&nbsp; Собуг "Стеллар"</td></tr></table>
+</div>
+<table style="margin-top:4px; margin-bottom:2px">
+	<tr>
+		<td><video loop autoplay muted playsinline>
+		<source src="webm/artimods_artidesigndepartment_splinter.webm" type="video/webm"/>
+		</video>
+		</td>
+		<td width=12px></td>
+		<td>Один из вариантов внешнего вида спроектированного оружия.<br><br>
+		</td>
+	</tr>
+</table>
+
+<div class="title-padding"><table width="442" border="0" cellspacing="0" cellpadding="0" height="18" background="img/title.gif">
+<tr><td class="title-blue">&nbsp;&nbsp; Стингер "Стеллар"</td></tr></table>
+</div>
+<table style="margin-top:4px; margin-bottom:2px">
+	<tr>
+		<td><video loop autoplay muted playsinline>
+		<source src="webm/artimods_artidesigndepartment_energo_rocket75.webm" type="video/webm"/>
+		</video>
+		</td>
+		<td width=12px></td>
+		<td>Один из вариантов внешнего вида спроектированного оружия.<br><br>
+		</td>
+	</tr>
+</table>
+
+<div class="title-padding"><table width="442" border="0" cellspacing="0" cellpadding="0" height="18" background="img/title.gif">
+<tr><td class="title-blue">&nbsp;&nbsp; Энерговортекс "Стеллар"</td></tr></table>
+</div>
+<table style="margin-top:4px; margin-bottom:2px">
+	<tr>
+		<td><video loop autoplay muted playsinline>
+		<source src="webm/artimods_artidesigndepartment_energo_aoe75.webm" type="video/webm"/>
+		</video>
+		</td>
+		<td width=12px></td>
+		<td>Один из вариантов внешнего вида спроектированного оружия.<br><br>
+		</td>
+	</tr>
+</table>
+
+<div class="title-padding"><table width="442" border="0" cellspacing="0" cellpadding="0" height="18" background="img/title.gif">
+<tr><td class="title-blue">&nbsp;&nbsp; Энергокопьё "Стеллар"</td></tr></table>
+</div>
+<table style="margin-top:4px; margin-bottom:2px">
+	<tr>
+		<td><video loop autoplay muted playsinline>
+		<source src="webm/artimods_artidesigndepartment_energolance.webm" type="video/webm"/>
+		</video>
+		</td>
+		<td width=12px></td>
+		<td>Один из вариантов внешнего вида спроектированного оружия.<br><br>
+		</td>
+	</tr>
+</table>
+
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/artimods_artidesigndepartment_1.jpg">
+		<img src="img/artimods_artidesigndepartment_2.jpg">
+		<img src="img/artimods_artidesigndepartment_3.jpg">
+		<img src="img/artimods_artidesigndepartment_4.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=artiuniqueshipspack class="tooltip-right" data-tooltip="Авторы:&nbsp;Klaxons,&nbsp;Arti,&nbsp;MLG&nbsp;кошка">ArtiUniqueShipsPack</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_artiuniqueshipspack" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет <span class="beige">7</span> новых корпусов с уникальными особенностями и условиями получения.<br>
+<table style="margin-top:14px; margin-bottom:20px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=20px></td>
+<td><span class="redbeige"><b>Мод давно не обновлялся.<br>
+Получение некоторых корпусов или их особенности могут и вовсе не работать!</b></span></td>
+</tr>
+</table>
+
+<span class="title-blue">Авианосец "Друг"</span><br><br>
+<table style="margin-top:0px; margin-bottom:12px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/artimods_artiuniqueshippack_friend_hull.webm" type="video/webm"/>
+</video>
+</td>
+<td width=12px></td>
+<td>Условия получения: 5-й ГТУ, состоять в пиратском клане и иметь звание не ниже "Атамана".<br>
+Также необходимо собственноручно уничтожить не менее 100 доминаторов, 20 военных Коалиции, и поучаствовать в освобождении не менее 5 систем.<br>
+При соблюдении этих условий, корпус можно приобрести на доминионе.<br><br>
+Бонусы корпуса работают только для: <div class=emblem-text><img src="img/emb/pirateclan.png"></div><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td colspan="2" style="text-align:left"><span class="nametop">
+		Прочность: 2000<br>
+		Броня: 7<br>
+		Cильная сопр. к оскол. урону.<br>
+		Небольшая уязв. к ракетн. урону.<br><br>
+		Стоимость: 10000000 cr.<br><br>
+		Несовместим с микромодулями.<br>
+		Не может быть улучшен на научной базе.<br><br>
+		Нет слота форсажа.<br><br>
+		Особые способности:<br><br>
+		Выпускает 4-6 пиратов каждые 10 дней<br>
+		+1 за каждые 2 лидерства и обаяния<br>
+		+1 за каждый доминион<br><br>
+		Выпускает ракетную завесу в 360 ракет<br>
+		на всю карту уроном 1-1 раз в 30 дней</span></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык точности:</span></td>
+		<td>-3</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык маневренности:</span></td>
+		<td>-3</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность прыжка:</span></td>
+		<td>-20 пк.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Генератор поля:</span></td>
+		<td>+5%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность радара:</span></td>
+		<td>+1500</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность сканера:</span></td>
+		<td>+15%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Эффективность дроида:</span></td>
+		<td>+25 ед.</td>
+	</tr>
+</table>
+</div><br>
+</td>
+</tr>
+</table>
+
+<span class="title-blue">Боевой корабль "Кулак Брогга"</span><br><br>
+<table style="margin-top:0px; margin-bottom:12px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/artimods_artiuniqueshippack_fist_of_brogg_hull.webm" type="video/webm"/>
+</video>
+</td>
+<td width=12px></td>
+<td>Условия получения: быть малоком на стороне Коалиции.<br>
+Также необходимо получить звание "Капитан", уничтожить не менее 100 доминаторов.<br>
+И получить хотя бы одну медаль "Калкитовый наконечник", "Убойный удар" или "Табель воина".<br>
+При соблюдении этих условий, корпус можно приобрести на военной базе.<br><br>
+Бонусы корпуса работают только для: <div class=emblem-text><img src="img/emb/maloc.png"></div><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td colspan="2" style="text-align:left"><span class="nametop">
+		Прочность: 1337<br>
+		Броня: 8<br>
+		Cредняя сопр. к энерг. и оскол. урону.<br>
+		Небольшая сопр. к ракетн. урону.<br><br>
+		Стоимость: 2000000 cr.<br><br>
+		Особые способности:<br><br>
+		5% шанс игнорировать защиту цели при выстреле.<br><br>
+		Раз в 30 дней на 3 хода орудия<br>
+		стреляют с макс. навыком точности.</span></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык точности:</span></td>
+		<td>+3</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык обаяния:</span></td>
+		<td>+2</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык лидерства:</span></td>
+		<td>+2</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость двигателя:</span></td>
+		<td>+300 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Генератор поля:</span></td>
+		<td>+10%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность радара:</span></td>
+		<td>-500</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность сканера:</span></td>
+		<td>-5%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность захвата:</span></td>
+		<td>-50 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила энерг. оружия:</span></td>
+		<td>+20 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила оскол. оружия:</span></td>
+		<td>+20 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила ракетн. оружия:</span></td>
+		<td>+20 ед.</td>
+	</tr>
+</table>
+</div><br>
+</td>
+</tr>
+</table>
+
+<span class="title-blue">Бомбардировщик "Зион"</span><br><br>
+<table style="margin-top:0px; margin-bottom:12px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/artimods_artiuniqueshippack_zion.webm" type="video/webm"/>
+</video>
+</td>
+<td width=12px></td>
+<td>Условия получения: 6-й ГТУ, быть пеленгом на стороне Коалиции.<br>
+Также необходимо получить звание "Истребитель", уничтожить не менее 150 доминаторов и 50 пиратов.<br>
+При соблюдении этих условий, корпус можно приобрести на <a href=universe_expansion.htm#exptc hidefocus="true">технологическом центре</a>.<br><br>
+Бонусы корпуса работают только для: <div class=emblem-text><img src="img/emb/peleng.png"></div><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td colspan="2" style="text-align:left"><span class="nametop">
+		Прочность: 1100<br>
+		Броня: 3<br>
+		Cредняя сопр. к ракетн. урону.<br>
+		Небольшая сопр. к энерг. урону.<br><br>
+		Стоимость: 1500000 cr.<br><br>
+		Особые способности:<br><br>
+		Раз в 30 дней уменьшает до 0 броню врага,<br>
+		находящегося в радиусе 500</span></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык точности:</span></td>
+		<td>+1</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык маневренности:</span></td>
+		<td>+1</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость двигателя:</span></td>
+		<td>+100 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Броня корпуса:</span></td>
+		<td>+3 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Генератор поля:</span></td>
+		<td>+3%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость ракет:</span></td>
+		<td>+200 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность стрельбы:</span></td>
+		<td>+70 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила оскол. оружия:</span></td>
+		<td>+30 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила ракетн. оружия:</span></td>
+		<td>+20 ед.</td>
+	</tr>
+</table>
+</div><br>
+</td>
+</tr>
+</table>
+
+<span class="title-blue">Истребитель "Сабля"</span><br><br>
+<table style="margin-top:0px; margin-bottom:12px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/artimods_artiuniqueshippack_saber.webm" type="video/webm"/>
+</video>
+</td>
+<td width=12px></td>
+<td>Условия получения: быть человеком на стороне Коалиции.<br>
+Также необходимо получить звание "Капитан", освободить не менее 6 систем в пользу Коалиции.<br>
+Победить хотя бы в 3 планетарных боях и как минимум 1 раз попасть в список лучших рейнджеров в качестве "Отличившегося воина".<br>
+При соблюдении этих условий, корпус можно приобрести на военной базе.<br><br>
+Бонусы корпуса работают только для: <div class=emblem-text><img src="img/emb/people.png"></div><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td colspan="2" style="text-align:left"><span class="nametop">
+		Прочность: 800 (1300 после апгрейда на 8 ГТУ)<br>
+		Броня: 3<br>
+		Небольшая сопр. к оскол. и энерг. урону.<br><br>
+		Стоимость: 2000000 cr.<br><br>
+		Особые способности:<br><br>
+		25% шанс увернуться от снарядов<br>
+		50% шанс увернуться от огня (активируемая способность),<br>
+		однако, это ломает двигатель почти сразу.</span></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык маневренности:</span></td>
+		<td>+3</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость двигателя:</span></td>
+		<td>+100 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Броня корпуса (станд./после апгрейда на 8 ГТУ):</span></td>
+		<td>+4 ед. (+9 ед.)</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Генератор поля:</span></td>
+		<td>-15%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила энерг. оружия <br>(бонус появится только после апгрейда на 8 ГТУ):</span></td>
+		<td>+25 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила оскол. оружия <br>(бонус появится только после апгрейда на 8 ГТУ):</span></td>
+		<td>+25 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила ракетн. оружия <br>(бонус появится только после апгрейда на 8 ГТУ):</span></td>
+		<td>+25 ед.</td>
+	</tr>
+</table>
+</div><br>
+</td>
+</tr>
+</table>
+
+<span class="title-blue">Корпус "Торнадо"</span><br><br>
+<table style="margin-top:0px; margin-bottom:12px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/artimods_artiuniqueshippack_tornado.webm" type="video/webm"/>
+</video>
+</td>
+<td width=12px></td>
+<td>Условия получения: состоять в пиратском клане и иметь звание не ниже "Барона".<br>
+Также необходимо собственноручно уничтожить не менее 3 берторов и 3 линкоров или 3 фрегатов (из мода <a href=universe_evolution.htm#evoarmada hidefocus="true">EvoArmada</a>).<br>
+При соблюдении этих условий, корпус можно приобрести на доминионе.<br><br>
+Бонусы корпуса работают только для: <div class=emblem-text><img src="img/emb/pirateclan.png"></div><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td colspan="2" style="text-align:left"><span class="nametop">
+		Прочность: 1984<br>
+		Броня: 8<br><br>
+		Стоимость: 15000000 cr.<br><br>
+		Несовместим с микромодулями.<br>
+		Не может быть улучшен на научной базе.<br><br>
+		Особые способности:<br><br>
+		Телепортация раз в 15 дней (2000 дальности)<br>
+		в направлении носа корабля.<br><br>
+		Может каждый ход менять собст. восприимчивость<br>
+		под любой нужный тип урона (э/о/р).</span></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык точности:</span></td>
+		<td>+2</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык маневренности:</span></td>
+		<td>+2</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык обаяния:</span></td>
+		<td>+3</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык лидерства:</span></td>
+		<td>+3</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык техники:</span></td>
+		<td>-3</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык торговли:</span></td>
+		<td>-6</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность прыжка:</span></td>
+		<td>-20 пк.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Эффективность дроида:</span></td>
+		<td>-30 ед.</td>
+	</tr>
+</table>
+</div><br>
+</td>
+</tr>
+</table>
+
+<span class="title-blue">Пиратский линкор "Технотрон"</span><br><br>
+<table style="margin-top:0px; margin-bottom:12px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/artimods_artiuniqueshippack_technotron.webm" type="video/webm"/>
+</video>
+</td>
+<td width=12px></td>
+<td>Условия получения: состоять в пиратском клане и иметь звание не ниже "Головореза".<br>
+Также необходимо пройти не менее 3 планетарных боев, поучаствовать в освобождении не менее 5 систем.<br>
+<span class="beige">Допустить</span> столкновение астероида с планетой в моде <a href=universe_expansion.htm#expphysgun hidefocus="true">ExpPhysGun</a> и сдать секретный кейс на пиратский доминион по заданию в моде <a href=universe_expansion.htm#expacryn hidefocus="true">ExpAcryn</a>.<br>
+При соблюдении этих условий, корпус можно приобрести на доминионе.<br><br>
+Бонусы корпуса работают только для: <div class=emblem-text><img src="img/emb/pirateclan.png"></div><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td colspan="2" style="text-align:left"><span class="nametop">
+		Прочность: 2000<br>
+		Броня: 10<br>
+		Cильная сопр. к оскол. и ракетн. урону.<br><br>
+		Стоимость: 10000000 cr.<br><br>
+		Несовместим с микромодулями.<br>
+		Не может быть улучшен на научной базе.<br><br>
+		Нет слотов артефактов и форсажа.<br><br>
+		Особые способности:<br><br>
+		Каждые 30 дней дается случайная<br>
+		программа против доминаторов.<br><br>
+		Раз в 30 дней позволяет стрелять на дальность<br>
+		2000 ЭМП или оглушающей бомбой (из мода <a href=universe_expansion.htm#exparts hidefocus="true">ExpArts</a>)<br>
+		Оглушение действует 3 дня, но при этом игрок<br>
+		получает дебаффы:<br><br>
+		Скорость: -300 ед.<br>
+		Дальность радара: -1000<br>
+		Генератор поля: -10%</span><br><br></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык маневренности:</span></td>
+		<td>-2</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык техники:</span></td>
+		<td>+4</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Генератор поля:</span></td>
+		<td>+10%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность стрельбы:</span></td>
+		<td>+70 ед.</td>
+	</tr>
+</table>
+</div><br>
+</td>
+</tr>
+</table>
+
+<span class="title-blue">Секретный исследовательский корабль "Артимида"</span><br><br>
+<table style="margin-top:0px; margin-bottom:12px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/artimods_artiuniqueshippack_artemida.webm" type="video/webm"/>
+</video>
+</td>
+<td width=12px></td>
+<td>ЧД-корпус (без расы-производителя). <br><br>
+Условия получения: полностью исследовать как минимум 20 незаселённых планет.<br>
+Также необходимо получить <a href=universe_expansion.htm#expscienceranks hidefocus="true">научное звание</a> не ниже "Кандидата наук".<br>
+После этого на одной из планет может сгенерироваться особый предмет "Неизвестная инопланетная сфера".<br>
+Сферу необходимо доставить на <a href=universe_expansion.htm#exptc hidefocus="true">Технологический центр</a>.<br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td colspan="2" style="text-align:left"><span class="nametop">
+		Прочность: 1987<br>
+		Броня: 5<br>
+		Сильная сопротивл. ракетн./оск. урону.<br>
+		Небольшая сопротивл. энерг. урону.<br><br>
+		Стоимость: 2500000 cr.<br><br>
+		Несовместим с микромодулями.<br>
+		Не может быть улучшен на научной базе.<br><br>
+		3 слота под оружие.<br><br>
+		Особые способности:<br><br>
+		Выстрел из 2х рейлганов раз в 15 дней<br>
+		(500 урона, 1000 дальности)<br><br>
+		Бессмертие на 1 ход раз в 30 дней</span></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык маневренности:</span></td>
+		<td>+2</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык техники:</span></td>
+		<td>+3</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык точности:</span></td>
+		<td>-2</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык обаяния:</span></td>
+		<td>-6</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык лидерства:</span></td>
+		<td>-6</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость двигателя:</span></td>
+		<td>+500 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Генератор поля:</span></td>
+		<td>+5%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Масса корабля:</span></td>
+		<td>-25%</td>
+	</tr>
+</table>
+</div><br>
+</td>
+</tr>
+</table>
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=artiuniqueshipspackplus class="tooltip-right" data-tooltip="Авторы:&nbsp;Klaxons,&nbsp;Arti,&nbsp;MLG&nbsp;кошка">ArtiUniqueShipsPackPlus</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_artiuniqueshipspackplus" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет <span class="beige">3</span> новых корпуса с уникальными особенностями и условиями получения.<br>
+<table style="margin-top:14px; margin-bottom:20px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=20px></td>
+<td><span class="redbeige"><b>Мод давно не обновлялся.<br>
+Получение некоторых корпусов или их особенности могут и вовсе не работать!</b></span></td>
+</tr>
+</table>
+
+<span class="title-blue">Корпус "Игнирув"</span><br><br>
+<table style="margin-top:0px; margin-bottom:12px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/artimods_artiuniqueshippack_igniruv.webm" type="video/webm"/>
+</video>
+</td>
+<td width=12px></td>
+<td>Условия получения: быть гаальцем на стороне Коалиции, 4-й ГТУ.<br>
+<a href=universe_expansion.htm#expscienceranks hidefocus="true">Научное звание</a> не ниже "Магистра".<br>
+При соблюдении этих условий, доступ к изучению данного корпуса появится на планете Гаалдок.<br><br>
+Бонусы корпуса работают только для: <div class=emblem-text><img src="img/emb/gaal.png"></div><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td colspan="2" style="text-align:left"><span class="nametop">
+		Прочность: 2500<br>
+		Броня: 25<br>
+		Cильная сопр. к энерг. урону.<br>
+		Небольшая уязв. к оскол. урону.<br>
+		Средняя уязв. к ракетн. урону.<br><br>
+		Стоимость: 5000000 cr.<br><br>
+		Не может быть улучшен на научной базе.<br><br>
+		Особые способности:<br><br>
+		Атакует чистым уроном всех в радиусе 1000<br>
+	    (включая союзников).<br><br>
+		В это время получает иммунитет к ракетному и<br>
+		осколочному урону, но 200% уязв. к энергетическому.<br><br>
+		Постоянная скорость: 1000.<br><br>
+		Дроид: не способен ремонтировать корпус.<br><br>
+		Радар: не работает.<br><br>
+		Дроп: уничтожается</span></td>
+	</tr>
+</table>
+</div><br>
+</td>
+</tr>
+</table>
+
+<span class="title-blue">Пиратский дредноут "Оплот"</span><br><br>
+<table style="margin-top:0px; margin-bottom:12px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/artimods_artiuniqueshippack_bulwark.webm" type="video/webm"/>
+</video>
+</td>
+<td width=12px></td>
+<td>Условия получения: быть на стороне пиратов.<br>
+Также необходимо получить звание "Хан", уничтожить не менее 200 доминаторов и поучаствовать в освобождении не менее 10 систем.<br>
+При соблюдении этих условий, корпус можно приобрести на доминионе.<br><br>
+Бонусы корпуса работают только для: <div class=emblem-text><img src="img/emb/pirateclan.png"></div><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td colspan="2" style="text-align:left"><span class="nametop">
+		Прочность: 2500<br>
+		Броня: 15<br>
+		Cильная сопр. к оскол. урону.<br>
+		Cредняя сопр. к ракетн. урону.<br>
+		Небольшая сопр. к энерг. урону.<br><br>
+		Стоимость: 20000000 cr.<br><br>
+		Несовместим с микромодулями.<br>
+		Не может быть улучшен на научной базе.<br><br>
+		Нет слотов артефактов и форсажа.<br><br>
+		Особые способности:<br><br>
+		На доминионе доступен апгрейд корпуса,<br>
+		добавляющий всем орудиям возможность<br>
+		стрелять дважды за ход (за 25000000 cr.)<br><br>
+		или трижды за ход (за 50000000 cr.)<br><br>
+		Установить можно только один из них.</span><br></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык маневренности:</span></td>
+		<td>-2</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык техники:</span></td>
+		<td>-2</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык торговли:</span></td>
+		<td>-2</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность захвата:</span></td>
+		<td>+100 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Масса корабля:</span></td>
+		<td>+50%</td>
+	</tr>
+</table>
+</div><br>
+</td>
+</tr>
+</table>
+
+<span class="title-blue">Торговый корабль "Аскалон"</span><br><br>
+<table style="margin-top:0px; margin-bottom:12px">
+<tr>
+<td><video loop autoplay muted playsinline>
+<source src="webm/artimods_artiuniqueshippack_askalon.webm" type="video/webm"/>
+</video>
+</td>
+<td width=12px></td>
+<td>Условия получения: 5-й ГТУ, быть фэянином на стороне Коалиции.<br>
+Выполнить не менее 20 любых правительственных заданий.<br>
+В течение полного года удерживать торговый рейтинг на уровне 90+ и доставить на склад желаемого ТЦ не менее 10000 минералов.<br>
+При соблюдении этих условий, корпус можно приобрести на <a href=universe_expansion.htm#exptc hidefocus="true">технологическом центре</a>.<br><br>
+Бонусы корпуса работают только для: <div class=emblem-text><img src="img/emb/fei.png"></div><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td colspan="2" style="text-align:left"><span class="nametop">
+		Прочность: 3000<br>
+		Броня: 50<br>
+		Cильная сопр. к ракетн. урону.<br>
+		Небольшая сопр. к оскол. урону.<br>
+		Cредняя уязв. к энерг. урону.<br><br>
+		Стоимость: 15000000 cr.<br><br>
+		Несовместим с микромодулями.<br>
+		Не может быть улучшен на научной базе.<br><br>
+		Нет слотов артефактов, форсажа и оружия.<br><br>
+		Особые способности:<br><br>
+		Невидимый трюм для хранения вещей<br>
+		на 10000 ед.<br><br>
+		За каждые 9000 минералов полностью<br>
+		чинит себя и всех союзников<br>
+		в радиусе захвата.</span></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык точности:</span></td>
+		<td>-5</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык маневренности:</span></td>
+		<td>-5</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык техники:</span></td>
+		<td>+2</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык торговли:</span></td>
+		<td>+1</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык лидерства:</span></td>
+		<td>+2</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Ограничение скорости:</span></td>
+		<td>700 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность захвата:</span></td>
+		<td>+250 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность захвата:</span></td>
+		<td>+250 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость захвата:</span></td>
+		<td>+2</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность радара:</span></td>
+		<td>+1200</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность сканера:</span></td>
+		<td>+14%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Эффективн. дроида:</span></td>
+		<td>+50 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость ракет:</span></td>
+		<td>+100</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила ракетн. оружия:</span></td>
+		<td>+150 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила энерг. оружия:</span></td>
+		<td>-70 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила оскол. оружия:</span></td>
+		<td>-70 ед.</td>
+	</tr>
+</table>
+</div><br>
+</td>
+</tr>
+</table>
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+</td> <!-- Финальная td -->
+</tr> <!-- Финальный tr -->
+</table> <!-- Финальный table -->
+</body></html> <!-- Конец страницы -->

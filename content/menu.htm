@@ -1,0 +1,534 @@
+<HTML><HEAD>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<style type="text/css">
+<!--
+a:link { color: #E1E1E1; text-decoration: none }
+a:visited { color: #E1E1E1; text-decoration: none }
+a:hover { color: #C9FF73; text-decoration: none }
+.toc { z-index: 1; visibility: hidden; position: absolute; }
+.TOCITEM { font-size: 11px; z-index: 1; cursor: hand; color: #818181; font-family: Verdana, Geneva, Arial, Helvetica, sans-serif; }
+
+body  {
+scrollbar-face-color:#000000;
+scrollbar-arrow-color:#1A889D;
+scrollbar-track-color:#000000;
+scrollbar-shadow-color:#1A889D;
+scrollbar-highlight-color:#1A889D;
+scrollbar-3dlight-color:#000000;
+scrollbar-darkshadow-Color:#000000;
+}
+
+body::-webkit-scrollbar {
+  width: 15px; /*Определяем ширину скроллера по вертикали */
+  height: 15px; /*Определяем ширину скроллера по горизонтали */
+}
+
+body::-webkit-scrollbar-thumb {
+background: linear-gradient(90deg, rgba(41,41,41,1) 0%, rgba(26,26,33,1) 35%, rgba(20,20,33,1) 100%);
+border-radius: 10pt;
+}
+
+body::-webkit-scrollbar-track {
+  background-color: #060608; /*Заливка полосы скроллера под Chrome */
+}
+
+body::-webkit-scrollbar-button {
+  background-color: #060608; /*Кнопки скроллера под Chrome */
+  border: 1px solid #1d1d26;
+}
+
+body::-webkit-scrollbar-corner {
+    background-color: #000000;
+}
+
+/* Buttons */
+::-webkit-scrollbar-button:single-button {
+    background-color: #000000;
+    display: block;
+    background-size: 10px;
+    background-repeat: no-repeat;
+}
+
+/* Left */
+::-webkit-scrollbar-button:single-button:horizontal:decrement {
+    height: 15px;
+    width: 15px;
+    background-position: 3px 2px;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='110' fill='rgb(84, 84, 85)'><polygon points='0,50 50,100 50,0'/></svg>");
+}
+
+::-webkit-scrollbar-button:single-button:horizontal:decrement:active {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='110' fill='rgb(98, 98, 99)'><polygon points='0,50 50,100 50,0'/></svg>");
+}
+
+/* Right */
+::-webkit-scrollbar-button:single-button:horizontal:increment {
+    height: 15px;
+    width: 15px;
+    background-position: 5px 2px;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='110' fill='rgb(84, 84, 85)'><polygon points='0,0 0,100 50,50'/></svg>");
+}
+
+::-webkit-scrollbar-button:single-button:horizontal:increment:active {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='110' fill='rgb(98, 98, 99)'><polygon points='0,0 0,100 50,50'/></svg>");
+}
+
+/* Up */
+::-webkit-scrollbar-button:single-button:vertical:decrement {
+    height: 15px;
+    width: 15px;
+    background-position: center 4px;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='110' fill='rgb(84, 84, 85)'><polygon points='50,00 0,50 100,50'/></svg>");
+}
+
+::-webkit-scrollbar-button:single-button:vertical:decrement:active {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='110' fill='rgb(98, 98, 99)'><polygon points='50,00 0,50 100,50'/></svg>");
+}
+
+/* Down */
+::-webkit-scrollbar-button:single-button:vertical:increment {
+    height: 15px;
+    width: 15px;
+    background-position: center 5px;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='110' fill='rgb(84, 84, 85)'><polygon points='0,0 100,0 50,50'/></svg>");
+}
+
+::-webkit-scrollbar-button:single-button:vertical:increment:active {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='110' fill='rgb(98, 98, 99)'><polygon points='0,0 100,0 50,50'/></svg>");
+}
+
+-->
+</style>
+<SCRIPT language=JavaScript src="js/menu.js"></SCRIPT>
+<SCRIPT language=JavaScript>
+var t	= [
+	new Array(0," "),
+	new Array(1,"<font color='#FFBC3D'><b>Начало</b></font>","beginning.htm"),	/* Начальная */
+	new Array(1,"<font color='FFBC3D'><b>Установка</b></font>","install.htm"), /* Установка */
+	new Array(1,"<font color='FFBC3D'><b>Избранное &#9734;</b></font>","saved_mods.htm"), /* Сохраненные моды */
+	new Array(1,"<font color='FFBC3D'><b>Steam</b></font>","steam.htm"),/* Steam */
+	new Array(2,"Deutsch Modifikation","steam.htm#deutschmodifikation"),
+	new Array(2,"LeoDomikShipsUpdate15/30","steam.htm#leodomikshipsupdate15/30"),
+	new Array(2,"Modificacion al Espanol","steam.htm#modificacionalespanol"),
+	new Array(2,"SR2LoadingScreen","steam.htm#sr2loadingscreen"),
+	new Array(2,"SR2PQuestStyle","steam.htm#sr2pqueststyle"),
+	new Array(1,"<font color='FFBC3D'><b>Universe</b></font>","universe.htm"),/* СПРАВОЧНИК */
+	new Array(2,"Твики","universe_tweaks.htm"),/* ТВИКИ */
+	new Array(3,"Autobot","universe_tweaks.htm#autobot"),
+	new Array(3,"BlockDShipQ","universe_tweaks.htm#blockdshipq"),
+	new Array(3,"BlockDSystemQ","universe_tweaks.htm#blockdsystemq"),
+	new Array(3,"BlockKillShipQ","universe_tweaks.htm#blockkillshipq"),
+	new Array(3,"BlockMailQ","universe_tweaks.htm#blockmailq"),
+	new Array(3,"BlockPirates","universe_tweaks.htm#blockpirates"),
+	new Array(3,"BlockSOTE","universe_tweaks.htm#blocksote"),
+	new Array(3,"BlockTextQ","universe_tweaks.htm#blocktextq"),
+	new Array(3,"CheatsOff","universe_tweaks.htm#cheatsoff"),
+	new Array(3,"CheatsTitleOff","universe_tweaks.htm#cheatstitleoff"),
+	new Array(3,"DevKit","universe_tweaks.htm#devkit"),
+	new Array(3,"EndlessGame","universe_tweaks.htm#endlessgame"),
+	new Array(3,"ExtraArtSlots","universe_tweaks.htm#extraartslots"),
+	new Array(3,"GalamapBGChange","universe_tweaks.htm#galamapbgchange"),
+	new Array(3,"KlaxonsCoalitionBG","universe_tweaks.htm#klaxonscoalitionbg"),
+	new Array(3,"KlaxonsStationsBG","universe_tweaks.htm#klaxonsstationsbg"),
+	new Array(3,"KlaxonsUninhabitedBG","universe_tweaks.htm#klaxonsuninhabitedbg"),
+	new Array(3,"ModsManual","universe_tweaks.htm#modsmanual"),
+	new Array(3,"MusicControl","universe_tweaks.htm#musiccontrol"),
+	new Array(3,"NotSoMiniIcons","universe_tweaks.htm#notsominiicons"),
+	new Array(3,"NotSoMinimapX1.5","universe_tweaks.htm#notsominimapx1.5"),
+	new Array(3,"NotSoMinimapX2.0","universe_tweaks.htm#notsominimapx2.0"),
+	new Array(3,"NotSoMinimapX2.5","universe_tweaks.htm#notsominimapx2.5"),
+	new Array(3,"OuterMusic","universe_tweaks.htm#outermusic"),
+	new Array(3,"SR2ArcadeBG","universe_tweaks.htm#sr2arcadebg"),
+	new Array(3,"SR2Dominators","universe_tweaks.htm#sr2dominators"),
+	new Array(3,"SR2DominatorsBalance","universe_tweaks.htm#sr2dominatorsbalance"),
+	new Array(3,"SR2DominatorsMenu","universe_tweaks.htm#sr2dominatorsmenu"),
+	new Array(3,"SR2GameOverBG","universe_tweaks.htm#sr2gameoverbg"),
+	new Array(3,"SR2IntroBG","universe_tweaks.htm#sr2introbg"),
+	new Array(3,"SR2IntroMovie","universe_tweaks.htm#sr2intromovie"),
+	new Array(3,"SR2MusicList","universe_tweaks.htm#sr2musiclist"),
+	new Array(3,"SR2Reboot","universe_tweaks.htm#sr2reboot"),
+	new Array(3,"SR2RebootBalance","universe_tweaks.htm#sr2rebootbalance"),
+	new Array(3,"SR2RebootMenu","universe_tweaks.htm#sr2rebootmenu"),
+	new Array(3,"SR2RebootQuestsOff","universe_tweaks.htm#sr2rebootquestsoff"),	
+	new Array(3,"UtilityFunctionsPack","universe_tweaks.htm#utilityfunctionspack"),
+	new Array(2,"Экспансия","universe_expansion.htm"),/* ЭКСПАНСИЯ */	
+	new Array(3,"ExpAcryn","universe_expansion.htm#expacryn"),
+	new Array(3,"ExpArts","universe_expansion.htm#exparts"),
+	new Array(3,"ExpArtsPlus","universe_expansion.htm#expartsplus"),
+	new Array(3,"ExpAutoSearch","universe_expansion.htm#expautosearch"),	
+	new Array(3,"ExpBasesAutoUpgrade","universe_expansion.htm#expbasesautoupgrade"),
+	new Array(3,"ExpBK","universe_expansion.htm#expbk"),
+	new Array(3,"ExpBlackMarket","universe_expansion.htm#expblackmarket"),
+	new Array(3,"ExpCaravan","universe_expansion.htm#expcaravan"),
+	new Array(3,"ExpCB","universe_expansion.htm#expcb"),
+	new Array(3,"ExpExplorers","universe_expansion.htm#expexplorers"),
+	new Array(3,"ExpGuns","universe_expansion.htm#expguns"),
+	new Array(3,"ExpHulls","universe_expansion.htm#exphulls"),
+	new Array(3,"ExpHullsBases","universe_expansion.htm#exphullsbases"),
+	new Array(3,"ExpImplants","universe_expansion.htm#expimplants"),
+	new Array(3,"ExpInfoCenter","universe_expansion.htm#expinfocenter"),
+	new Array(3,"ExpPanel","universe_expansion.htm#exppanel"),
+	new Array(3,"ExpPanelPlus","universe_expansion.htm#exppanelplus"),
+	new Array(3,"ExpPhysGun","universe_expansion.htm#expphysgun"),
+	new Array(3,"ExpPilotBridge","universe_expansion.htm#exppilotbridge"),
+	new Array(3,"ExpPlanets","universe_expansion.htm#expplanets"),
+	new Array(3,"ExpProgramsNPC","universe_expansion.htm#expprogramsnpc"),
+	new Array(3,"ExpRC","universe_expansion.htm#exprc"),
+	new Array(3,"ExpRepair","universe_expansion.htm#exprepair"),
+	new Array(3,"ExpScienceRanks","universe_expansion.htm#expscienceranks"),
+	new Array(3,"ExpSkills","universe_expansion.htm#expskills"),
+	new Array(3,"ExpSSB","universe_expansion.htm#expssb"),
+	new Array(3,"ExpTC","universe_expansion.htm#exptc"),
+	new Array(3,"ExpTraitors","universe_expansion.htm#exptraitors"),
+	new Array(2,"Эволюция","universe_evolution.htm"),/* ЭВОЛЮЦИЯ */
+	new Array(3,"EvoAmmoBox","universe_evolution.htm#evoammobox"),
+	new Array(3,"EvoArmada","universe_evolution.htm#evoarmada"),
+	new Array(3,"EvoArtDominator","universe_evolution.htm#evoartdominator"),
+	new Array(3,"EvoBalance","universe_evolution.htm#evobalance"),
+	new Array(3,"EvoComfyCamo","universe_evolution.htm#evocomfycamo"),
+	new Array(3,"EvoFairTrade","universe_evolution.htm#evofairtrade"),
+	new Array(3,"EvoFemRangers","universe_evolution.htm#evofemrangers"),
+	new Array(3,"EvoFreeInflation","universe_evolution.htm#evofreeinflation"),
+	new Array(3,"EvoGkvan","universe_evolution.htm#evogkvan"),
+	new Array(3,"EvoJamming","universe_evolution.htm#evojamming"),
+	new Array(3,"EvoMabokit","universe_evolution.htm#evomabokit"),
+	new Array(3,"EvoMC","universe_evolution.htm#evomc"),
+	new Array(3,"EvoMM","universe_evolution.htm#evomm"),
+	new Array(3,"EvoMMUnique","universe_evolution.htm#evommunique"),
+	new Array(3,"EvoMusic","universe_evolution.htm#evomusic"),
+	new Array(3,"EvoNewBeginnings","universe_evolution.htm#evonewbeginnings"),
+	new Array(3,"EvoNoInflation","universe_evolution.htm#evonoinflation"),
+	new Array(3,"EvoOldBeacon","universe_evolution.htm#evooldbeacon"),
+	new Array(3,"EvoRepairBox","universe_evolution.htm#evorepairbox"),
+	new Array(3,"EvoSB","universe_evolution.htm#evosb"),
+	new Array(3,"EvoTranc","universe_evolution.htm#evotranc"),
+	new Array(3,"EvoTrancNPC","universe_evolution.htm#evotrancnpc"),
+	new Array(2,"Shu's Rangers","universe_shusrangers.htm"),/* SHURANGERS */
+	new Array(3,"ShuAsteroids","universe_shusrangers.htm#shuasteroids"),
+	new Array(3,"ShuBK","universe_shusrangers.htm#shubk"),
+	new Array(3,"ShuBounty","universe_shusrangers.htm#shubounty"),
+	new Array(3,"ShuDomiks","universe_shusrangers.htm#shudomiks"),
+	new Array(3,"ShuDomiksBoss","universe_shusrangers.htm#shudomiksboss"),
+	new Array(3,"ShuDomiksPlus","universe_shusrangers.htm#shudomiksplus"),
+	new Array(3,"ShuDomiksShipyards","universe_shusrangers.htm#shudomiksshipyards"),
+	new Array(3,"ShuDomiksWin","universe_shusrangers.htm#shudomikswin"),
+	new Array(3,"ShuEmitter","universe_shusrangers.htm#shuemitter"),
+	new Array(3,"ShuHomeland","universe_shusrangers.htm#shuhomeland"),
+	new Array(3,"ShuHulls","universe_shusrangers.htm#shuhulls"),
+	new Array(3,"ShuKlissan","universe_shusrangers.htm#shuklissan"),
+	new Array(3,"ShuMercs","universe_shusrangers.htm#shumercs"),
+	new Array(3,"ShuMercsHQ","universe_shusrangers.htm#shumercshq"),
+	new Array(3,"ShuMM","universe_shusrangers.htm#shumm"),
+	new Array(3,"ShuMusic","universe_shusrangers.htm#shumusic"),
+	new Array(3,"ShuNukes","universe_shusrangers.htm#shunukes"),
+	new Array(3,"ShuPirates","universe_shusrangers.htm#shupirates"),
+	new Array(3,"ShuPrison","universe_shusrangers.htm#shuprison"),
+	new Array(3,"ShuQuest","universe_shusrangers.htm#shuquest"),
+	new Array(3,"ShuQuestReward","universe_shusrangers.htm#shuquestreward"),
+	new Array(3,"ShuRangersAcryns","universe_shusrangers.htm#shurangersacryns"),
+	new Array(3,"ShuRebellion","universe_shusrangers.htm#shurebellion"),
+	new Array(3,"ShuRG","universe_shusrangers.htm#shurg"),
+	new Array(3,"ShuSas","universe_shusrangers.htm#shusas"),
+	new Array(3,"ShuSmugglers","universe_shusrangers.htm#shusmugglers"),
+	new Array(3,"ShuText","universe_shusrangers.htm#shutext"),
+	new Array(3,"ShuWarriors","universe_shusrangers.htm#shuwarriors"),
+	new Array(2,"Планетарные бои","universe_planetarybattles.htm"),/* Планетарные бои */
+	new Array(3,"PBEngine","universe_planetarybattles.htm#pbengine"),
+	new Array(3,"PBFirstPerson","universe_planetarybattles.htm#pbfirstperson"),
+	new Array(3,"PBHelpFromAbove","universe_planetarybattles.htm#pbhelpfromabove"),
+	new Array(3,"PBHomingMissiles","universe_planetarybattles.htm#pbhomingmissiles"),
+	new Array(3,"PBMyDesigns","universe_planetarybattles.htm#pbmydesigns"),
+	new Array(3,"PBNewColorBlack","universe_planetarybattles.htm#pbnewcolorblack"),
+	new Array(3,"PBNewColorBlue","universe_planetarybattles.htm#pbnewcolorblue"),
+	new Array(3,"PBNewColorCyan","universe_planetarybattles.htm#pbnewcolorcyan"),
+	new Array(3,"PBNewColorDomBlue","universe_planetarybattles.htm#pbnewcolordomblue"),
+	new Array(3,"PBNewColorDomGreen","universe_planetarybattles.htm#pbnewcolordomgreen"),
+	new Array(3,"PBNewColorDomRed","universe_planetarybattles.htm#pbnewcolordomred"),
+	new Array(3,"PBNewColorMix","universe_planetarybattles.htm#pbnewcolormix"),
+	new Array(3,"PBNewColorPink","universe_planetarybattles.htm#pbnewcolorpink"),
+	new Array(3,"PBNewColorSov","universe_planetarybattles.htm#pbnewcolorsov"),
+	new Array(3,"PBNewColorViolet","universe_planetarybattles.htm#pbnewcolorviolet"),
+	new Array(3,"PBNewColorWhite","universe_planetarybattles.htm#pbnewcolorwhite"),
+	new Array(3,"PBNewMaps","universe_planetarybattles.htm#pbnewmaps"),
+	new Array(3,"PBNewSky","universe_planetarybattles.htm#pbnewsky"),
+	new Array(3,"PBRobotsAutoBoom","universe_planetarybattles.htm#pbrobotsautoboom"),
+	new Array(3,"PBSmartTurrets","universe_planetarybattles.htm#pbsmartturrets"),
+	new Array(3,"PBSR2Balance","universe_planetarybattles.htm#pbsr2balance"),
+	new Array(3,"PBUniqueTemplates","universe_planetarybattles.htm#pbuniquetemplates"),
+	new Array(2,"Революция","universe_revolution.htm"),/* Революция */
+	new Array(3,"RevABMaps","universe_revolution.htm#revabmaps"),
+	new Array(3,"RevAcryn","universe_revolution.htm#revacryn"),
+	new Array(3,"RevCaravan","universe_revolution.htm#revcaravan"),
+	new Array(3,"RevColonization","universe_revolution.htm#revcolonization"),
+	new Array(3,"RevDiplomat","universe_revolution.htm#revdiplomat"),
+	new Array(3,"RevDominatorSpy","universe_revolution.htm#revdominatorspy"),
+	new Array(3,"RevElection","universe_revolution.htm#revelection"),
+	new Array(3,"RevJediQuest","universe_revolution.htm#revjediquest"),
+	new Array(3,"RevRangersArts","universe_revolution.htm#revrangersarts"),
+	new Array(3,"RevScientist","universe_revolution.htm#revscientist"),
+	new Array(3,"RevTerrorist","universe_revolution.htm#revterrorist"),
+	new Array(3,"RevTextQuests","universe_revolution.htm#revtextquests"),
+	new Array(3,"RevWarriorsAttack","universe_revolution.htm#revwarriorsattack"),
+	new Array(3,"RevWarriorsVsPirates","universe_revolution.htm#revwarriorsvspirates"),
+	new Array(2,"Прочие моды","universe_othermods.htm"),/* Разное */
+	new Array(3,"Assistant","universe_othermods.htm#assistant"),
+	new Array(3,"SR1ABMaps","universe_othermods.htm#sr1abmaps"),
+	new Array(3,"SR1BG","universe_othermods.htm#sr1bg"),
+	new Array(3,"SR1DoubleStar","universe_othermods.htm#sr1doublestar"),
+	new Array(3,"SR1Epidemy","universe_othermods.htm#sr1epidemy"),
+	new Array(3,"SR1Equipment","universe_othermods.htm#sr1equipment"),
+	new Array(3,"SR1Faces","universe_othermods.htm#sr1faces"),
+	new Array(3,"SR1Gaals&Pirates","universe_othermods.htm#sr1gaals&pirates"),
+	new Array(3,"SR1GovernmentQuests","universe_othermods.htm#sr1governmentquests"),
+	new Array(3,"SR1Malocs&Traders","universe_othermods.htm#sr1malocs&traders"),
+	new Array(3,"SR1PelengZond","universe_othermods.htm#sr1pelengzond"),
+	new Array(3,"SR1RedSkull","universe_othermods.htm#sr1redskull"),
+	new Array(3,"SR1TextQuests","universe_othermods.htm#sr1textquests"),
+	new Array(1,"<font color='FFBC3D'><b>Солянка</b></font>","solyanka.htm"),
+    new Array(2,"AMod_CammonPanel","solyanka.htm#amod_cammonpanel"),
+    new Array(2,"AMod_DefStation","solyanka.htm#amod_defstation"),
+    new Array(2,"AMod_Invaders","solyanka.htm#amod_invaders"),
+    new Array(2,"AMod_Investitions","solyanka.htm#amod_investitions"),
+    new Array(2,"AMod_MapMarker","solyanka.htm#amod_mapmarker"),
+    new Array(2,"AMod_Merchant","solyanka.htm#amod_merchant"),
+    new Array(2,"AMod_NpcEquipment","solyanka.htm#amod_npcequipment"),
+    new Array(2,"AMod_Spacejunk","solyanka.htm#amod_spacejunk"),
+    new Array(2,"AShipBonusInfo","solyanka.htm#ashipbonusinfo"),
+    new Array(2,"ATLPlanetInfo","solyanka.htm#atlplanetinfo"),
+    new Array(2,"GTLArtDominatorGiveaway","solyanka.htm#GTLArtDominatorGiveaway"),
+    new Array(2,"GTLBHGadgets","solyanka.htm#gtlbhgadgets"),
+    new Array(2,"GTLDefGenLimit","solyanka.htm#gtldefgenlimit"),
+    new Array(2,"GTLFacilitate","solyanka.htm#gtlfacilitate"),
+    new Array(2,"GTLRewards","solyanka.htm#gtlrewards"),
+    new Array(2,"LEOAddonGunsMod","solyanka.htm#leoaddongunsmod"),
+    new Array(2,"LEOBlackMarketPlus","solyanka.htm#leoblackmarketplus"),
+    new Array(2,"LEOContentMod","solyanka.htm#leocontentmod"),
+    new Array(2,"LEODefendOrder","solyanka.htm#leodefendorder"),
+    new Array(2,"LEODestroyerUpdate","solyanka.htm#leodestroyerupdate"),
+    new Array(2,"LEODomPrierMod","solyanka.htm#leodompriermod"),
+    new Array(2,"LEODrednougtUpdate","solyanka.htm#leodrednougtupdate"),
+    new Array(2,"LEOExzoShocker","solyanka.htm#leoexzoshocker"),
+    new Array(2,"LEOGraphicsMod","solyanka.htm#leographicsmod"),
+    new Array(2,"LeoGraphicsUpdate","solyanka.htm#leographicsupdate"),
+    new Array(2,"LEOHulls","solyanka.htm#leohulls"),
+    new Array(2,"LEOInfoBounty","solyanka.htm#leoinfobounty"),
+    new Array(2,"LEOKlissanEquip","solyanka.htm#leoklissanequip"),
+    new Array(2,"LEOKlissanGuns","solyanka.htm#leoklissanguns"),
+    new Array(2,"LEOKlissanShips","solyanka.htm#leoklissanships"),
+    new Array(2,"LEOLastHulls","solyanka.htm#leolasthulls"),
+    new Array(2,"LEOMMMod","solyanka.htm#leommmod"),
+    new Array(2,"LEOPBRebalance","solyanka.htm#leopbrebalance"),
+    new Array(2,"LEOQuestInfoMoney","solyanka.htm#leoquestinfomoney"),
+    new Array(2,"LEOSupDomUpdate","solyanka.htm#leosupdomupdate"),
+    new Array(2,"LEOUnion","solyanka.htm#leounion"),
+    new Array(2,"LEOUnknownShips","solyanka.htm#leounknownships"),
+    new Array(2,"ShuQuad","solyanka.htm#shuquad"),
+    new Array(2,"SuperCoordinatorReturn","solyanka.htm#supercoordinatorreturn"),
+	new Array(1,"<font color='FFBC3D'><b>Zel Mods</b></font>","zelmods.htm"), /* Zel Mods */
+	new Array(2,"ZelDomiks","zelmods.htm#zeldomiks"),
+	new Array(2,"ZelDomiksOld","zelmods.htm#zeldomiksold"),
+	new Array(2,"ZelKligs","zelmods.htm#zelkligs"),
+	new Array(2,"ZelPirates","zelmods.htm#zelpirates"),
+	new Array(2,"ZelRangers","zelmods.htm#zelrangers"),
+	new Array(2,"ZelTemplates","zelmods.htm#zeltemplates"),
+	new Array(1,"<font color='FFBC3D'><b>Den Mods</b></font>","denmods.htm"), /* DenMods */
+	new Array(2,"DenBG","denmods.htm#denbg"),
+	new Array(2,"DenButtonsPack","denmods.htm#denbuttonspack"),
+	new Array(2,"DenDatVersion ","denmods.htm#dendatversion"),
+	new Array(2,"DenDynamicBG","denmods.htm#dendynamicbg"),
+	new Array(2,"DenGalaxyMapKlingColors","denmods.htm#dengalaxymapklingcolors"),
+	new Array(2,"DenNightBG","denmods.htm#dennightbg"),
+	new Array(2,"DenSettingsControl","denmods.htm#densettingscontrol"),
+	new Array(2,"DenUIRecolor (ExpInfoCenter)","denmods.htm#denuirecolorexpinfocenter"),
+	new Array(2,"DenUIRecolor (ExtraArtSlots)","denmods.htm#denuirecolorextraartslots"),
+	new Array(2,"DenUIRecolor (Mod_Interface)","denmods.htm#denuirecolormodinterface"),
+	new Array(2,"DenUIRecolor (ShuKlissan)","denmods.htm#denuirecolorshuklissan"),
+	new Array(2,"DenUIRecolorBlue","denmods.htm#denuirecolorblue"),
+	new Array(2,"DenUIRecolorCyan","denmods.htm#denuirecolorcyan"),
+	new Array(2,"DenUIRecolorDarkGreen","denmods.htm#denuirecolordarkgreen"),
+	new Array(2,"DenUIRecolorDarkGrey","denmods.htm#denuirecolordarkgrey"),
+	new Array(2,"DenUIRecolorFei","denmods.htm#denuirecolorfei"),
+	new Array(2,"DenUIRecolorGreen","denmods.htm#denuirecolorgreen"),
+	new Array(2,"DenUIRecolorGrey","denmods.htm#denuirecolorgrey"),
+	new Array(2,"DenUIRecolorKling","denmods.htm#denuirecolorkling"),
+	new Array(2,"DenUIRecolorMagenta","denmods.htm#denuirecolormagenta"),
+	new Array(2,"DenUIRecolorNeon","denmods.htm#denuirecolorneon"),
+	new Array(2,"DenUIRecolorNeon2","denmods.htm#denuirecolorneon2"),
+	new Array(2,"DenUIRecolorNeon3","denmods.htm#denuirecolorneon3"),
+	new Array(2,"DenUIRecolorOrange","denmods.htm#denuirecolororange"),
+	new Array(2,"DenUIRecolorPeleng","denmods.htm#denuirecolorpeleng"),
+	new Array(2,"DenUIRecolorPink","denmods.htm#denuirecolorpink"),
+	new Array(2,"DenUIRecolorRed","denmods.htm#denuirecolorred"),
+	new Array(2,"DenUIRecolorSuperWhite","denmods.htm#denuirecolorsuperwhite"),	
+	new Array(2,"DenUIRecolorYellow","denmods.htm#denuirecoloryellow"),	
+	new Array(1,"<font color='FFBC3D'><b>Fairan's Vision</b></font>","fairansvision.htm"), /* Fairan's Vision */
+	new Array(2,"EvoPlanets","fairansvision.htm#evoplanets"),	
+	new Array(2,"FairanBalance","fairansvision.htm#fairanbalance"),
+	new Array(2,"FairanBG","fairansvision.htm#fairanbg"),
+	new Array(2,"FairanCoalitionHeart","fairansvision.htm#fairancoalitionheart"),
+	new Array(2,"FairanCursorG","fairansvision.htm#fairancursorg"),
+	new Array(2,"FairanEvoPlanets","fairansvision.htm#fairanevoplanets"),
+	new Array(2,"FairanExpPlanetsScale","fairansvision.htm#fairanexpplanetsscale"),
+	new Array(2,"FairanForkGuns","fairansvision.htm#fairanforkguns"),
+	new Array(2,"FairanGalamapBlue","fairansvision.htm#fairangalamapblue"),
+	new Array(2,"FairanGalamapOrange","fairansvision.htm#fairangalamaporange"),
+	new Array(2,"FairanGalaxy","fairansvision.htm#fairangalaxy"),
+	new Array(2,"FairanGPNoIcon","fairansvision.htm#fairangpnoicon"),
+	new Array(2,"FairanGunsAcryn","fairansvision.htm#fairangunsacryn"),
+	new Array(2,"FairanHulls","fairansvision.htm#fairanhulls"),
+	new Array(2,"FairanIntroBG","fairansvision.htm#fairanintrobg"),
+	new Array(2,"FairanMedals","fairansvision.htm#fairanmedals"),
+	new Array(2,"FairanMM","fairansvision.htm#fairanmm"),
+	new Array(2,"FairanMusic","fairansvision.htm#fairanmusic"),
+	new Array(2,"FairanNames","fairansvision.htm#fairannames"),
+	new Array(2,"FairanPBRebalance","fairansvision.htm#fairanpbrebalance"),
+	new Array(2,"FairanPBShablons","fairansvision.htm#fairanpbshablons"),
+	new Array(2,"FairanPBVoice","fairansvision.htm#fairanpbvoice"),
+	new Array(2,"FairanPortraits","fairansvision.htm#fairanportraits"),
+	new Array(2,"FairanRealEquip","fairansvision.htm#fairanrealequip"),
+	new Array(2,"FairanSR2DominatorsMenu","fairansvision.htm#fairansr2dominatorsmenu"),
+	new Array(2,"FairanSR2PQuestStyle","fairansvision.htm#fairansr2pqueststyle"),
+	new Array(2,"FairanSR2RebootMenu","fairansvision.htm#fairansr2rebootmenu"),
+	new Array(2,"FairanVanilaBG","fairansvision.htm#fairanvanilabg"),
+	new Array(2,"FairanWeapons","fairansvision.htm#fairanweapons"),
+	new Array(2,"PBFairanColorOrange","fairansvision.htm#pbfairancolororange"),
+	new Array(2,"PBFairanGraphics","fairansvision.htm#pbfairangraphics"),
+	new Array(1,"<font color='FFBC3D'><b>Arti Mods Pack</b></font>","artimods.htm"), /* Arti Mods Pack */
+	new Array(2,"ArtiDesignDepartment","artimods.htm#artidesigndepartment"),
+	new Array(2,"ArtiUniqueShipsPack","artimods.htm#artiuniqueshipspack"),
+	new Array(2,"ArtiUniqueShipsPackPlus","artimods.htm#artiuniqueshipspackplus"),
+	new Array(1,"<font color='FFBC3D'><b>Miscellaneous</b></font>","miscellaneous.htm"), /* Miscellaneous */
+	new Array(2,"ACursorGreen","miscellaneous.htm#acursorgreen"),
+	new Array(2,"ACursorLime","miscellaneous.htm#acursorlime"),
+	new Array(2,"ACursorOrange","miscellaneous.htm#acursororange"),
+	new Array(2,"ACursorPink","miscellaneous.htm#acursorpink"),
+	new Array(2,"ACursorPurple","miscellaneous.htm#acursorpurple"),
+	new Array(2,"ACursorRed","miscellaneous.htm#acursorred"),
+	new Array(2,"ACursorTurquoise","miscellaneous.htm#acursorturquoise"),
+	new Array(2,"ACursorYellow","miscellaneous.htm#acursoryellow"),
+	new Array(2,"AdvancedABMaps","miscellaneous.htm#advancedabmaps"),
+	new Array(2,"AdvancedArts","miscellaneous.htm#advancedarts"),
+	new Array(2,"AdvancedOptions","miscellaneous.htm#advancedoptions"),
+	new Array(2,"AdvancedQuests","miscellaneous.htm#advancedquests"),
+	new Array(2,"A.I.M. MusicPack","miscellaneous.htm#aimmusicpack"),	
+	new Array(2,"CoffinDance","miscellaneous.htm#coffindance"),
+	new Array(2,"ColorName","miscellaneous.htm#colorname"),
+	new Array(2,"DrKlesMod","miscellaneous.htm#drklesmod"),
+	new Array(2,"FlexTheUniverse","miscellaneous.htm#flextheuniverse"),	
+	new Array(2,"ManBillionairesEvening","miscellaneous.htm#manbillionairesevening"),
+	new Array(2,"ManGargantua","miscellaneous.htm#mangargantua"),
+	new Array(2,"Mod_Interface","miscellaneous.htm#mod_interface"),
+	new Array(2,"Mod_InterfaceBig","miscellaneous.htm#mod_interfacebig"),
+	new Array(2,"Mod_InterfaceBigNormalText","miscellaneous.htm#mod_interfacebignormaltext"),	
+	new Array(2,"MorphyPortraitPack","miscellaneous.htm#morphyportraitpack"),
+	new Array(2,"PBBombUnlimited","miscellaneous.htm#pbbombunlimited"),
+	new Array(2,"PBGachiVoiceNoWeapon","miscellaneous.htm#pbgachivoicenoweapon"),
+	new Array(2,"PBWC3SoundsAlliance","miscellaneous.htm#pbwc3soundsalliance"),
+	new Array(2,"PBWC3SoundsHorde","miscellaneous.htm#pbwc3soundshorde"),
+	new Array(2,"PBWC3SoundsNightElves","miscellaneous.htm#pbwc3soundsnightelves"),
+	new Array(2,"PBWC3SoundsUndead","miscellaneous.htm#pbwc3soundsundead"),
+	new Array(2,"PirateNarrative","miscellaneous.htm#piratenarrative"),
+	new Array(2,"PirateQuestsMenu","miscellaneous.htm#piratequestsmenu"),
+	new Array(2,"RealStars","miscellaneous.htm#realstars"),
+	new Array(2,"SkyBG","miscellaneous.htm#skybg"),
+	new Array(2,"ShadePastMusic","miscellaneous.htm#shadepastmusic"),
+	new Array(2,"ShootingStar","miscellaneous.htm#shootingstar"),	
+	new Array(2,"SOTENoImperial","miscellaneous.htm#sotenoimperial"),
+	new Array(2,"SOTEReplacerFei","miscellaneous.htm#sotereplacerfei"),
+	new Array(2,"SOTEReplacerGaal","miscellaneous.htm#sotereplacergaal"),
+	new Array(2,"SOTEReplacerKlissan","miscellaneous.htm#sotereplacerklissan"),
+	new Array(2,"SOTEReplacerMaloc","miscellaneous.htm#sotereplacermaloc"),
+	new Array(2,"SOTEReplacerPeleng","miscellaneous.htm#sotereplacerpeleng"),
+	new Array(2,"SOTEReplacerPeople","miscellaneous.htm#sotereplacerpeople"),
+	new Array(2,"StrayMusic","miscellaneous.htm#straymusic"),
+	new Array(2,"Union","miscellaneous.htm#union"),
+	new Array(2,"ZeaEnch","miscellaneous.htm#zeaench"),
+	new Array(2,"ZeaLostPromoQuest","miscellaneous.htm#zealostpromoquest"),
+	new Array(1,"<font color='FFBC3D'><b>Котянка</b></font>","kotyanka.htm"), /* Котянка */
+	new Array(2,"CatAcryn","kotyanka.htm#catacryn"),
+	new Array(2,"CatAFSR","kotyanka.htm#catafsr"),
+	new Array(2,"CatAnigill","kotyanka.htm#catanigill"),
+	new Array(2,"CatAres","kotyanka.htm#catares"),
+	new Array(2,"CatArts","kotyanka.htm#catarts"),
+	new Array(2,"CatAsteroid","kotyanka.htm#catasteroid"),
+	new Array(2,"CatBalance","kotyanka.htm#catbalance"),
+	new Array(2,"CatBlazer","kotyanka.htm#catblazer"),
+	new Array(2,"CatByhanka","kotyanka.htm#catbyhanka"),
+	new Array(2,"CatDaminikov","kotyanka.htm#catdaminikov"),
+	new Array(2,"CatDev","kotyanka.htm#catdev"),
+	new Array(2,"CatDFSR","kotyanka.htm#catdfsr"),
+	new Array(2,"CatDragon","kotyanka.htm#catdragon"),
+	new Array(2,"CatEnterprise","kotyanka.htm#catenterprise"),
+	new Array(2,"CatExcalibur","kotyanka.htm#catexcalibur"),
+	new Array(2,"CatFFSR","kotyanka.htm#catffsr"),
+	new Array(2,"CatGollandec","kotyanka.htm#catgollandec"),
+	new Array(2,"CatGuns","kotyanka.htm#catguns"),
+	new Array(2,"CatHulls","kotyanka.htm#cathulls"),
+	new Array(2,"CatHullSeries","kotyanka.htm#cathullseries"),
+	new Array(2,"CatKeller","kotyanka.htm#catkeller"),
+	new Array(2,"CatLucrehulk","kotyanka.htm#catlucrehulk"),
+	new Array(2,"CatMandalorec","kotyanka.htm#catmandalorec"),
+	new Array(2,"CatMEFSR","kotyanka.htm#catmefsr"),
+	new Array(2,"CatMegaAcrynator","kotyanka.htm#catmegaacrynator"),
+	new Array(2,"CatMinistrator","kotyanka.htm#catministrator"),
+	new Array(2,"CatMLPFSR","kotyanka.htm#catmlpfsr"),
+	new Array(2,"CatMM","kotyanka.htm#catmm"),
+	new Array(2,"CatNuke","kotyanka.htm#catnuke"),
+	new Array(2,"CatPirateClan","kotyanka.htm#catpirateclan"),
+	new Array(2,"CatPizza","kotyanka.htm#catpizza"),
+	new Array(2,"CatReturn","kotyanka.htm#catreturn"),
+	new Array(2,"CatShips","kotyanka.htm#catships"),
+	new Array(2,"CatSimpleAcrynator","kotyanka.htm#catsimpleacrynator"),
+	new Array(2,"CatSlave","kotyanka.htm#catslave"),
+	new Array(2,"CatSpectre","kotyanka.htm#catspectre"),
+	new Array(2,"CatSpiderMan","kotyanka.htm#catspiderman"),
+	new Array(2,"CatSR1Equipment","kotyanka.htm#catsr1equipment"),
+	new Array(2,"CatStarShip","kotyanka.htm#catstarship"),
+	new Array(2,"CatStarWanderer","kotyanka.htm#catstarwanderer"),
+	new Array(2,"CatTerron","kotyanka.htm#catterron"),
+	new Array(2,"CatUpgrade","kotyanka.htm#catupgrade"),
+	new Array(2,"CatYamato","kotyanka.htm#catyamato"),
+	new Array(2,"CatYamato EvoBalance","kotyanka.htm#catyamatoevobalance"),
+	new Array(2,"CatZil","kotyanka.htm#catzil"),
+	new Array(1,"<font color='FFBC3D'><b>Polaria Mods</b></font>","polariamods.htm"), /* POLARIA MODS */
+	new Array(2,"FFPortrait","polariamods.htm#ffportrait"),
+	new Array(2,"GPortrait","polariamods.htm#gportrait"),
+	new Array(2,"HPortrait","polariamods.htm#hportrait"),
+	new Array(2,"MPortrait","polariamods.htm#mportrait"),
+	new Array(2,"PolarCoalitionBG","polariamods.htm#polarcoalitionbg"),
+	new Array(2,"PolarEmp","polariamods.htm#polaremp"),
+	new Array(2,"PolarEva","polariamods.htm#polareva"),
+	new Array(2,"PolarGovernment","polariamods.htm#polargovernment"),
+	new Array(2,"PolarGovernmentPlus","polariamods.htm#polargovernmentplus"),	
+	new Array(2,"PolarLights","polariamods.htm#polarlights"),
+	new Array(2,"PolarMenu","polariamods.htm#polarmenu"),
+	new Array(2,"PolarPirateBG","polariamods.htm#polarpiratebg"),
+	new Array(2,"PolarPortraits","polariamods.htm#polarportraits"),
+	new Array(2,"PolarStationsBG","polariamods.htm#polarstationsbg"),
+	new Array(2,"PolarStationsPlus","polariamods.htm#polarstationsplus"),
+	new Array(2,"PortraitsPlus","polariamods.htm#portraitsplus"),
+	new Array(2,"PPortrait","polariamods.htm#pportrait"),
+	new Array(1,"<font color='FFBC3D'><b>Вики по модам</b></font>","wiki.htm"), /* Вики */
+	new Array(1,"<font color='FFBC3D'><b>Обратная связь</b></font>","discord.htm"), /* Discord-сервер */
+	new Array(1,"<a href='mmtables.htm' target='_blank' style='color: #FFBC3D; font-weight: bold;'>Таблица микромодулей</a>"), /* Поиск микромодуля */
+	new Array(1,"<font color='FFBC3D'><b>Техническая поддержка</b></font>","supported_mods.htm"), /* Поддерживаемые моды */
+	new Array(1,"<font color='FFBC3D'><b>Список изменений</b></font>","changelog.htm"), /* Список изменений */
+	new Array(1,"<font color='FFBC3D'><b>Поддержать моддинг</b></font>","support.htm"), /* Поддержка моддинга */
+];
+var T = new toc(5,-23, t,'cont',-1);
+T.build();
+onload = init;
+function init(){
+	T.activate();
+	parent.MainMenu=T;
+	T.DABSelectByUrl(parent.cont.location.toString());
+}
+</SCRIPT>
+</HEAD>
+<BODY bgColor="#000000" leftMargin=0 topMargin=0 marginwidth="0" marginheight="0" onselectstart="document.selection.empty()" oncontextmenu="return false">
+<SCRIPT language=JavaScript>
+document.write(T.div);
+document.write(T.scripts);
+</SCRIPT>
+</BODY></HTML>
+

@@ -1,0 +1,1137 @@
+<html><head>
+<script language="Javascript"><!--
+if (self.name=="menu") {location.href="menu.htm"; parent.cont.location="universe_revolution.htm"}
+//--></script>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<link rel="stylesheet" type="text/css" href="styles.css">
+<link rel="stylesheet" type="text/css" href="table.css">
+<SCRIPT language="Javascript"> 
+<!-- 
+if (document.images) 
+{  
+img1on = new Image ;img1off = new Image; 
+img2on = new Image ;img2off = new Image; 
+ 
+img1on.src = "img/back1.gif";img1off.src = "img/back.gif";
+img2on.src = "img/forward1.gif";img2off.src = "img/forward.gif";
+} 
+function img_act(imgName) { 
+if (document.images) 
+{ imgOn = eval (imgName + "on.src"); 
+document [imgName].src = imgOn; } } 
+function img_inact(imgName) { 
+if (document.images) 
+{ imgOff = eval(imgName + "off.src"); 
+document [imgName].src = imgOff; } } 
+//--> 
+</SCRIPT>
+<style type=text/css><!--
+.b  { color:#d00; text-align:center;}
+.g  { color:#da28cb; text-align:center; }
+.place { color: #FFE4C4 }
+//--></style>
+  <!-- jQuery -->
+  <script src="js/jquery-1.10.2.min.js"></script>
+  
+  <!-- checkbox -->
+  <script src="js/checkbox.js"></script>
+
+  <!-- Fotorama -->
+  <link href="fotorama.css" rel="stylesheet">
+  <script src="js/fotorama.js"></script>
+</head>
+
+<body onselectstart="document.selection.empty()" oncontextmenu="return false" bgcolor="#000000" leftmargin="0" topmargin="0" rightmargin="0" bottommargin="0" marginwidth="0" marginheight="0">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr> 
+<td width="15"> </td>
+<td class="topnav"> 
+<div align="left"><a href="beginning.htm" onClick=parent.delay() hidefocus="true">Справочник</a> &gt; 
+<a href="universe.htm" onClick=parent.delay() hidefocus="true">Universe</a> &gt; Революция
+</div>
+</td>
+<td class="topnav" width="20">&nbsp;</td>
+<td class="topnav" width="79" valign="top"><a href="universe_planetarybattles.htm" onMouseOver="img_act('img1')" onMouseOut="img_inact('img1')" onClick=parent.delay() hidefocus="true"><img src="img/back.gif" width="79" height="20" name="img1" border="0" alt="Назад"></a></td>
+<td class="topnav" width="79" valign="top"><a href="universe_othermods.htm" onMouseOver="img_act('img2')" onMouseOut="img_inact('img2')" onClick=parent.delay() hidefocus="true"><img src="img/forward.gif" width="79" height="20" name="img2" alt="Вперед" border="0"></a></td>
+<td class="topnav" width="25">&nbsp;</td>
+</tr>
+</table>
+<br><br> <!-- Конец верхней панели -->
+<table width="95%" border="0" cellspacing="0" cellpadding="0"> <!-- Нет информации, почему тег оставлен открытым, но без него отступа слева и справа не будет. Так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<tr> <!-- Нет информации, почему тег оставлен открытым, влияния на функционал не оказывает. Но так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<td width="5%" valign="top"><img src="img/spacer.gif" width="25" height="1"></td> <!-- Регулируем сдвиг колонок вправо -->
+<td><span class="title2">Революция</span><br><br>
+<button id="exportBtn">Экспорт списка выбранных модов</button><br><!-- Начальная td -->
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td><p class="place"></p></td>
+<td><p class="place"></p></td></tr>
+<tr><td valign="top">
+• <a href=#revabmaps hidefocus="true">RevABMaps</a><br>
+• <a href=#revacryn hidefocus="true">RevAcryn</a><br>
+• <a href=#revcaravan hidefocus="true">RevCaravan</a><br>
+• <a href=#revcolonization hidefocus="true">RevColonization</a><br>
+• <a href=#revdiplomat hidefocus="true">RevDiplomat</a><br>
+• <a href=#revdominatorspy hidefocus="true">RevDominatorSpy</a><br>
+• <a href=#revelection hidefocus="true">RevElection</a><br>
+</td>
+<td valign="top">
+• <a href=#revjediquest hidefocus="true">RevJediQuest</a><br>
+• <a href=#revrangersarts hidefocus="true">RevRangersArts</a><br>
+• <a href=#revscientist hidefocus="true">RevScientist</a><br>
+• <a href=#revterrorist hidefocus="true">RevTerrorist</a><br>
+• <a href=#revtextquests hidefocus="true">RevTextQuests</a><br>
+• <a href=#revwarriorsattack hidefocus="true">RevWarriorsAttack</a><br>
+• <a href=#revwarriorsvspirates hidefocus="true">RevWarriorsVsPirates</a><br>
+</td></tr>
+</table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9"> <!-- Сепаратор из точек, отделяющий раздел якорей модов от всех прочих ячеек с заголовками и описаниями модов, которые идут ниже -->
+<tr> <!-- Начальный tr НЕ ТРОГАТЬ! -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0"> <!-- Используется как отступ на ячейкой 1, чтобы сепаратор из точек, расположенный на заглавием ячейки 1, не уехал на само заглавие -->
+</table>
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=revabmaps class="tooltip-right" data-tooltip="Авторы:&nbsp;Indra,&nbsp;DEM_on,&nbsp;Mik">RevABMaps</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_revabmaps" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Добавляет <span class="beige">6</span> новых карт для аркадного боя:<br><br>
+- "Ахинея"<br>
+- "Паучье логово"<br>
+- "Пульсар"<br>
+- "Пятое измерение"<br>
+- "Стролокобс"<br>
+- "Тачанка"<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_revabmaps_ahineia.jpg" data-caption="Ахинея">
+		<img src="img/universe_revabmaps_spider_lair.jpg" data-caption="Паучье логово">  
+		<img src="img/universe_revabmaps_pulsar.jpg" data-caption="Пульсар">
+		<img src="img/universe_revabmaps_5th_dimension.jpg" data-caption="Пятое измерение">
+		<img src="img/universe_revabmaps_strolokobs.jpg" data-caption="Стролокобс">
+		<img src="img/universe_revabmaps_tachanka.jpg" data-caption="Тачанка">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=revacryn class="tooltip-right" data-tooltip="Авторы:&nbsp;Ostap_Blender,&nbsp;Klaxons">RevAcryn</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_revacryn" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Новые серии акринов:<br><br>
+
+<span class="title-blue">Боевой дроид</span><br><br>
+<div align="left"> 
+<video loop autoplay muted playsinline">
+<source src="webm/universe_revacryn_battle_droid.webm" type="video/webm"/>
+</video>
+</div>
+<br>
+Восстановленная по старым схемам особая модель дроида, представляющая из себя не ремонтный девайс, но внешнюю независимую боевую платформу.<br>
+Прочные и эффективные узлы данного робота обеспечивают ему отличную живучесть, однако потребляемая в бою энергия отрицательно сказывается на работе всего остального бортового оборудования. Корпус робота покрыт надёжной бронёй, а сам он запрограммирован прикрывать корабль от огня противника собственным "телом".<br><br>
+Несовместим с микромодулями и не может быть улучшен на научной базе.<br>
+Продается с 5-го ГТУ на военной базе, <a href=universe_expansion.htm#exptc hidefocus="true">технологическом центре</a>, пиратской базе и доминионе.<br>
+Встречается производства: <div class=emblem-text><img src="img/emb/maloc.png"><img src="img/emb/peleng.png"><img src="img/emb/people.png"><img src="img/emb/pirateclan.png"></div><br><br>
+<div style="margin-bottom:20px;" class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td></td>
+		<td><span class="nametop">Казназатворный</span></td>
+		<td><span class="nametop">Гипноствольный</span></td>
+		<td><span class="nametop">Шимозабризантный</span></td>
+		<td><span class="nametop">Сфероваакумный</span></td>
+	</tr>	
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила энерг. оружия:</span></td>
+		<td>+6 ед.</td>
+		<td>+8 ед.</td>
+		<td>+12 ед.</td>
+		<td>+16 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила оскол. оружия:</span></td>
+		<td>+8 ед.</td>
+		<td>+11 ед.</td>
+		<td>+16 ед.</td>
+		<td>+22 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила ракетн. оружия:</span></td>
+		<td>+8 ед.</td>
+		<td>+11 ед.</td>
+		<td>+16 ед.</td>
+		<td>+22 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность стрельбы:</span></td>
+		<td>+30 ед.</td>
+		<td>+40 ед.</td>
+		<td>+50 ед.</td>
+		<td>+60 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Броня корпуса:</span></td>
+		<td>+5 ед.</td>
+		<td>+6 ед.</td>
+		<td>+7 ед.</td>
+		<td>+8 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость двигателя:</span></td>
+		<td>-150 ед.</td>
+		<td>-200 ед.</td>
+		<td>-300 ед.</td>
+		<td>-400 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность прыжка:</span></td>
+		<td>-9 пк.</td>
+		<td>-9 пк.</td>
+		<td>-15 пк.</td>
+		<td>-20 пк.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность радара:</span></td>
+		<td>-700</td>
+		<td>-700</td>
+		<td>-750</td>
+		<td>-1000</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность сканера:</span></td>
+		<td>-7%</td>
+		<td>-7%</td>
+		<td>-7%</td>
+		<td>-10%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность захвата:</span></td>
+		<td>-20 ед.</td>
+		<td>-30 ед.</td>
+		<td>-40 ед.</td>
+		<td>-50 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность захвата:</span></td>
+		<td>-10 ед.</td>
+		<td>-15 ед.</td>
+		<td>-20 ед.</td>
+		<td>-25 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Эффективн. дроида:</span></td>
+		<td colspan="4">-500000000 ед. (ремонт невозможен)</td>
+	</tr>
+</table>
+</div><br>
+
+<a name=revacrynu2><span class="title-blue">Необузданный Убиватор</span></a><br><br>
+<div align="left"> 
+<video loop autoplay muted playsinline">
+<source src="webm/universe_revacryn_wild_ubivator.webm" type="video/webm"/>
+</video>
+</div><br>
+Ещё более смертоносное творение Багорбы Ргнарыка - "Необузданный Убиватор". По-настоящему безумное устройство, претендующее на секретность уровня технологии создания гиперпространственных пузырей, в военное время, однако, вынужденно выпущенное на рынок, несмотря на непрерывно множащуюся череду таинственных смертей, связанных с его изготовлением и транспортировкой.<br>
+В бликах пламени космических взрывов, на передней панели корпуса Необузданного Убиватора проступает зловещая надпись на древнем малокском диалекте: "Не искушай меня, Громдар, ибо необуздан я в желаниях своих".<br><br>
+Несовместим с микромодулями и не может быть улучшен на научной базе.<br>
+Есть шанс найти в продаже при ГТУ >=<span class="beige">7</span> на военной базе, пиратской базе или <a href=universe_shusrangers.htm#shumercs hidefocus="true">центре наемников</a>.<br>
+Встречается производства: <div class=emblem-text><img src="img/emb/maloc.png"><img src="img/emb/peleng.png"><img src="img/emb/people.png"><img src="img/emb/fei.png"><img src="img/emb/gaal.png"><img src="img/emb/pirateclan.png"></div><br><br>
+<div style="margin-bottom:18px;">
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила энерг. оружия:</span></td>
+		<td>+25 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила оскол. оружия:</span></td>
+		<td>+35 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность радара:</span></td>
+		<td>-500000000</td>
+	</tr>
+</table>
+</div><br>
+
+<a name=revacrynu1><span class="title-blue">Неуправляемый Убиватор</span></a><br><br>
+<div align="left"> 
+<video loop autoplay muted playsinline">
+<source src="webm/universe_revacryn_unguided_ubivator.webm" type="video/webm"/>
+</video>
+</div>
+<br>
+Порождение больной инженерной фантазии безумного малокского гения Багорбы Ргнарыка - "Неуправляемый Убиватор", содержащий в себе почти неизученное мощнейшее устройство для универсальной энергоконверсии. При установке Убиватора в отсек для радара, вся доступная в нём энергия перенаправляется на усиление орудийных подсистем. Пользоваться радаром в этом случае становится невозможно, зато боевая мощь корабля возрастает многократно.<br>
+Пять крупнейших галактических религий предали это устройство анафеме, а семь - канонизировали и сделали главным объектом своего культа.<br><br>
+Несовместим с микромодулями и не может быть улучшен на научной базе.<br>
+Есть шанс найти в продаже при ГТУ >=<span class="beige">7</span> на военной базе, пиратской базе или <a href=universe_shusrangers.htm#shumercs hidefocus="true">центре наемников</a>.<br>
+Встречается производства: <div class=emblem-text><img src="img/emb/maloc.png"><img src="img/emb/peleng.png"><img src="img/emb/people.png"><img src="img/emb/fei.png"><img src="img/emb/gaal.png"><img src="img/emb/pirateclan.png"></div><br><br>
+<div style="margin-bottom:17px;">
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила энерг. оружия:</span></td>
+		<td>+20 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила оскол. оружия:</span></td>
+		<td>+30 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность радара:</span></td>
+		<td>-500000000</td>
+	</tr>
+</table>
+</div><br>
+
+<a name=revacrynnokm><span class="title-blue">НОКМ-3314М</span></a><br><br>
+<div align="left"> 
+<video loop autoplay muted playsinline">
+<source src="webm/universe_revacryn_nokm.webm" type="video/webm"/>
+</video>
+</div>
+<br>
+Причиной создания этого странного агрегата стал дипломатический инцидент, в ходе которого посол Земли пригрозил послу Рамгатру "показать Кузькину мать". А на Рамгатру, долго не раздумывая, решили, что эта самая "Кузькина мать" есть некое абсолютное оружие, в связи с чем был срочно развёрнут проект "Наш ответ Кузькиной матери".<br><br>
+Результатом данного проекта стал тяжеленный и очень дорогой агрегат, который в автоматическом режиме создаёт портативные ядерные боеголовки из обычного звездолётного топлива и наноклея из резервуаров дроида, устанавливая получившиеся снаряды в боеголовки обычных ракет и торпед. Ну а поскольку в Уставе красным по жёлтому сказано, что топливовод у корабля должен быть всего один, агрегат спроектирован так, чтобы его можно было устанавливать только <span class="beige">вместо двигателя</span>, со всеми вытекающими отсюда последствиями.<br><br>
+Несовместим с микромодулями и не может быть улучшен на научной базе.<br>
+Продается после <span class="beige">14-го</span> года и ГТУ >=<span class="beige">6</span> (на военных базах и планете Рамгатру).<br>
+Встречается производства: <div class=emblem-text><img src="img/emb/maloc.png"></div><br><br>
+<div style="margin-bottom:18px;">
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила ракетн. оружия:</span></td>
+		<td>+120 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость двигателя:</span></td>
+		<td>-500000000 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность прыжка:</span></td>
+		<td>-500000000 пк.</td>
+	</tr>
+</table>
+</div><br>
+
+<span class="title-blue">Сборочный дроид</span><br><br>
+<div align="left"> 
+<video loop autoplay muted playsinline">
+<source src="webm/universe_revacryn_assembly_droid.webm" type="video/webm"/>
+</video>
+</div>
+<br>
+Специализированный дроид, часто применяемый при постройке космических станций. Вопреки своей конструкции и вшитой программе, способен работать в качестве ремонтного даже на обычных космических кораблях, однако мало какой капитан захочет завести себе такого "друга".<br><br>
+Прожорливость сборочного дроида в работе <span class="debuff">обесточивает корабль</span> практически полностью, оставляя всем прочим системам лишь жалкие крохи для поддержания самого базового функционала. Но хуже всего приходится орудийным установкам, которые дроид (в диагностических целях) <span class="debuff">отрубает целиком</span>. Сам же дроид от экстремальных условий работы в открытом космосе пребывает далеко "не в восторге", а потому выходит из строя гораздо раньше намеченного срока.<br><br>
+Несовместим с микромодулями и не может быть улучшен на научной базе.<br>
+Есть шанс найти в продаже при ГТУ >=<span class="beige">5</span> на центре рейнджеров, научной базе, медицинском или <a href=universe_expansion.htm#exptc hidefocus="true">технологическом центре</a>.<br>
+Встречается производства: <div class=emblem-text><img src="img/emb/peleng.png"><img src="img/emb/people.png"><img src="img/emb/fei.png"><img src="img/emb/gaal.png"></div><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td></td>
+		<td><span class="nametop">Наноканифольный</span></td>
+		<td><span class="nametop">Аргоноимпульсный</span></td>
+		<td><span class="nametop">Рентгенотронный</span></td>
+		<td><span class="nametop">Ультрабозоновый</span></td>
+	</tr>	
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Эффективность дроида:</span></td>
+		<td>100 ед.</td>
+		<td>150 ед.</td>
+		<td>200 ед.</td>
+		<td>250 ед.</td>
+	</tr>
+</table>
+</div><br><br>
+При установке на <span class="beige">станцию</span> никаких штрафов не имеет.<br><br>
+<span class="debuff">Дает штрафы при установке на корабль</span>:<br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила энерг. оружия:</span></td>
+		<td>-100%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила оскол. оружия:</span></td>
+		<td>-100%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Сила ракетн. оружия:</span></td>
+		<td>-100%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость двигателя:</span></td>
+		<td>-1200 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность прыжка:</span></td>
+		<td>-30 пк.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность радара:</span></td>
+		<td>-1500</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность сканера:</span></td>
+		<td>-30%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность захвата:</span></td>
+		<td>-100 ед.</td>
+	</tr>	
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность захвата:</span></td>
+		<td>-50 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Генератор поля:</span></td>
+		<td>-30%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Прочность дроида:</span></td>
+		<td>-75%</td>
+	</tr>
+</table>
+</div><br><br>
+
+<span class="title-blue">Спаренный двигатель I-III</span><br><br>
+<div align="left"> 
+<video loop autoplay muted playsinline">
+<source src="webm/universe_revacryn_twin_engine.webm" type="video/webm"/>
+</video>
+</div>
+<br>
+Уникальная совместная разработка гаальских и фэянских учёных - спаренный двигатель, построенный на принципе ювелирной синхронизации двух раздельных турбин. Отдельно друг от друга данные силовые установки не представляют никакого интереса, но работая в слаженном дуплете, они способны выдавать куда большую мощность, чем можно было бы ожидать от двигателей подобного класса.<br><br>
+Продается с 1/3/4-го ГТУ на центре рейнджеров, научной базе, <a href=universe_expansion.htm#exptc hidefocus="true">технологическом центре</a>, <a href=universe_shusrangers.htm#shumercs hidefocus="true">центре наемников</a>, <a href=universe_shusrangers.htm#shumercshq hidefocus="true">штабе наемников</a>.<br>
+Встречается производства: <div class=emblem-text><img src="img/emb/fei.png"><img src="img/emb/gaal.png"></div><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td></td>
+		<td><span class="nametop">I</span></td>
+		<td><span class="nametop">II</span></td>
+		<td><span class="nametop">III</span></td>
+	</tr>	
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость двигателя:</span></td>
+		<td>+40 ед.</td>
+		<td>+50 ед.</td>
+		<td>+60 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность прыжка:</span></td>
+		<td>+4 пк.</td>
+		<td>+5 пк.</td>
+		<td>+6 пк.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык маневренности:</span></td>
+		<td>-2</td>
+		<td>-2</td>
+		<td>-2</td>
+	</tr>
+</table>
+</div><br><br>
+
+<span class="title-blue">Спаренный топливный бак I-III</span><br><br>
+<div align="left"> 
+<video loop autoplay muted playsinline">
+<source src="webm/universe_revacryn_twin_fueltank.webm" type="video/webm"/>
+</video>
+</div>
+<br>
+Умное программное обеспечение этого бака контролирует работу четырёх спаренных инжекторов, впрыскивая горючее строго на этапе разгона ускорительного контура двигателя, что обеспечивает кораблю солидный прирост к скорости и дальности прыжка.<br><br>
+Продается с 1/3/4-го ГТУ на центре рейнджеров, научной базе, <a href=universe_expansion.htm#exptc hidefocus="true">технологическом центре</a>, <a href=universe_shusrangers.htm#shumercs hidefocus="true">центре наемников</a>, <a href=universe_shusrangers.htm#shumercshq hidefocus="true">штабе наемников</a>.<br>
+Встречается производства: <div class=emblem-text><img src="img/emb/fei.png"><img src="img/emb/gaal.png"></div><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td></td>
+		<td><span class="nametop">I</span></td>
+		<td><span class="nametop">II</span></td>
+		<td><span class="nametop">III</span></td>
+	</tr>	
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Скорость двигателя:</span></td>
+		<td>+40 ед.</td>
+		<td>+50 ед.</td>
+		<td>+60 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность прыжка:</span></td>
+		<td>+4 пк.</td>
+		<td>+5 пк.</td>
+		<td>+6 пк.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык маневренности:</span></td>
+		<td>-2</td>
+		<td>-2</td>
+		<td>-2</td>
+	</tr>
+</table>
+</div><br><br>
+
+<span class="title-blue">Технолитический генератор защиты I-III</span><br><br>
+<div align="left"> 
+<video loop autoplay muted playsinline">
+<source src="webm/universe_revacryn_technolite_defgen.webm" type="video/webm"/>
+</video>
+</div>
+<br>
+Технолитическое оборудование работает на акриновом генераторе реструктуризации материи. Излучение воздействует на толщину брони, тем самым увеличивая её в размере. Оборудование, использующее такой генератор, работает эффективнее, а также становится заметно устойчивее к поломкам. К сожалению, из-за реструктуризации атомных связей в материале брони, сила гравитационного поля корпуса существенно возрастает.<br><br>
+Продается с 1/3/4-го ГТУ на центре рейнджеров, медицинском или <a href=universe_expansion.htm#exptc hidefocus="true">технологическом центре</a>, <a href=universe_shusrangers.htm#shumercs hidefocus="true">центре наемников</a>, <a href=universe_shusrangers.htm#shumercshq hidefocus="true">штабе наемников</a>.<br>
+Встречается производства: <div class=emblem-text><img src="img/emb/maloc.png"><img src="img/emb/peleng.png"><img src="img/emb/people.png"><img src="img/emb/fei.png"><img src="img/emb/gaal.png"></div><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td></td>
+		<td><span class="nametop">I</span></td>
+		<td><span class="nametop">II</span></td>
+		<td><span class="nametop">III</span></td>
+	</tr>	
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Броня корпуса:</span></td>
+		<td>+1 ед.</td>
+		<td>+2 ед.</td>
+		<td>+3 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Генератор поля:</span></td>
+		<td>+1%</td>
+		<td>+2%</td>
+		<td>+2%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык техники:</span></td>
+		<td></td>
+		<td>-1</td>
+		<td>-1</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Масса корабля:</span></td>
+		<td>+7%</td>
+		<td>+12%</td>
+		<td>+17%</td>
+	</tr>	
+</table>
+</div><br><br>
+<span class="title-blue">Технолитический захват I-III</span><br><br>
+<div align="left"> 
+<video loop autoplay muted playsinline">
+<source src="webm/universe_revacryn_technolite_hook.webm" type="video/webm"/>
+</video>
+</div>
+<br>
+Продается с 1/3/4-го ГТУ на центре рейнджеров, медицинском или <a href=universe_expansion.htm#exptc hidefocus="true">технологическом центре</a>, <a href=universe_shusrangers.htm#shumercs hidefocus="true">центре наемников</a>, <a href=universe_shusrangers.htm#shumercshq hidefocus="true">штабе наемников</a>.<br>
+Встречается производства: <div class=emblem-text><img src="img/emb/maloc.png"><img src="img/emb/peleng.png"><img src="img/emb/people.png"><img src="img/emb/fei.png"><img src="img/emb/gaal.png"></div><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td></td>
+		<td><span class="nametop">I</span></td>
+		<td><span class="nametop">II</span></td>
+		<td><span class="nametop">III</span></td>
+	</tr>	
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Броня корпуса:</span></td>
+		<td>+1 ед.</td>
+		<td>+2 ед.</td>
+		<td>+3 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность захвата:</span></td>
+		<td>+5 ед.</td>
+		<td>+10 ед.</td>
+		<td>+15 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык техники:</span></td>
+		<td></td>
+		<td>-1</td>
+		<td>-1</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Масса корабля:</span></td>
+		<td>+5%</td>
+		<td>+10%</td>
+		<td>+15%</td>
+	</tr>	
+</table>
+</div><br><br>
+<span class="title-blue">Технолитический радар I-III</span><br><br>
+<div align="left"> 
+<video loop autoplay muted playsinline">
+<source src="webm/universe_revacryn_technolite_radar.webm" type="video/webm"/>
+</video>
+</div>
+<br>
+Продается с 1/3/4-го ГТУ на центре рейнджеров, медицинском или <a href=universe_expansion.htm#exptc hidefocus="true">технологическом центре</a>, <a href=universe_shusrangers.htm#shumercs hidefocus="true">центре наемников</a>, <a href=universe_shusrangers.htm#shumercshq hidefocus="true">штабе наемников</a>.<br>
+Встречается производства: <div class=emblem-text><img src="img/emb/maloc.png"><img src="img/emb/peleng.png"><img src="img/emb/people.png"><img src="img/emb/fei.png"><img src="img/emb/gaal.png"></div><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td></td>
+		<td><span class="nametop">I</span></td>
+		<td><span class="nametop">II</span></td>
+		<td><span class="nametop">III</span></td>
+	</tr>	
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Броня корпуса:</span></td>
+		<td>+1 ед.</td>
+		<td>+2 ед.</td>
+		<td>+3 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Дальность радара:</span></td>
+		<td>+100</td>
+		<td>+200</td>
+		<td>+300</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык техники:</span></td>
+		<td></td>
+		<td>-1</td>
+		<td>-1</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Масса корабля:</span></td>
+		<td>+5%</td>
+		<td>+10%</td>
+		<td>+15%</td>
+	</tr>	
+</table>
+</div><br><br>
+<span class="title-blue">Технолитический сканер I-III</span><br><br>
+<div align="left"> 
+<video loop autoplay muted playsinline">
+<source src="webm/universe_revacryn_technolite_scanner.webm" type="video/webm"/>
+</video>
+</div>
+<br>
+Продается с 1/3/4-го ГТУ на центре рейнджеров, медицинском или <a href=universe_expansion.htm#exptc hidefocus="true">технологическом центре</a>, <a href=universe_shusrangers.htm#shumercs hidefocus="true">центре наемников</a>, <a href=universe_shusrangers.htm#shumercshq hidefocus="true">штабе наемников</a>.<br>
+Встречается производства: <div class=emblem-text><img src="img/emb/maloc.png"><img src="img/emb/peleng.png"><img src="img/emb/people.png"><img src="img/emb/fei.png"><img src="img/emb/gaal.png"></div><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td></td>
+		<td><span class="nametop">I</span></td>
+		<td><span class="nametop">II</span></td>
+		<td><span class="nametop">III</span></td>
+	</tr>	
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Броня корпуса:</span></td>
+		<td>+1 ед.</td>
+		<td>+2 ед.</td>
+		<td>+3 ед.</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Мощность сканера:</span></td>
+		<td>+1%</td>
+		<td>+2%</td>
+		<td>+3%</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык техники:</span></td>
+		<td></td>
+		<td>-1</td>
+		<td>-1</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Масса корабля:</span></td>
+		<td>+5%</td>
+		<td>+10%</td>
+		<td>+15%</td>
+	</tr>	
+</table>
+</div><br><br>
+
+Помимо вышеперечисленного:<br><br>
+- Мод слегка изменяет работу артефакта "Дроид младший". Теперь он может чинить корабль даже при отсутствии в слоте основного дроида.<br>
+- Незначительно ослаблен ММ "<span class="beige">Акринатор</span>". Теперь он будет усиливать акриновые бонусы в <span class="beige">2.5</span> раза (в стандартной игре - в <span class="beige">3</span> раза).
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=revcaravan class="tooltip-right" data-tooltip="Авторы:&nbsp;Ostap_Blender,&nbsp;Klaxons">RevCaravan</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_revcaravan" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Через ~1.5 г. от начала игры, в некоторых системах неожиданно начинаются распродажи запрещённого товара, и могут появиться ушлые торговцы, желающие наварить на этом деньжат.<br>
+При этом поставки веществ с планеты на планету будут осуществляться такими торговцами в особо крупных размерах.<br>
+Событие повторяемо.<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_revcaravan2.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=revcolonization class="tooltip-right" data-tooltip="Автор:&nbsp;Ostap_Blender">RevColonization</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_revcolonization" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Вам предстоит взять под своё шефство Медицинскую Базу, которая разместится на поверхности незаселённой планеты, чтобы помочь обитающим там Мензолам пережить эпидемию.<br><br>
+Диалог о помощи мензолам появится лишь на одном медицинском центре во всей галактике - том, который игрок посетит после <span class="beige">~апреля 3305 г.</span> (на всех остальных МЦ диалога не будет).<br>
+При этом требуется, чтобы данный МЦ находился в коалиционной системе.<br><br>
+Когда база окажется на планете, вы сможете развернуть на ней производство товаров (при умелом управлении, это позволит отбить все затраты на ее содержание). А в некоторых случаях, археологи найдут на поверхности интересные предметы (об этом придет соответствующее уведомление на нижней панели).<br><br>
+<script>
+$(document).on('click','.spoiler-trigger',function(e){e.preventDefault();$(this).toggleClass('active');$(this).parent().find('.spoiler-block').first().slideToggle(300);})
+</script> <!--  код спойлера, можно вставить однократно в любом месте страницы, слишком короткий, чтобы подключать в js //--> 
+<div>
+	<a href="#" class="spoiler-trigger"><span>Cписок возможных находок (спойлер):</span></a>
+	<div class="spoiler-block">
+	<table cellspacing=2 cellpadding=0>
+	<tr>
+		<td style="padding: 2px;"><img src="img/artefacts/2ArtAntigrav.png" class="u24p"></td>
+		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Антигравитатор</span></td>
+	</tr>
+	<tr>
+		<td style="padding: 2px;"><img src="img/artefacts/2ArtAnalyzer.png" class="u24p"></td>
+		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Вероятностный анализатор</span></td>
+	</tr>
+	<tr>
+		<td style="padding: 2px;"><img src="img/eq/vertix.png" class="u24p"></td>
+		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Вертикс (с весом меньше минимального)</span></td>
+	</tr>
+	<tr>
+		<td style="padding: 2px;"><img src="img/artefacts/2ArtMiniExpl.png" class="u24p"></td>
+		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Локализатор взрывной волны</span></td>
+	</tr>
+	<tr>
+		<td style="padding: 2px;"><img src="img/universe_revcolonization_statue.png" class="u24p"></td>
+		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Медная статуэтка неизвестному рейнджеру</span></td>
+	</tr>
+	<tr>
+		<td style="padding: 2px;"><img src="img/eq/scaner4.png" class="u24p"></td>
+		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Молекулярный сканер</span></td>
+	</tr>
+	<tr>
+		<td style="padding: 2px;"><img src="img/artefacts/2ArtNano.png" class="u24p"></td>
+		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Нанитоиды</span></td>
+	</tr>
+	<tr>
+		<td style="padding: 2px;"><img src="img/universe_revcolonization_plasm.png" class="u24p"></td>
+		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Окаменелая протоплазма</span></td>
+	</tr>
+	<tr>
+		<td style="padding: 2px;"><img src="img/artefacts/2ArtSpeed.png" class="u24p"></td>
+		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Пси-ускоритель материи</span></td>
+	</tr>
+	<tr>
+		<td style="padding: 2px;"><img src="img/eq/engine5.png" class="u24p"></td>
+		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Сплэшевый двигатель</span></td>
+	</tr>
+	<tr>
+		<td style="padding: 2px;"><img src="img/artefacts/2ArtFuel.png" class="u24p"></td>
+		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Черная жижа</span></td>
+	</tr>
+	<tr>
+		<td style="padding: 2px;"><img src="img/eq/rezak.png" class="u24p"></td>
+		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Электронный резак</span></td>
+	</tr>
+	<tr>
+		<td style="padding: 2px;"><img src="img/universe_revcolonization_transmitter.png" width="23" height="24"></td>
+		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Z-трансмиттер</span></td>
+	</tr>
+	</table><br>
+	Могут быть получены лишь в одном экземпляре каждого вида.<br>
+	</div>
+</div>
+<br>
+Находки вам доставят бесплатно, однако для их вручения требуется ваше личное присутствие. Некоторые из них можно выгодно продать в правительстве планеты, которую МЦ укажет при запросе на получение предмета.<br>
+Предметы из этого мода, связанные с клисанами - декоративны (не активируемы, не имеют механик и годятся только на продажу).<br><br>
+<table style="margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/universe_revcolonization_satellite.png" width="32" height="32"></div></td>
+<td width=20px></td>
+<td>Для управления производством или получения найденных предметов, потребуется связаться с базой: для этого нужно выбросить в космос особый спутник, находясь на расстоянии не более <span class="beige">250</span> от планеты, на которую МЦ совершал посадку и пропустить 1 ход. Данный спутник выдается в момент спонсирования колонизации.<br>
+Обязательно подбирайте его после диалога и <span class="beige">не теряйте</span> его на всем протяжении события!</td>
+</tr>
+</table>
+<table style="margin-top:7px; margin-bottom:20px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=20px></td>
+<td>Из за ошибки в скрипте, при сдаче некоторых находок через правительственный диалог, из трюма могут забрать и то, что вы отдавать совсем не планировали. Чтобы подобного не произошло, перед сдачей предмета, оставьте в трюме только его (а все остальное отправьте на склад).<br><br>
+Будьте внимательны в диалоге: при выборе реплики "нет, не желаю" или "завершаем проект, отныне база распущена", вы теряете доступ к событию на всю партию. То же самое произойдет, если МЦ, на котором этот диалог появился, уничтожат до того, как он оказался на планете.
+</td>
+</tr>
+</table>
+О деятельности базы можно почитать в новостях.<br><br>
+По первоначальной задумке автора, медицинский центр должен был взлетать с планеты либо сам по себе (после <span class="beige">~2,5</span> лет с момента посадки) либо если археологами найдено более <span class="beige">12</span> предметов, либо досрочно (если выбрать такой пункт в диалоге).<br><br>
+<span class="redbeige">Однако в моде есть баг:</span> на деле, таймер в 2,5 года отсчитывается не с даты согласия на колонизацию, а с момента запуска скрипта (~3305 год). Поэтому, если вы хотите, чтобы МЦ находился на планете положенные 2,5 года, соглашайтесь на колонизацию сразу в 3305-м. Если отложить решение, реальное время пребывания базы сокращается (иногда до года или меньше). Впрочем, баг иногда срабатывает и в обратную сторону: таймер игнорируется, и база остаётся на планете дольше положенного.<br><br>
+После взлета базы, событие считается завершенным. При этом, производство товаров и деятельность археологов на планете прекращаются и более спонсировать колонизацию в партии уже не предложат.<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_revcolonization1.jpg">
+		<img src="img/universe_revcolonization2.jpg" data-caption="Связь с базой: спутник<br>сброшен на орбиту">
+		<img src="img/universe_revcolonization3.jpg" data-caption="Некоторые находки база предложит продать <br>в правительстве указанной планеты">
+		<img src="img/universe_revcolonization4.jpg">  
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=revdiplomat class="tooltip-right" data-tooltip="Автор:&nbsp;Ostap_Blender">RevDiplomat</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_revdiplomat" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Группа пиратов атакует влиятельного дипломата. Игрок может как прийти ему на помощь, так и помочь пиратам убить дипломата.<br>
+Награда за разное прохождение задания - разная.<br><br>
+<div>
+	<a href="#" class="spoiler-trigger"><span>Награда (спойлер):</span></a>
+	<div class="spoiler-block">
+	- Пираты предложат за капсулу с дипломатом деньги, оружие или вещества (в виде товара)<br>
+	- Если спасти корабль дипломата, то он даст в подарок пустую капсулу<br>
+	- Если сдать капсулу (с дипломатом или пустую) на научную базу, ученые предложат на выбор деньги или улучшение отношения с одной из рас коалиции<br><br>
+	Находясь на стороне пиратского клана и получив звание "рейдер", можно убедить пиратов оставить дипломата в покое без боя (но в этом случае, награды не будет).<br>
+	</div>
+</div>
+<br>
+Событие однократно и случится после ~3302 г.<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_revdiplomat1.jpg">
+		<img src="img/universe_revdiplomat2.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=revdominatorspy class="tooltip-right" data-tooltip="Автор:&nbsp;Ostap_Blender">RevDominatorSpy</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_revdominatorspy" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Научная база выдаёт рейнджеру задание, в котором вам следует проследить за определённым доминатором и записать все разведданные на диск памяти специального зонда.<br>
+Однако, сперва данный зонд необходимо будет добыть с пеленгского шпионского корабля (достаточно пострелять по нему и поговорить).<br><br>
+После этого, подлетите вплотную к <span class="beige">квестовому</span> доминатору и выбросьте рядом с ним зонд. Пока он находится на близком расстоянии, то будет записывать данные, заполняя свою память на некоторое число процентов за ход. Вам необходимо заполнить память зонда >90% и менее 96% (переполнение значения приведет к утере собранной информации).<br>
+Со слежкой не рекомендуется медлить (это может привести к провалу квеста).<br>
+Награда за выполнение задания - денежное вознаграждение.<br><br>
+Условия скрипта: система с научной базой должна находиться не дальше 40 пк. от системы, где есть планета пеленгов и не дальше 40 пк. от системы с доминаторами.<br>
+Событие однократно и случится после ~3302 г.<br><br>
+<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_revdominatorspy1.jpg">
+		<img src="img/universe_revdominatorspy2.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=revelection class="tooltip-right" data-tooltip="Автор:&nbsp;Ostap_Blender">RevElection</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_revelection" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+<div align="left">
+<img src="img/universe_revelection.jpg" width="656" height="519">
+</div><br>
+Игровая ситуация, где игроку предлагают поучаствовать в выборах на определённой планете.<br>
+Квест имеет несколько ветвей прохождения, с разным итоговым результатом. Полезную информацию в себе содержат транклюкаторы гаальца.<br><br>
+Условия начала скрипта: в звёздной системе, в которую игрок совершит прыжок, должны быть по меньшей мере, 2 человеческие планеты и 1 незаселённая.<br>
+Событие однократно и случится после ~3304 г.<br><br>
+<img src="img/sage.gif" width="32" height="28" class="float">Решение квеста крайне неочевидно. Если не знать заранее его прохождение, вероятность успешного выполнения - почти нулевая.<br><br>
+<div>
+	<a href="#" class="spoiler-trigger"><span>Прохождение (cпойлер):</span></a>
+	<div class="spoiler-block">
+	Перед тем как активировать событие, крайне рекомендуется получить статус "воин".<br><br>
+	При прилете в систему, с вами заговорит агитатор. Он попытается подкупить вас, чтобы вы проголосовали на выборах за "правильного" кандидата. Соглашаемся.<br>
+	Садимся на планету. Попутно можно ознакомиться со списком "программ" других кандидатов. Ни за кого не голосуем!<br><br>
+	Вместо этого признаемся, что нас пытались подкупить и соглашаемся на то, чтобы разыскать кандитата-мошенника (при этом, вы автоматически проголосуете за "правильного" кандитата, но так и задумано в целях конспирации). На поиски дается лишь пара-тройка месяцев.<br><br>
+	Взлетаем. Агигатор дает небольшое вознаграждение за "правильный" голос (но не знает о вашем настоящем задании). На следующий ход он предложит вам сыграть роль "массовки": кружить вместе с другими кораблями возле указанной планеты за вознаграждение 100 cr./ход (платят за это только до окончания того срока, который вам отвели на поиски мошенника).<br>
+	Если остаться в роли "массовки" и проигнорировать поиски, можно заработать ~2000-3000 cr. Но это отнюдь не самый выгодный исход.<br><br>
+	Выгоднее - разогнать "массовку".<br>
+	В ее составе: малок-пират, пеленг под "кайфом", обманутый работодателем человек, надменный фэянин-ученый, и гаалец с транклюкаторами, которых ему нечем "кормить".<br><br>
+	Ни в коем случае не разговаривайте с npc из массовки (кроме транклюкаторов) "просто так" - один-единственный выбор неправильной реплики в диалоге (или отсутствие на борту нужных предметов) может провалить квест!<br><br>
+	Разговаривать с транклюкаторами не обязательно. Они могут подсказать некоторую информацию о квестовых npc, но просто так ничего не расскажут: нужно угадать пароль, который постоянно меняется (а следующая попытка его ввода доступна только через 1 ход).<br><br>
+	Начните с пеленга. Ему нужно 10 т. "веществ". Откройте диалог с ним, но не отдавайте их ему просто так, а заставьте вытряхнуть содержимое трюма. Пеленг выронит доминаторский энергопакет. Подберите его. Сам пеленг после этого не улетает, а продолжит кружить на орбите, но это не важно.<br><br>
+	Отдайте энергопакет гаальцу с транклюкаторами.<br><br>
+	Малок-пират откажется вести с вами дела, если вы не имеете статус "воин". В диалоге выбираем: 1) "добиваться всего силой" 2) "о воинской чести" 3) "предложить помощь".<br><br>
+	В результате, он попросит принести 2 тяжелые пушки. Соль в том, что пушки подойдут не любые, а только определенные и только с той планеты, на которой вам предлагали проголосовать.<br>
+	Покупаем в ее магазине малокский третон весом 50 и малокский волновой фазер весом 80 (они спавнятся там специально для квеста).<br>
+	Возвращаемся к малоку. Скидываем ему через диалог первую пушку. Ждем, пока он ее подберет. Потом скидываем через диалог вторую. Подобрав ее, он улетает на планету (о дальнейшей его судьбе можно прочитать в новостях).<br><br>
+	Фэянин. Ему нужны 20 т. техники. В диалоге выбираем: 1) "во-первых здравствуй" 2) "я тебя узнаю" 3) "твоя теория гениальна". Предлагаем ему технику (и она выбрасывается). Ждем, пока он ее подберет. После этого ученый оставит небольшое денежное вознаграждение и улетает.<br><br>
+	Человек. Говорим с ним, узнаем, что его обманули. Однако, от вашей помощи он при этом отказывается. Летим на планету с выборами. Рассказываем о его судьбе и предлагаем чиновнику: вы платите из своего кармана, а он создает видимость, что это правительство вернуло деньги обманутому. Успешный диалог состоится лишь в случае, если вы имеете статус "воин" или "торговец". Взлетаем. Человек улетает.<br><br>
+	Далее с вами свяжется агитатор, крайне недовольный тем, что вы разогнали массовку. Воевать с ним смысла не имеет. Выясняется, что массовка была нужна для того, чтобы все думали, что кандидат находился на определенной планете (а на самом деле, он прятался на другой, на своей вилле). Чтобы вы исправили свою "оплошность", агигатор предлагает такой расклад: он забирает кандидата с той планеты, где он сейчас, и передает капсулу с ним вам, а вы спрячете его у себя на борту и отвезете в безопасное место. Соглашаемся.<br><br>
+	Но везем капсулу отнюдь не в "безопасное место" (тем более, что оно в квесте и не предусмотрено), а сдаем прямиком в руки правоохранительных органов на квестовой планете. За это вас ждет неплохое денежное вознаграждение и мультирезонатор.
+	</div>
+</div><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=revjediquest class="tooltip-right" data-tooltip="Автор:&nbsp;Ostap_Blender">RevJediQuest</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_revjediquest" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+<img src="img/universe_revjediquest.png" width="32" height="32" class="float"> Добавление в игру скрипт-квеста в космосе про Джедайский световой меч.<br>
+Необходимо получить меч на сохранение от одного джедая и передать другому. За данным мечом идёт охота пиратов, будьте осторожны.<br><br>
+<img src="img/sage.gif" width="32" height="28" class="float">Квестовых пиратов <span class="beige">обязательно</span> нужно успеть уничтожить менее чем за 300 дней с момента диалога с ними. После этого, с одной из планет взлетит рейнджер Люкс Небоходов (ни он, ни пираты не покидают пределов системы своего спавна). Рекомендуется вручить ему меч как можно скорее (пока он жив и прошло не >13 лет с момента уничтожения пиратов, иначе квест будет провален).<br><br>
+<div>
+	<a href="#" class="spoiler-trigger"><span>Награда (спойлер):</span></a>
+	<div class="spoiler-block">
+	Один из артефактов ниже (рандом, определяется на старте партии):<br><br>
+	<table cellspacing=2 cellpadding=0>
+	<tr>
+		<td><img src="img/artefacts/2ArtNano.png" class="u24p"></td>
+		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Нанитоиды</span></td>
+	</tr>
+	<tr>
+		<td><img src="img/artefacts/2ArtSpeed.png" class="u24p"></td>
+		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Пси-ускоритель материи</span></td>
+	</tr>
+	</table><br>
+	</div>
+</div>
+<br>
+Условие начала скрипта: в системе должно быть 2 планеты с любыми коалиционными расами.<br>
+Событие однократно и случится после ~3302 г.<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_revjediquest1.jpg">
+		<img src="img/universe_revjediquest2.jpg">
+		<img src="img/universe_revjediquest3.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=revrangersarts class="tooltip-right" data-tooltip="Автор:&nbsp;Ostap_Blender">RevRangersArts</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_revrangersarts" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Примерно каждые 2-3 года данный мод будет выдавать подходящие стандартные артефакты случайным npc-рейнджерам, которые те смогут эффективно использовать.<br>
+Артефакты выдаются рейнджерам, находящимся на стороне коалиции и не являющимся компаньонами игрока.<br>
+Шанс на дроп при уничтожении корабля: 5-10%.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=revscientist class="tooltip-right" data-tooltip="Автор:&nbsp;Ostap_Blender">RevScientist</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_revscientist" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Игровая ситуация про неудачливого учёного, который по случайности при "секретном" эксперименте взорвал научную базу Аннигиляции.<br><br>
+<div>
+	<a href="#" class="spoiler-trigger"><span>Награда (спойлер): </span></a>
+	<div class="spoiler-block">
+	Как только вы совершите прыжок в систему, запустится скриптовое событие: научная база будет переименована в научную базу Аннигиляции. Через 10 дней после этого она взорвется (предотвратить это нельзя), и с нее выпадет капсула. Эту капсулу нужно успеть подобрать, пока это не сделал взлетевший с планеты военный корабль.<br><br>
+	Скорее отвезите капсулу на пиратскую базу, которая находится в этой же системе (другая ПБ не подойдет). Взлетаем. Ждем несколько дней. С нами связывается ученый и на следующий ход пиратская база дропнет в космос волновой фазер весом 10 с бонусом, аналогичным ММ "Эскалибур".<br>
+	</div>
+</div>
+<br>
+Условие начала скрипта: в системе должна находиться научная и пиратская база.<br>
+Событие однократно и случится после ~июня 3302 г.<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_revscientist1.jpg">
+		<img src="img/universe_revscientist2.jpg">
+		<img src="img/universe_revscientist3.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=revterrorist class="tooltip-right" data-tooltip="Автор:&nbsp;Ostap_Blender">RevTerrorist</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_revterrorist" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<div align="left">
+<img src="img/universe_revterrorist.jpg" width="530" height="377" style="margin-left:-2px;">
+</div><br>
+<br>
+Игровая ситуация про террориста, взрывающего БЦ. Игрок может предотвратить теракт, поговорив с ним.<br><br>
+<div>
+	<a href="#" class="spoiler-trigger"><span>Награда (спойлер): </span></a>
+	<div class="spoiler-block">
+	Если рейнджер уже успел выбросить бомбы, не стоит подбирать их до взрыва БЦ (иначе они взорвутся у вас в трюме).<br>
+	После взрыва БЦ, некоторые бомбы могут уцелеть - их можно будет подобрать.<br><br>
+	Если уговорить рейнджера не взрывать станцию - получите при посещении БЦ немного опыта и случайный ММ 2-го уровня в подарок.<br>
+	Если уничтожить рейнджера (до того, как он выбросит бомбы) - получите от БЦ ту же награду + можно подобрать 5 кварковых бомб.
+	</div>
+</div>
+<br>
+Условие начала скрипта: первая посещенная игроком система с бизнес-центром.<br>
+Событие однократно.<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=revtextquests class="tooltip-right" data-tooltip="Автор:&nbsp;СНК&nbsp;-&nbsp;Games">RevTextQuests</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_revtextquests" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет в игру два квеста, которые не были перенесены из бесплатного мода "Революция" в HD издание:<br><br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/massacri.jpg" border="0" height="138" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="massacri">Массакри</a></span> &gt; <a class=external href="https://youtu.be/BzBK9oePfqM" target="_blank" hidefocus="true">Прохождение</a><br>
+<br>
+<small>Жанр:</small> <span class="beige">экшн с хоррором</span><br>
+<br>
+В городе устраивает жуткие ночные убийства симбиот Генус Мальком. Местная полиция поймать его не способна.<br>
+Сможете ли вы сделать это, записавшись в следователи?<br><br>
+Или же все таки самому стать плохим парнем с суперспособностями, делать, что вздумается и сразиться с врагом его же оружием?<br>
+Впрочем, быть злодеем никто не заставляет. Можно и просто переводить бабушек через дорогу (это повысит ваш уровень морали).</td>
+</tr>
+</tbody></table>
+<br>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tbody><tr> 
+<br>
+<td width="140"><img src="img/quest_pic/cybersport.jpg" border="0" height="137" width="120"></td>
+<td class="justify" valign="top"><span class="title-blue"><a name="cybersport">Киберспорт</a></span><br>
+<br>
+<small>Жанр:</small> <span class="beige">симулятор</span><br>
+<br>
+Готовы ли вы ради выполнения своего долга погрузиться в мир воздушных шариков и ужасных монстров, в мир разговаривающих кроликов и пятимерных стульев?<br><br>
+Скоро на планете пройдёт крупнейший киберспортивный турнир нашего рукава Галактики, но недавно выяснилось, что единственный наш человек, способный победить в дисциплине "Зверские уродцы 13: Хэппи Энд", будет выступать от имени планеты Арнарик Гаудад, ведь он женился на малокской девице; она, кстати, недавно сюда приезжала - настоящий ужас.</td>
+</tr>
+</tbody></table>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=revwarriorsattack class="tooltip-right" data-tooltip="Авторы:&nbsp;Ostap_Blender,&nbsp;blacksun">RevWarriorsAttack</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_revwarriorsattack" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет в игру повторяемое событие атаки группы военных на доминаторскую систему с применением кварковых бомб.<br>
+Некоторым военным, участвующим в такой атаке, иногда выдаются артефакты (шанс их дропа при уничтожении корабля 34%).<br><br>
+Условие начала скрипта: после ~3302 г.<br><br>
+<div align="center">
+<img src="img/universe_revwarriorsattack.jpg" style="width: 100%; max-width: 1280px;"><br>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=revwarriorsvspirates class="tooltip-right" data-tooltip="Авторы:&nbsp;Ostap_Blender,&nbsp;blacksun">RevWarriorsVsPirates</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_revwarriorsvspirates" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет игровую ситуацию массовых битв военных против пиратов, которые хотят взорвать ВБ.<br>
+Условие начала скрипта: после ~3306 г.<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/universe_revwarriorsvspirates1.jpg">
+		<img src="img/universe_revwarriorsvspirates2.jpg"> 
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+</td> <!-- Финальная td -->
+</tr> <!-- Финальный tr -->
+</table> <!-- Финальный table -->
+</body></html> <!-- Конец страницы -->

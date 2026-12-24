@@ -1,0 +1,899 @@
+<html><head>
+<script language="Javascript"><!--
+if (self.name=="menu") {location.href="menu.htm"; parent.cont.location="zelmods.htm"}
+//--></script>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<link rel="stylesheet" type="text/css" href="styles.css">
+<link rel="stylesheet" type="text/css" href="table.css">
+<SCRIPT language="Javascript"> 
+<!-- 
+if (document.images) 
+{  
+img1on = new Image ;img1off = new Image; 
+img2on = new Image ;img2off = new Image; 
+ 
+img1on.src = "img/back1.gif";img1off.src = "img/back.gif";
+img2on.src = "img/forward1.gif";img2off.src = "img/forward.gif";
+} 
+function img_act(imgName) { 
+if (document.images) 
+{ imgOn = eval (imgName + "on.src"); 
+document [imgName].src = imgOn; } } 
+function img_inact(imgName) { 
+if (document.images) 
+{ imgOff = eval(imgName + "off.src"); 
+document [imgName].src = imgOff; } } 
+//--> 
+</SCRIPT>
+<style type=text/css><!--
+.b  { color:#d00; text-align:center;}
+.g  { color:#da28cb; text-align:center; }
+.place { color: #FFE4C4 }
+//--></style>
+  <!-- jQuery -->
+  <script src="js/jquery-1.10.2.min.js"></script>
+  
+  <!-- checkbox -->
+  <script src="js/checkbox.js"></script>
+
+  <!-- Fotorama -->
+  <link href="fotorama.css" rel="stylesheet">
+  <script src="js/fotorama.js"></script>
+</head>
+
+<body onselectstart="document.selection.empty()" oncontextmenu="return false" bgcolor="#000000" leftmargin="0" topmargin="0" rightmargin="0" bottommargin="0" marginwidth="0" marginheight="0">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr> 
+<td width="15"> </td>
+<td class="topnav"> 
+<div align="left"><a href="beginning.htm" onClick=parent.delay() hidefocus="true">Справочник</a> &gt; Zel Mods 
+</div>
+</td>
+<td class="topnav" width="20">&nbsp;</td>
+<td class="topnav" width="79" valign="top"><a href="solyanka.htm" onMouseOver="img_act('img1')" onMouseOut="img_inact('img1')" onClick=parent.delay() hidefocus="true"><img src="img/back.gif" width="79" height="20" name="img1" border="0" alt="Назад"></a></td>
+<td class="topnav" width="79" valign="top"><a href="denmods.htm" onMouseOver="img_act('img2')" onMouseOut="img_inact('img2')" onClick=parent.delay() hidefocus="true"><img src="img/forward.gif" width="79" height="20" name="img2" alt="Вперед" border="0"></a></td>
+<td class="topnav" width="25">&nbsp;</td>
+</tr>
+</table>
+<br><br> <!-- Конец верхней панели -->
+<table width="95%" border="0" cellspacing="0" cellpadding="0"> <!-- Нет информации, почему тег оставлен открытым, но без него отступа слева и справа не будет. Так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<tr> <!-- Нет информации, почему тег оставлен открытым, влияния на функционал не оказывает. Но так было и в исходном мануале (в разделе страницы квестов) так что я не стал этого менять, вдруг что то отвалится. -->
+<td width="5%" valign="top"><img src="img/spacer.gif" width="25" height="1"></td> <!-- Регулируем сдвиг колонок вправо -->
+<td><span class="title2">ZelMods</span> (430 мб.)<br><br>
+<button id="exportBtn">Экспорт списка выбранных модов</button><br><!-- Начальная td -->
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td><p class="place"></p></td>
+<td><p class="place"></p></td></tr>
+<tr><td valign="top">
+• <a href=#zeldomiks hidefocus="true">ZelDomiks</a><br>
+• <a href=#zeldomiksold hidefocus="true">ZelDomiksOld</a><br>
+• <a href=#zelkligs hidefocus="true">ZelKligs</a><br>
+• <a href=#zelpirates hidefocus="true">ZelPirates</a><br>
+• <a href=#zelrangers hidefocus="true">ZelRangers</a><br>
+• <a href=#zeltemplates hidefocus="true">ZelTemplates</a><br>
+</td>
+</tr>
+</table>
+<br><br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9"> <!-- Сепаратор из точек, отделяющий раздел якорей модов от всех прочих ячеек с заголовками и описаниями модов, которые идут ниже -->
+<tr> <!-- Начальный tr НЕ ТРОГАТЬ! -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0"> <!-- Используется как отступ на ячейкой 1, чтобы сепаратор из точек, расположенный на заглавием ячейки 1, не уехал на само заглавие -->
+</table>
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=zeldomiks class="tooltip-right" data-tooltip="Автор:&nbsp;Zelenium">ZelDomiks</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_zeldomiks" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Сепаратор из точек, отделяющий заголовок мода от текста описания -->
+<br>
+Добавляет в игру 4-ую серию доминаторов <span class="beige">Ниспер</span>, которые будут <span class="beige">помогать</span> коалиции в борьбе против ее противников.<br>
+Сложность доминаторов очень гибко влияет на их итоговую силу (чем выше сложность, тем больше бонусов).<br><br>
+Получают <span class="beige">дополнительные залпы</span> если подключен мод <a href=universe_evolution.htm#evoarmada hidefocus="true">EvoArmada</a>, есть совместимость с модом <a href=universe_shusrangers.htm#shudomiks hidefocus="true">ShuDomiks</a> (могут получать акриновые модификации).<br><br>
+<span class="title-blue">Коалиционные доминаторы</span>
+<div class="div-video" div align="left" style="margin-top:14px; margin-bottom:14px;"> <!-- Объявлен класс в css, чтобы отдельные блоки с видео не переносились при уменьшении окна браузера -->
+<table cellpadding=1>
+<tr>
+<td>
+<img src="img/emb/zelmods_zeldomiks_emb.png" width="30" height="27">
+</td>
+<td width="9">
+</td>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 148px;">
+<source src="webm/zelmods_zeldomiks_bertor.webm" video/webm"/>
+</video>
+</td>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 128px;">
+<source src="webm/zelmods_zeldomiks_equantor.webm"/>
+</video>
+</td>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 105px;">
+<source src="webm/zelmods_zeldomiks_urgant.webm" type="video/webm"/>
+</video>
+</td>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 101px;">
+<source src="webm/zelmods_zeldomiks_smersh.webm" type="video/webm"/>
+</video>
+</td>
+<td>
+<video loop autoplay muted playsinline style="width: 100%;">
+<source src="webm/zelmods_zeldomiks_menok.webm" type="video/webm"/>
+</video>
+</td>
+<td width="2"></td>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 46px;">
+<source src="webm/zelmods_zeldomiks_shtip.webm" type="video/webm"/>
+</video>
+</td>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 33px;">
+<source src="webm/zelmods_zeldomiks_klig.webm" type="video/webm"/>
+</video>
+</td>
+</tr>
+</table>
+</div>
+~После октября 3300 г. в диалоге на научной базе появится новый пункт: "Я слышал про 4-ю серию доминаторов..."<br>
+Ученые попросят вас помочь в сборе доминаторских ошметков для исследований.<br><br>
+Когда вы сдадите достаточное количество ошметков, будет построена База Доминаторов, на которой можно будет прокачивать новую серию.<br><br>
+Скорость исследований зависит от настройки сложности ученых. А среднее число тонн ежедневно "исчезающих" при исследовании ошметков - от настройки сложности поломок.<br>
+Не рекомендуется выставлять эти параметры более 200%, иначе исследования будут слишком долгими.<br><br>
+Игрок выбирает улучшения на всех уровнях выше первого.<br><br>
+
+<span class="title-blue">База доминаторов</span>
+<div align="left" style="margin-bottom:7px;"> <!-- Объявлен класс в css, чтобы отдельные блоки с видео не переносились при уменьшении окна браузера -->
+<table>
+<tr>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 200px;">
+<source src="webm/zelmods_zeldomiks_nisper_station.webm" video/webm"/>
+</video>
+</td>
+<td width="20">
+</td>
+<td>Центр управления коалиционными доминаторами и их усовершенствования.<br><br>
+При уничтожении БД, доминаторы Ниспера перестают отличать врага от союзника и станут безучастными ко всему происходящему вокруг.<br>
+В таком случае, через некоторое время будет построена новая БД (с большой вероятностью появится в тылу Коалиции).<br><br>
+Уведомления от БД отображаются особым значком <img style="width:20px; height:20px; vertical-align: middle; display: inline;" src="img/zelmods_zeldomiks_notification.png"> на нижней панели.
+</td>
+</tr>
+</table>
+</div>
+
+<span class="title-blue">Фабрика доминаторов</span><br><br>
+<div align="left" style="margin-top:-4px; margin-bottom:16px; margin-left:-10px;"><br>
+<img src="img/zelmods_zeldomiks4.jpg" style="width: 100%; max-width: 400px;">
+</div><br>
+Корабль, который спавнится на Базе доминаторов раз в 30 ходов.<br>
+Раса фабрики зависит от планет, которые на данный момент контролирует коалиция, также от этого будет зависеть ее экипировка и открытые слоты.<br><br>
+Получают серию корпуcов:
+
+<table class="hullserie" cellspacing="0" cellpadding="0">
+	<tr>
+		<td><br>
+			<div class="hulls-name">
+				<span class="title-blue">Колосс</span>
+			</div>
+			<div class="hulls-c">
+				<div class="hull-s"><img src="img/hls/slots_all_opened.png" class="hull-s-bg"/>
+					<div class="slot weapon2-unknown"></div>
+					<div class="slot weapon3-unknown"></div>
+					<div class="slot weapon4-unknown"></div>
+					<div class="slot weapon5-unknown"></div>
+					<div class="slot artifact1-closed"></div>
+					<div class="slot artifact2-closed"></div>
+					<div class="slot artifact3-closed"></div>
+					<div class="slot artifact4-closed"></div>
+					<div class="slot scanner-closed"></div>
+					<div class="slot radar-unknown"></div>
+					<div class="slot droid-unknown"></div>
+					<div class="slot defgenerator-unknown"></div>
+				</div>
+				<div class="hulls-inf">
+				<img src="img/hls/type_transport_maloc.jpg"><img src="img/hls/type_transport_peleng.jpg"><img src="img/hls/type_transport_people.jpg"><img src="img/hls/type_transport_fei.jpg"><img src="img/hls/type_transport_gaal.jpg">
+				</div>
+			</div>
+		</td>
+    </tr>
+</table><br>
+После спавна, Фабрика берет курс на случайную необитаемую планету, которая должна подходить под следующие условия:<br><br>
+- Система находится под контролем коалиции и не находится под атакой<br>
+- Планету еще не обрабатывает/не выбрал целью другой такой же корабль.<br><br>
+Она пытается долететь на эту планету и приземлиться на нее. После чего на планете начинается производство доминаторов Ниспера.<br><br>
+Берторы Ниспера производятся только при следующих условиях:<br><br>
+- В секторе нет другого бертора<br>
+- Выполнено задание на исследование берторов<br>
+- Выпал шанс на спавн.<br><br>
+В отличии от доминаторов (и Ниспера, и оригинальных), Фабрика пытается достичь цели честным путем, из за чего npc может понадобиться облет многих систем по пути (с его размерами это занимает много времени). К тому же, он не сможет попасть в системы, достичь которых не позволяет дальность прыжка.<br><br>
+После приземления, необитаемая планета будет помечаться специальным маркером <span class="beige">"Н"</span> в названии (и на галакарте) в случае, если игрок не является врагом для Ниспера и его доминаторов.<br><br> 
+После захвата системы врагами коалиции все заводы расположенные на необитаемых планетах этой системы автоматически уничтожаются.<br><br>
+<div class="tablespace"></div>
+
+<span class="title-blue">Ниспер (босс коалиционных доминаторов)</span>
+<div class="div-video" div align="left" style="margin-bottom:14px;"> <!-- Объявлен класс в css, чтобы отдельные блоки с видео не переносились при уменьшении окна браузера -->
+<table>
+<tr>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 200px;">
+<source src="webm/zelmods_zeldomiks_nisper.webm" video/webm"/>
+</video>
+</td>
+<td width="20">
+</td>
+<td>Подобно боссам других серий влияет на то, могут ли его доминаторы перемещаться по системам.<br>
+Генерирует уникальную ауру, параметры которой зависят от улучшений доминаторов Ниспера.<br>
+Влияет на все корабли вокруг - добавляет временные акриновые усиления всем дружественным кораблям и обратные всем врагам.<br><br>
+Уровни исследований Ниспера (и следовательно, его серии) можно прокачивать, сдавая доминаторские ошметки на БД.<br>
+Если Ниспер будет уничтожен, то через некоторое время возродится на БД.
+</td>
+</tr>
+</table>
+</div>
+После завершения исследований уровень Ниспера будет повышен и будет доступно некоторое количество улучшений (чем выше уровень - тем больше).<br>
+Первая прокачка, которая даст улучшений больше первых нескольких уровней, передается во власть игрока (если игрок сдаст для создания 4-ой серии доминаторов 51% или больше материала).<br><br>
+На уровне сложности 50-200% количество улучшений Ниспера за все уровни равняется 48; на сложностях 201%-350% равняется 59; на 351%-500% равняется 70.<br><br>
+
+<span class="title-blue">Субпортал с сигналом для бертора</span><br><br>
+<table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td style="text-align:center;"><img src="img/artefacts/zelmods_zeldomiks_art_blackholeblazer.png" class="u38p"><br>
+	<div style="display:inline-block; white-space:nowrap;">
+		<img src="img/artefacts/zelmods_zeldomiks_art_blackholekeller.png" class="u38p">
+		<img src="img/artefacts/zelmods_zeldomiks_art_blackholeterron.png" class="u38p">
+	</div>
+</td>
+<td width=20px></td>
+<td>При активации, открывает "черную дыру", залететь в которую <span class="beige">становится первоочередным приоритетом</span> для доминаторского бертора и клигов соответствующей артефакту серии.<br>
+Игрок может прыгнуть туда вслед за ним и уничтожить бертор, пока он <span class="greenbeige">изолирован</span> от остальных доминаторов в системе.<br><br>
+Стоит учесть, что при активации артефакта, камуфляж игрока раскроется, а черная дыра останется открытой 15 ходов.<br>
+Если бертор, изучающий ее, не уничтожить, то вскоре он вернется обратно, а ЧД закроется.<br><br>
+Если влететь в данную ЧД до того, как это сделает бертор, это будет обычная ЧД c обычными противниками, которая также закроется после посещения.<br><br>
+В зависимости от серии, доминаторы, посещающие данную ЧД, будут получать различные бонусы (клиги блазероидов наносят повышенный урон, келлероиды получают высокую скорость, а терроноиды - увеличенное хп). Клиги залетают в ЧД не сразу, а после бертора.<br><br>
+Заказать артефакт можно на Базе доминаторов после некоторого количества проведенных исследований. Для создания потребуется базовый компонент - обычный субпортал.<br><br>
+Первоначально, доступно лишь создание субпорталов для берторов блазероидов и терроноидов. Доступ к созданию субпортала для келлероидов открывается потом.</td>
+</tr>
+</table><br>
+
+<span class="title-blue">Остатки бертора</span><br><br>
+<table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td style="text-align:center;"><img src="img/artefacts/universe_evoartdominator_inbridon.png" class="u38p"><br>
+	<div style="display:inline-block; white-space:nowrap;">
+		<img src="img/zelmods_zeldomiks_remains_keller.png" class="u38p">
+		<img src="img/zelmods_zeldomiks_remains_terron.png" class="u38p">
+	</div>
+</td>
+<td width=20px></td>
+<td>Первоначально, выпадают из берторов, уничтоженных в черных дырах, <span class="beige">созданных субпорталом с сигналом для бертора</span>.<br>
+Сдайте их на исследования на Базе доминаторов через диалог.</td>
+</tr>
+</table><br>
+
+<span class="title-blue">Неизвестный материал</span><br><br>
+<table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td style="text-align:center;"><img src="img/zelmods_zeldomiks_bertor_material.png" class="u38p"><br>
+</td>
+
+<td width=62px></td>
+<td>Новый ресурс.<br>
+После завершения исследования остатков бертовов, начинает выпадать из берторов, уничтоженных в черных дырах, <span class="beige">созданных субпорталом с сигналом для бертора</span>.<br><br>
+После передачи первой партии данного материала на Базу доминаторов (через диалог), он начнет генерироваться в том числе и на необитаемых планетах (включая уже исследованные) где его можно будет найти зондами. Также его можно будет приобрести у других рейнджеров.</td>
+</tr>
+</table><br>
+
+<span class="title-blue">Трансфакторный маяк</span><br><br>
+Изменен цвет.<br><br>
+<table style="margin-top:6px; margin-bottom:14px" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/artefacts/2ArtTransmitter.png" class="u38p"></div></td>
+<td width=6px></td>
+<td>---></td>
+<td width=10px></td>
+<td><div align="center"><img src="img/artefacts/zelmods_zeldomiks_art_transmitter.png" class="u38p"></div></td>
+</tr>
+</table>
+<br><br>
+
+<span class="title-blue">Корпус бертора</span><br><br>
+<table style="margin-bottom:12px;">
+<tr>
+<td><video loop autoplay muted playsinline style="width:96px; height:auto;">
+<source src="webm/zelmods_zeldomiks_bertor.webm" type="video/webm"/>
+</video>
+</td>
+<td width=12px></td>
+<td>Встречается производства: <div class=emblem-text><img src="img/emb/zelmods_zeldomiks_emb.png"></div><br><br>
+Выдается на Базе доминаторов в подарок за цепочку заданий на исследование берторов.<br>
+Данные задания могут оказаться невыполнимыми при большом проценте игровой сложности.<br><br>
+Корпус можно <span class="beige">улучшать на Базе доминаторов</span>, повышая уровни исследований (реплика "хочу помочь исследованиям" в диалоге).<br>
+Чем больше уровень улучшения - тем больше слотов будет открыто. На улучшения потребуются деньги, ноды и "неизвестный материал".<br><br>
+В космосе, корабль излучает вокруг себя <span class="beige">ауру</span>, добавляющую временные акриновые усиления всем дружественным кораблям.<br>
+И <span class="beige">автоматически строит клигов</span>. Для запуска построенных клигов игрок должен остановиться на месте.<br>
+Число одновременно запущенных клигов улучшается вместе с уровнями корпуса (с 2 до 5).<br><br>
+Присутствует совместимость с <a href=universe_expansion.htm#exppanel hidefocus="true">ExpPanel</a>: при подключении мода в правом нижнем углу появится панель, показывающая число клигов, готовых к запуску.<br><br>
+<div align="left" style="margin-top:-4px; margin-bottom:16px;"><br>
+<img src="img/zelmods_zeldomiks5.jpg" style="width: 100%; max-width: 298px;">
+</div><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Броня</span></td>
+		<td>1</td>
+		<td>2</td>
+		<td>2</td>
+		<td>3</td>
+		<td>4</td>
+		<td>4</td>
+		<td>5</td>
+		<td>6</td>
+		<td>7</td>
+		<td>8</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Число<br>клигов</span></td>
+		<td>2</td>
+		<td>2</td>
+		<td>2</td>
+		<td>3</td>
+		<td>3</td>
+		<td>4</td>
+		<td>4</td>
+		<td>4</td>
+		<td>4</td>
+		<td>5</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Прочность</span></td>
+		<td>580</td>
+		<td>710</td>
+		<td>840</td>
+		<td>970</td>
+		<td>1100</td>
+		<td>1230</td>
+		<td>1360</td>
+		<td>1490</td>
+		<td>1620</td>
+		<td>1750</td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык<br>точн.</span></td>
+		<td>-3</td>
+		<td>-3</td>
+		<td>-2</td>
+		<td>-2</td>
+		<td>-2</td>
+		<td>-1</td>
+		<td>-1</td>
+		<td>-1</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык<br>маневр.</span></td>
+		<td>-3</td>
+		<td>-3</td>
+		<td>-2</td>
+		<td>-2</td>
+		<td>-2</td>
+		<td>-1</td>
+		<td>-1</td>
+		<td>-1</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык<br>техн.</span></td>
+		<td>-3</td>
+		<td>-3</td>
+		<td>-2</td>
+		<td>-2</td>
+		<td>-2</td>
+		<td>-1</td>
+		<td>-1</td>
+		<td>-1</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык<br>торговли</span></td>
+		<td>-3</td>
+		<td>-3</td>
+		<td>-2</td>
+		<td>-2</td>
+		<td>-2</td>
+		<td>-1</td>
+		<td>-1</td>
+		<td>-1</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык<br>обаяния</span></td>
+		<td>-3</td>
+		<td>-3</td>
+		<td>-2</td>
+		<td>-2</td>
+		<td>-2</td>
+		<td>-1</td>
+		<td>-1</td>
+		<td>-1</td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td style="text-align:left"><span class="nameleft">Навык<br>лидер.</span></td>
+		<td>-3</td>
+		<td>-3</td>
+		<td>-2</td>
+		<td>-2</td>
+		<td>-2</td>
+		<td>-1</td>
+		<td>-1</td>
+		<td>-1</td>
+		<td></td>
+		<td></td>
+	</tr>
+</table>
+</div><br>
+</td>
+</tr>
+</table>
+<div class=tablespace></div>
+
+В отличие от <a href=#zeldomiksold hidefocus="true">ZelDomiksOld</a>, в данной версии мода:
+<p class=sheet-spacing>- Из-за нововведений доминаторы коалиции будут явно ослаблены, особенно на первых этапах игры. Также, повышается смысл прокачивать активность доминаторов Ниспера (это позволит доминаторам Ниспера самим перемещаться между системами, а не быть зависимыми от места рождения). Также это повлияет на потенциалы создания доминаторов четвертой серии в разных системах, поскольку в одних системах много заселенных планет и мало необитаемых (что хорошо для обычных доминаторов, но не для Ниспера), а в других наоборот</p>
+<p class=sheet-spacing>- Вырезаны все задания на улучшение Ниспера и коалиционных доминаторов (здесь они улучшаются лишь сдачей ошметков на БД), за исключением задания на улучшение Берторов</p>
+<p class=sheet-spacing>- Вырезаны награды за квесты, выдававшиеся Ниспером ранее</p>
+<p class=sheet-spacing>- Вырезана возможность выбрать Нисперу логику поведения Блазера, Келлера или Террона (как и его альтернативный внешний вид)</p>
+<p class=sheet-spacing>- Вырезаны все диалоги с Ниспером и большая часть диалогов на Базе доминаторов</p>
+<table style="margin-top:7px; margin-bottom:20px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=22px></td>
+<td><span class="redbeige">Обязательно нужна новая игра!</span><br></td>
+</tr>
+</table>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/zelmods_zeldomiks1.jpg">
+		<img src="img/zelmods_zeldomiks6.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=zeldomiksold class="tooltip-right" data-tooltip="Автор:&nbsp;Zelenium">ZelDomiksOld</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_zeldomiksold" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+<table cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=20px></td>
+<td>Первоначальная версия мода ZelDomiks.</td>
+</tr>
+</table><br> 
+Добавляет в игру 4-ую серию доминаторов, которые будут <span class="beige">помогать</span> коалиции в борьбе против ее противников:<br><br>
+<span class="title-blue">Коалиционные доминаторы</span>
+<div class="div-video" div align="left" style="margin-top:14px; margin-bottom:14px;"> <!-- Объявлен класс в css, чтобы отдельные блоки с видео не переносились при уменьшении окна браузера -->
+<table cellpadding=1>
+<tr>
+<td>
+<img src="img/emb/zelmods_zeldomiks_emb.png" width="30" height="27">
+</td>
+<td width="9">
+</td>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 148px;">
+<source src="webm/zelmods_zeldomiks_bertor.webm" video/webm"/>
+</video>
+</td>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 128px;">
+<source src="webm/zelmods_zeldomiks_equantor.webm"/>
+</video>
+</td>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 105px;">
+<source src="webm/zelmods_zeldomiks_urgant.webm" type="video/webm"/>
+</video>
+</td>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 101px;">
+<source src="webm/zelmods_zeldomiks_smersh.webm" type="video/webm"/>
+</video>
+</td>
+<td>
+<video loop autoplay muted playsinline style="width: 100%;">
+<source src="webm/zelmods_zeldomiks_menok.webm" type="video/webm"/>
+</video>
+</td>
+<td width="2"></td>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 46px;">
+<source src="webm/zelmods_zeldomiks_shtip.webm" type="video/webm"/>
+</video>
+</td>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 33px;">
+<source src="webm/zelmods_zeldomiks_klig.webm" type="video/webm"/>
+</video>
+</td>
+</tr>
+</table>
+</div>
+После того, как вы получите звание "Кадет", в диалоге на научной базе появится новый пункт: "Ходят слухи про какую-то четвертую серию доминаторов..."<br>
+Ученые попросят вас помочь в сборе доминаторских ошметков для исследований.<br><br>
+Когда вы сдадите достаточное количество ошметков, будет построена База Доминаторов, на которой можно прокачивать новую серию.<br><br>
+<span class="title-blue">База коалиционных доминаторов</span>
+<div class="div-video" div align="left" style="margin-bottom:7px;"> <!-- Объявлен класс в css, чтобы отдельные блоки с видео не переносились при уменьшении окна браузера -->
+<table>
+<tr>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 200px;">
+<source src="webm/zelmods_zeldomiks_nisper_station.webm" video/webm"/>
+</video>
+</td>
+<td width="20">
+</td>
+<td>Центр управления коалиционными доминаторами и их усовершенствования.<br>
+При уничтожении БД, коалиционные доминаторы перестают отличать врага от союзника и станут безучастными ко всему происходящему вокруг.<br>
+Сдавая на БД доминаторские ошметки, можно прокачивать Ниспера (как и его серию) и получить от него <span class="greenbeige">особые задания</span> с уникальной наградой.
+</td>
+</tr>
+</table>
+</div>
+<span class="title-blue">Ниспер (обычный)</span>
+<div class="div-video" div align="left" style="margin-bottom:14px;"> <!-- Объявлен класс в css, чтобы отдельные блоки с видео не переносились при уменьшении окна браузера -->
+<table>
+<tr>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 200px;">
+<source src="webm/zelmods_zeldomiks_nisper.webm" video/webm"/>
+</video>
+</td>
+<td width="20">
+</td>
+<td>Подобно боссам других серий влияет на то, могут ли его доминаторы перемещаться по системам.<br>
+Если Ниспер будет уничтожен, то через некоторое время возродится на БД.<br><br>
+</td>
+</tr>
+</table>
+</div>
+В данной версии мода существует механика <span class="beige">бонусов</span>, определяющих способности Ниспера и его доминаторов.<br><br>
+<span class="beige">1-й</span> бонус выбирается игрой случайным образом при старте партии.<br>
+<span class="beige">2-й</span> бонус можно получить только если вы сдали на научную базу (для постройки Базы доминаторов) более 700 т. ошметков одной определенной серии (например, келлероидов).<br>
+<span class="beige">3-й</span> бонус можно получить за успешное прохождение планетарного боя, который вам предложат при первом посещении Базы доминаторов.<br><br>
+Если все <span class="beige">3</span> бонуса совпали, Ниспер появится с особым скином и способностями и вы получите доступ к одной из 3 дополнительных сюжетных веток.<br><br>
+Если же они не совпали (например, из за рандома 1-го бонуса), тогда Ниспер появится с обычным скином и будет доступна лишь его базовая сюжетная ветка.<br><br><br>
+
+<span class="title-blue">Ниспер (бонус блазероидов)</span>
+<div class="div-video" div align="left" style="margin-bottom:14px;"> <!-- Объявлен класс в css, чтобы отдельные блоки с видео не переносились при уменьшении окна браузера -->
+<table>
+<tr>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 256px;">
+<source src="webm/zelmods_zeldomiks_nisper_blazer.webm" video/webm"/>
+</video>
+</td>
+<td width="20">
+</td>
+<td>Перемещается по системам и воюет.<br>
+Может участвовать в атакующих операциях доминаторов Ниспера.
+</td>
+</tr>
+</table>
+</div>
+
+<span class="title-blue">Ниспер (бонус келлероидов)</span>
+<div class="div-video" div align="left" style="margin-bottom:14px;"> <!-- Объявлен класс в css, чтобы отдельные блоки с видео не переносились при уменьшении окна браузера -->
+<table>
+<tr>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 256px;">
+<source src="webm/zelmods_zeldomiks_nisper_keller.webm" video/webm"/>
+</video>
+</td>
+<td width="20">
+</td>
+<td>Алгоритм поведения схож с Келлером (периодически открывает ЧД и призывает из них союзников).
+</td>
+</tr>
+</table>
+</div>
+
+<span class="title-blue">Ниспер (бонус терроноидов)</span>
+<div class="div-video" div align="left" style="margin-bottom:14px;"> <!-- Объявлен класс в css, чтобы отдельные блоки с видео не переносились при уменьшении окна браузера -->
+<table>
+<tr>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 256px;">
+<source src="webm/zelmods_zeldomiks_nisper_terron.webm" video/webm"/>
+</video>
+</td>
+<td width="20">
+</td>
+<td>Время от времени садится на необитаемые планеты и добывает там деньги для Базы доминаторов.<br>
+Это позволит быстрее строить новых доминаторов Ниспера.
+</td>
+</tr>
+</table>
+</div>
+
+<span class="title-blue">Корпус бертора</span>
+<div class="div-video" div align="left" style="margin-top:14px; margin-bottom:14px;"> <!-- Объявлен класс в css, чтобы отдельные блоки с видео не переносились при уменьшении окна браузера -->
+<table>
+<tr>
+<td>
+<video loop autoplay muted playsinline style="width: 100%; max-width: 148px;">
+<source src="webm/zelmods_zeldomiks_bertor.webm" video/webm"/>
+</video>
+</td>
+<td width="20">
+</td>
+<td>Полностью функциональный корпус бертора.<br>
+Может быть подарен Ниспером за одно из заданий.<br>
+Имеет все преимущества обычного бертора (в виде генератора усиливающего поля и фабрики создания клигов).<br><br>
+Прочность: 1500<br>
+Броня: 8<br>
+<span class="beige">-2</span> ко всем навыкам.<br>
+Форсаж: нет.
+</td>
+</tr>
+</table>
+</div>
+<span class="title-blue">Уникальный транклюкатор</span>
+<div class="div-video" div align="left" style="margin-top:14px; margin-bottom:14px;">
+<table>
+<tr>
+<td>
+<video loop autoplay muted playsinline style="width: 100%;">
+<source src="webm/zelmods_zeldomiks_tranc.webm" video/webm"/>
+</video>
+</td>
+<td width="20">
+</td>
+<td>Может быть подарен Ниспером за одно из заданий.<br>
+Доступны 3 варианта. Выбрать можно только один из них.
+</td>
+</tr>
+</table>
+</div>
+<span class="title-blue">1.</span><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+	<td style="text-align:left"><span class="nameleft">Броня корпуса:</span></td>
+	<td>+4 ед.</td>
+	</tr>
+	<tr>
+	<td style="text-align:left"><span class="nameleft">Генератор поля:</span></td>
+	<td>+4%</td>
+	</tr>
+	<tr>
+	<td style="text-align:left"><span class="nameleft">Эффективн. дроида:</span></td>
+	<td>+10 ед.</td>
+	</tr>	
+</table>
+</div><br>
+<span class="title-blue">2.</span><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+	<td style="text-align:left"><span class="nameleft">Ур. энерг. оружия:</span></td>
+	<td>+13 ед.</td>
+	</tr>
+	<tr>
+	<td style="text-align:left"><span class="nameleft">Ур. оскол. оружия:</span></td>
+	<td>+18 ед.</td>
+	</tr>
+	<tr>
+	<td style="text-align:left"><span class="nameleft">Дальность стрельбы:</span></td>
+	<td>+40 ед.</td>
+	</tr>	
+</table>
+</div><br>
+<span class="title-blue">3.</span><br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+	<td style="text-align:left"><span class="nameleft">Скорость двигателя:</span></td>
+	<td>+100 ед.</td>
+	</tr>
+	<tr>
+	<td style="text-align:left"><span class="nameleft">Ур. ракетн. оружия:</span></td>
+	<td>+30 ед.</td>
+	</tr>	
+</table>
+</div><br>
+<span class="title-blue">Защитный комплекс</span>
+<table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img class="artefact" src="img/zelmods_zeldomiks_art_defender.png"></div></td>
+<td width=56px></td>
+<td>Особый артефакт. Может быть подарен Ниспером за одно из заданий.<br>
+С некоторым шансом может отреагировать на атаку врага и произвести одно из следующих действий:<br><br>
+1) Превратить весь урон в восстановление<br>
+2) Вернуть обидчику утроенный урон<br>
+3) Послать в обидчика кучку наноботов, которые наложат на противника неприятные эффекты<br>
+4) Послать в обидчика 4 сильные ракеты<br>
+5) Перенаправить урон во всех ближайших противников Коалиции.</td>
+</tr>
+</table>
+<span class="title-blue">Микромодули</span><br><br>
+4 уникальных <a href="mmtables.htm#zeldomiksold" target="_blank" hidefocus="true">микромодуля</a>, которые могут быть подарены Ниспером за одно из заданий.<br><br>
+<span class="title-blue">Преобразовывающий бак</span><br><br>
+Необычнейшее изобретение Ниспера, основанное на разработках Келлера. Может быть подарен Ниспером за одно из заданий.<br>
+Помимо функции обычного хранения топлива, данный бак способен вырабатывать огромное количество энергии за счет квантовых преобразований топлива.<br>
+Всю эту энергию впоследствии можно использовать для усиления работы разных систем корабля.<br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+	<td style="text-align:left"><span class="nameleft">Скорость двигателя:</span></td>
+	<td>+25 ед.</td>
+	</tr>
+	<tr>
+	<td style="text-align:left"><span class="nameleft">Дальность радара:</span></td>
+	<td>+100 ед.</td>
+	</tr>
+	<tr>
+	<td style="text-align:left"><span class="nameleft">Мощность сканера:</span></td>
+	<td>+1%</td>
+	</tr>
+	<tr>
+	<td style="text-align:left"><span class="nameleft">Генератор поля:</span></td>
+	<td>+1%</td>
+	</tr>		
+</table>
+</div><br>
+<span class="title-blue">РПУ-08</span><br><br>
+Модификация лирекрона.<br>
+Может быть подарена Ниспером за одно из заданий.<br>
+Накладывает на цель эффект ионизации.<br><br>
+<div class=param>
+<table class=param cellspacing=0 cellpadding=0>
+	<tr>
+	<td style="text-align:left"><span class="nameleft">Ракет в залпе:</span></td>
+	<td>+2</td>
+	</tr>
+	<tr>
+	<td style="text-align:left"><span class="nameleft">Дальность стрельбы:</span></td>
+	<td>+500 ед.</td>
+	</tr>
+	<tr>
+	<td style="text-align:left"><span class="nameleft">Скорость ракет:</span></td>
+	<td>+250</td>
+	</tr>	
+</table>
+</div><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/zelmods_zeldomiks3.jpg">
+		<img src="img/zelmods_zeldomiks2.jpg">
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=zelkligs class="tooltip-right" data-tooltip="Автор:&nbsp;Zelenium">ZelKligs</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_zelkligs" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Ребалансит берторов и клигов в моде <a href=universe_evolution.htm#evoarmada hidefocus="true">EvoArmada</a>.<br>
+Уменьшает множитель выстрелов у берторов с x5 до x3.<br>
+Удваивает урон от взрыва клигов.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=zelpirates class="tooltip-right" data-tooltip="Автор:&nbsp;Zelenium">ZelPirates</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_zelpirates" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Делает настройку пиратов не бесполезной.<br>
+Теперь от уровня настройки пиратов зависит не только их способность побеждать коалицию один на один, но и сила фракции.<br>
+<br>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=zelrangers class="tooltip-right" data-tooltip="Авторы:&nbsp;Zelenium,&nbsp;Denball">ZelRangers</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_zelrangers" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Расширенные возможности спонсирования npc-рейнджеров.<br><br>
+Теперь на ЦР можно прокачивать частоту их появления, общее количество, размер корпуса, навыки и качество экипировки.<br>
+Однако, стоит учесть, что спонсирование требует огромных затрат, а логика npc-рейнджеров остается прежней (бои друг с другом, грабежи и сбор мусора для них все еще намного привлекательнее, чем бои с доминаторами).<br><br>
+<div class="fotorama-flex">
+	<div class="fotorama"
+		data-allowfullscreen="native"
+		data-width="100%"
+		data-ratio="1280/720"
+		data-maxwidth="1280"
+		data-maxheight="100%"
+		div align="center"
+		data-nav="thumbs">
+		<img src="img/zelmods_zelrangers.jpg" width="1280" height="720"><br>
+	</div>
+</div>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+<br><br> <!-- Начало ячейки -->
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td valign="top">
+<b class="title2"><a name=zeltemplates class="tooltip-right" data-tooltip="Автор:&nbsp;Zelenium">ZelTemplates</a></b>&nbsp;&nbsp;<input style="vertical-align: middle;" type="checkbox" id="checkbox_zeltemplates" class="checkbox"><br><br>
+</td></tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
+<br>
+Добавляет каждой серии доминаторов отдельные шаблоны роботов.<br>
+Меняет стандартные шаблоны постройки роботов для ИИ в зависимости от серии:<br><br>
+<span class="beige">Блазероиды</span>:<br><br>
+- Имеет среднее количество шаблонов всех видов<br>
+- Больше предпочтения отдается роботам с минометами<br>
+- Из орудий больше внимания уделяется огнемету и ракетнице<br>
+- Из модулей больше внимания уделяется динамо и локатору<br><br>
+<span class="beige">Келлероиды</span>:<br><br>
+- Имеет большее количество шаблонов для постройки дорогих роботов и меньшее для дешевых роботов<br>
+- Больше предпочтения отдается роботам с высокой скоростью и роботам с бомбой<br>
+- Из орудий больше внимания уделяется лазеру, плазмогану и разряднику<br>
+- Из модулей больше внимания уделяется фаерволу<br><br>
+<span class="beige">Терроноиды</span>:<br><br>
+- Имеет большее количество шаблонов для постройки дешевых роботов и меньшее для дорогих роботов<br>
+- Больше предпочтения отдается роботам с траками<br>
+- Из орудий больше внимания уделяется пулемету, пушкам и ремонтнику<br>
+- Из модулей больше внимания уделяется блокиратору<br>
+<table style="margin-top:8px; margin-bottom:10px;" cellspacing=0 cellpadding=0>
+<tr>
+<td><div align="center"><img src="img/sage.gif" width="32" height="28"></div></td>
+<td width=22px></td>
+<td><span class="redbeige"><b>Мод давно не обновлялся и может вызвать краш игры.</b></span></td>
+</tr>
+</table>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
+<tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
+</td> <!-- Финальная td -->
+</tr> <!-- Финальный tr -->
+</table> <!-- Финальный table -->
+</body></html> <!-- Конец страницы -->
