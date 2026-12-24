@@ -17,7 +17,7 @@ test('Полная проверка всех страниц, картинок и
   });
 
   // Открываем сайт
-  await page.goto('http://127.0.0', { waitUntil: 'networkidle' });
+  await page.goto('http://127.0.0.1:8080', { waitUntil: 'networkidle' });
 
   // Получаем доступ к левому фрейму с меню и правому фрейму с контентом
   const menuFrame = page.frameLocator('iframe[name="menu"]');
