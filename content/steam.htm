@@ -110,7 +110,7 @@ document [imgName].src = imgOff; } }
 LeoDomikShipsUpdate30 обеспечивает максимальную плавность. Однако, при подлагивании или долгих загрузках, оптимальнее использовать менее требовательный к ресурсам LeoDomikShipsUpdate15.<br>
 <br>
 <div align="center"> 
-<video loop autoplay muted playsinline style="width: 100%; max-width: 918px;">
+<video loop muted playsinline style="width: 100%; max-width: 918px;" preload="none" data-lazy-autoplay>
 <source src="webm/steam_leodomikshipsupdate.webm" type="video/webm" />
 </video>
 </div>
@@ -142,7 +142,7 @@ LeoDomikShipsUpdate30 обеспечивает максимальную плав
 Все 15 оригинальных загрузочных фонов были тщательно дорисованы до широкоэкранного формата 16:9 (16:10 тоже поддерживается).<br>
 Также полностью восстановлена оригинальная полоса прогресса загрузки и анимация раздвижных створок.<br><br>
 <div align="center"> 
-<video loop autoplay muted playsinline style="width: 100%; max-width: 864px;">
+<video loop muted playsinline style="width: 100%; max-width: 864px;" preload="none" data-lazy-autoplay>
 <source src="webm/steam_sr2dloadingscreen.webm" type="video/webm"/>
 </video>
 </div>
@@ -168,11 +168,11 @@ LeoDomikShipsUpdate30 обеспечивает максимальную плав
 		data-maxheight="100%"
 		div align="center"
 		data-nav="thumbs">
-		<img src="img/steam_sr2pqueststyle_grey.jpg">
-		<img src="img/steam_sr2pqueststyle_black.jpg">
-		<img src="img/steam_sr2pqueststyle_white.jpg">
-		<img src="img/steam_sr2pqueststyle_green.jpg">
-		<img src="img/steam_sr2pqueststyle_paper.jpg">
+		<img src="img/steam_sr2pqueststyle_grey.jpg" loading="lazy">
+		<img src="img/steam_sr2pqueststyle_black.jpg" loading="lazy">
+		<img src="img/steam_sr2pqueststyle_white.jpg" loading="lazy">
+		<img src="img/steam_sr2pqueststyle_green.jpg" loading="lazy">
+		<img src="img/steam_sr2pqueststyle_paper.jpg" loading="lazy">
 	</div>
 </div>
 <table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
@@ -181,4 +181,26 @@ LeoDomikShipsUpdate30 обеспечивает максимальную плав
 </tr> <!-- Финальный tr -->
 </table> <!-- Финальный table -->
 <div id="notification"></div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  var videos = document.querySelectorAll("video[data-lazy-autoplay]");
+  if ("IntersectionObserver" in window) {
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        var v = entry.target;
+        if (entry.isIntersecting) {
+          if (v.preload === "none") v.preload = "metadata";
+          v.play().catch(function(){});
+        } else {
+          v.pause();
+        }
+      });
+    }, { rootMargin: "200px 0px" });
+    videos.forEach(function(v) { observer.observe(v); });
+  } else {
+    videos.forEach(function(v) { v.play().catch(function(){}); });
+  }
+});
+</script>
 </body></html> <!-- Конец страницы -->
