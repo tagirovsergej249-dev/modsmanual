@@ -1,0 +1,21 @@
+{
+  "rewrites": [
+    { "source": "/tests/:path*", "destination": "/404" },
+    { "source": "/.github/:path*", "destination": "/404" },
+    { "source": "/test-results/:path*", "destination": "/404" },
+    { "source": "/playwright-report/:path*", "destination": "/404" },
+    { "source": "/node_modules/:path*", "destination": "/404" },
+    { "source": "/package.json", "destination": "/404" },
+    { "source": "/package-lock.json", "destination": "/404" },
+    { "source": "/vercel.json", "destination": "/404" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" }
+      ]
+    }
+  ]
+}
