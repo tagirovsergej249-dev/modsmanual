@@ -1,0 +1,116 @@
+name: Автофикс LazyLoad для картинок и WebM
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  add-lazyload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Скачиваем файлы репозитория
+        uses: actions/checkout@v4
+
+      - name: Добавляем loading="lazy" для img и preload="none" + IntersectionObserver для video
+        run: |
+          python3 -c '
+          import glob, re
+
+          files = glob.glob("content/*.htm") + glob.glob("content/*.html")
+          changed_count = 0
+
+          # Скрипт для ленивой загрузки и автовоспроизведения <video> только в зоне видимости
+          lazy_video_script = """
+          <script>
+          document.addEventListener("DOMContentLoaded", function() {
+            var videos = document.querySelectorAll("video[data-lazy-autoplay]");
+            if ("IntersectionObserver" in window) {
+              var observer = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                  var v = entry.target;
+                  if (entry.isIntersecting) {
+                    if (v.preload === "none") v.preload = "metadata";
+                    v.play().catch(function(){});
+                  } else {
+                    v.pause();
+                  }
+                });
+              }, { rootMargin: "200px 0px" });
+              videos.forEach(function(v) { observer.observe(v); });
+            } else {
+              videos.forEach(function(v) { v.play().catch(function(){}); });
+            }
+          });
+          </script>
+          </body>"""
+
+          skip_imgs = ("spacer.gif", "back.gif", "back1.gif", "back2.gif", "forward.gif", "forward1.gif", "forward2.gif", "dot.gif", "sage.gif")
+
+          def process_img(match):
+              tag = match.group(0)
+              if "loading=" in tag.lower():
+                  return tag
+              if any(s in tag.lower() for s in skip_imgs):
+                  return tag
+              return re.sub(r"/?>\s*$", lambda m: " loading=\"lazy\"" + m.group(0), tag)
+
+          def process_video(match):
+              tag = match.group(0)
+              # Убираем старый preload и ставим preload="none"
+              tag = re.sub(r"\s*preload\s*=\s*[\"\x27]?[^\"\x27>\s]+[\"\x27]?", "", tag, flags=re.IGNORECASE)
+              # Если был autoplay, заменяем на data-lazy-autoplay, чтобы видео не качалось до прокрутки
+              if re.search(r"\bautoplay\b", tag, flags=re.IGNORECASE):
+                  tag = re.sub(r"\s*\bautoplay\b(\s*=\s*[\"\x27]?autoplay[\"\x27]?)?", "", tag, flags=re.IGNORECASE)
+                  tag = tag[:-1] + " preload=\"none\" data-lazy-autoplay>"
+              else:
+                  tag = tag[:-1] + " preload=\"none\">"
+              return tag
+
+          for path in sorted(files):
+              if path.endswith("menu.htm"):
+                  continue
+              with open(path, "r", encoding="utf-8", errors="surrogateescape") as f:
+                  content = f.read()
+
+              new_content = re.sub(r"<img\b[^>]*>", process_img, content, flags=re.IGNORECASE)
+              has_lazy_video = False
+
+              def video_wrapper(m):
+                  nonlocal has_lazy_video
+                  res = process_video(m)
+                  if "data-lazy-autoplay" in res:
+                      has_lazy_video = True
+                  return res
+
+              new_content = re.sub(r"<video\b[^>]*>", video_wrapper, new_content, flags=re.IGNORECASE)
+
+              if has_lazy_video and "data-lazy-autoplay" not in content:
+                  new_content = re.sub(r"</body>", lazy_video_script, new_content, count=1, flags=re.IGNORECASE)
+
+              if new_content != content:
+                  with open(path, "w", encoding="utf-8", errors="surrogateescape") as f:
+                      f.write(new_content)
+                  changed_count += 1
+                  print(f"Обновлён: {path}")
+
+          print(f"Всего обновлено страниц: {changed_count}")
+          '
+
+      - name: Создаём Pull Request для подтверждения правок
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git checkout -b perf/add-lazyload
+          git add .
+          if git diff --staged --quiet; then
+            echo "Изменений нет"
+            exit 0
+          fi
+          git commit -m "perf: добавлена ленивая загрузка для img и video (webm)"
+          git push -u origin perf/add-lazyload --force
+          gh pr create --title "Оптимизация: ленивая загрузка картинок и WebM" --body "Добавлен атрибут \`loading=\"lazy\"\` для изображений и \`preload=\"none\"\` + \`IntersectionObserver\` для видео \`<video>\`, чтобы браузер загружал медиафайлы только при прокрутке в область видимости." --head perf/add-lazyload
