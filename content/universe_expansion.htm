@@ -135,7 +135,7 @@ document [imgName].src = imgOff; } }
 <b class="beige">Секретный кейс</b><br><br>
 <table style="margin-top:0px; margin-bottom:16px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/usl/USLPTQ67.png" class="u38p"></div></td>
+<td><div align="center"><img src="img/usl/USLPTQ67.png" class="u38p" loading="lazy"></div></td>
 <td width=24px></td>
 <td>Выдается на военной базе (при получении звания "Капитан"), <span class="beige">но только если игрок ещё ни разу не состоял в пиратском клане!</span><br>
 Можно отдать флагману любой расы (чтобы получить задания на получение коалиционного Трионного оборудования).<br>
@@ -144,7 +144,7 @@ document [imgName].src = imgOff; } }
 </table>
 <span class="title-blue">Трионный двигатель/топливный бак/дроид/захват/генератор защитного поля/радар/сканер</span><br><br>
 <div align="left"> 
-<video loop autoplay muted playsinline>
+<video loop muted playsinline preload="none" data-lazy-autoplay>
 <source src="webm/universe_expacryn.webm" type="video/webm"/>
 </video>
 </div><br><br>
@@ -160,27 +160,27 @@ document [imgName].src = imgOff; } }
 	Штрафы оборудования зависят от производителя:<br><br>
 <table cellspacing=0 cellpadding=3>
 <tr>
-<td><div align="center"><img src="img/emb/gaal.png" width="21" height="21"></div></td>
+<td><div align="center"><img src="img/emb/gaal.png" width="21" height="21" loading="lazy"></div></td>
 <td><span class="beige">-1</span> навык точности</td>
 </tr>
 <tr>
-<td><div align="center"><img src="img/emb/fei.png" width="21" height="21"></div></td>
+<td><div align="center"><img src="img/emb/fei.png" width="21" height="21" loading="lazy"></div></td>
 <td><span class="beige">-1</span> навык маневренности</td>
 </tr>
 <tr>
-<td><div align="center"><img src="img/emb/people.png" width="21" height="21"></div></td>
+<td><div align="center"><img src="img/emb/people.png" width="21" height="21" loading="lazy"></div></td>
 <td><span class="beige">-1</span> навык техники</td>
 </tr>
 <tr>
-<td><div align="center"><img src="img/emb/peleng.png" width="21" height="21"></div></td>
+<td><div align="center"><img src="img/emb/peleng.png" width="21" height="21" loading="lazy"></div></td>
 <td><span class="beige">-1</span> навык лидерства</td>
 </tr>
 <tr>
-<td><div align="center"><img src="img/emb/maloc.png" width="21" height="21"></div></td>
+<td><div align="center"><img src="img/emb/maloc.png" width="21" height="21" loading="lazy"></div></td>
 <td><span class="beige">-1</span> навык торговли</td>
 </tr>
 <tr>
-<td><div align="center"><img src="img/emb/pirateclan.png" width="21" height="21"></div></td>
+<td><div align="center"><img src="img/emb/pirateclan.png" width="21" height="21" loading="lazy"></div></td>
 <td><span class="beige">-1</span> навык обаяния</td>
 </tr>
 </table><br>
@@ -197,12 +197,12 @@ document [imgName].src = imgOff; } }
 			<div class="tab-button" onclick="showTab('pirateclanquest', event, 'trionquests')">Пираты</div>
 		</div>
 		<div id="gaalquest" class="tab tab-content" style="display: block;">
-			<div align="left" style="margin-top:7px;"><img src="img/h/GaalBW.png" width="120" height="120"></div><br>
+			<div align="left" style="margin-top:7px;"><img src="img/h/GaalBW.png" width="120" height="120" loading="lazy"></div><br>
 			Флагман выдаст вам квестовый предмет:<br><br>
 			<b class="beige">Асинхронный конвектор</b><br><br>
 			<table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 			<tr>
-			<td><div align="center"><img src="img/universe_expacryn_convector.png" width="32" height="32"></div></td>
+			<td><div align="center"><img src="img/universe_expacryn_convector.png" width="32" height="32" loading="lazy"></div></td>
 			<td width=20px></td>
 			<td>Передаёт беспорядочный поток данных вперемешку с вредоносным кодом ближайшему бертору. В результате данного саботажа, доминатор лишается возможности задействовать свои протоколы атаки, а также открывает "окно" для получения команды на <span class="beige">передислокацию</span>. Кроме того, конвектор выступает в качестве временного <span class="beige">хранилища</span> для собранных доминаторских данных.</td>
 			</tr>
@@ -215,7 +215,7 @@ document [imgName].src = imgOff; } }
 			<b class="beige">Блок памяти бертора</b><br><br>
 			<table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 			<tr>
-			<td><div align="center"><img src="img/universe_expacryn_kellermemory.png" width="30" height="28"></div></td>
+			<td><div align="center"><img src="img/universe_expacryn_kellermemory.png" width="30" height="28" loading="lazy"></div></td>
 			<td width=22px></td>
 			<td>Содержит в себе подробную информацию обо всей "жизнедеятельности" бертора.<br>
 			Цвет блока памяти может быть другим (в зависимости от серии).</td>
@@ -225,12 +225,12 @@ document [imgName].src = imgOff; } }
 			Повторите вышеописанное еще 2 раза и сдайте конвертор любому гаальскому флагману через диалог. Задание выполнено.
 		</div>
 		<div id="feiquest" class="tab tab-content">
-			<div align="left" style="margin-top:7px;"><img src="img/h/FeiBW.png" width="120" height="120"></div><br>
+			<div align="left" style="margin-top:7px;"><img src="img/h/FeiBW.png" width="120" height="120" loading="lazy"></div><br>
 			Флагман выдаст вам квестовый предмет:<br><br>
 			<b class="beige">Р.Д.П.К.</b><br><br>
 			<table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 			<tr>
-			<td><div align="center"><img src="img/universe_expacryn_rdpk.png" width="32" height="32"></div></td>
+			<td><div align="center"><img src="img/universe_expacryn_rdpk.png" width="32" height="32" loading="lazy"></div></td>
 			<td width=20px></td>
 			<td>Роботизированный дешифровочный портативный комплекс или Р.Д.П.К. Служит для быстрой сборки роботов-шпионов из заранее заготовленных запчастей, а также для хранения собранной ими информации. Содержит в себе различные программы и сложные алгоритмы для дешифровки доминаторских кодов.</td>
 			</tr>
@@ -310,7 +310,7 @@ document [imgName].src = imgOff; } }
 			В случае успеха, необходимо принять вернувшегося квестового клига на борт (выбрасывать Р.Д.П.К. из трюма в этот момент нельзя - это приведет к провалу). Дождитесь, когда клиг окажется в вашем трюме, и только после этого покиньте систему (если сделать это до его возвращения, вы потеряете возможность взаимодействовать с ним, даже посетив ту же систему повторно). Повторите описанную процедуру еще два раза и сдайте Р.Д.П.К. любому фэянскому флагману через диалог. Задание выполнено.
 		</div>
 		<div id="peoplequest" class="tab tab-content">
-			<div align="left" style="margin-top:17px;"><img src="img/h/PeopleBW.png" width="120" height="120"></div><br>
+			<div align="left" style="margin-top:17px;"><img src="img/h/PeopleBW.png" width="120" height="120" loading="lazy"></div><br>
 			Флагман выдаст вам квестовую программу <span class="beige">"Детачер"</span>.<br><br>
 			Перед началом задания убедитесь, что у вас есть несколько программ "Интерком". Если программы нет - ее возможно приобрести на пиратской базе (без "Интеркома" загрузить в бертор "Детачер" невозможно).<br><br>
 			Нанесите повреждения любым способом любому бертору так, чтобы прочность его корпуса упала до значения менее <span class="beige">60%</span> но оставалась более <span class="beige">40%</span>.<br>
@@ -319,7 +319,7 @@ document [imgName].src = imgOff; } }
 			<b class="beige">Активное энергоядро</b><br><br>
 			<table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 			<tr>
-			<td><div align="center"><img src="img/universe_expacryn_core.png" width="35" height="32"></div></td>
+			<td><div align="center"><img src="img/universe_expacryn_core.png" width="35" height="32" loading="lazy"></div></td>
 			<td width=20px></td>
 			<td>Один из восьми основных источников питания бертора. Помимо прочего, обеспечивает энергией неизвестные модификации доминаторского оборудования.</td>
 			</tr>
@@ -328,13 +328,13 @@ document [imgName].src = imgOff; } }
 			Повторите вышеописанное еще 2 раза (с другими берторами) и сдайте энергоядра любому человеческому флагману через диалог. Задание выполнено.
 		</div>
 		<div id="pelengquest" class="tab tab-content">
-			<div align="left" style="margin-top:20px;"><img src="img/h/PelengBW.png" width="120" height="120"></div><br>
+			<div align="left" style="margin-top:20px;"><img src="img/h/PelengBW.png" width="120" height="120" loading="lazy"></div><br>
 			Перед началом задания рекомендуется приобрести у флагмана или на пиратской базе несколько камуфляжей всех доминаторских серий.<br><br>
 			Флагман выдаст вам квестовый предмет:<br><br>
 			<b class="beige">Разведывательный зонд</b><br>
 			<table style="margin-top:12px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 			<tr>
-			<td><div align="center"><img src="img/universe_expacryn_operatedprobe.png" width="32" height="32"></div></td>
+			<td><div align="center"><img src="img/universe_expacryn_operatedprobe.png" width="32" height="32" loading="lazy"></div></td>
 			<td width=20px></td>
 			<td>Пеленгский разведывательный зонд.</td>
 			</tr>
@@ -345,22 +345,22 @@ document [imgName].src = imgOff; } }
 			Повторите эту процедуру еще два раза с другими берторами и сдайте зонд любому пеленгскому флагману через диалог. Задание выполнено.
 		</div>
 		<div id="malocquest" class="tab tab-content">
-			<div align="left" style="margin-top:14px;"><img src="img/h/MalocBW.png" width="132" height="120"></div><br>
+			<div align="left" style="margin-top:14px;"><img src="img/h/MalocBW.png" width="132" height="120" loading="lazy"></div><br>
 			Флагман выдаст вам квестовый предмет:<br><br>	
 			<b class="beige">Перенастроенный локализатор взрывной волны</b><br>
 			<table style="margin-top:12px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 			<tr>
-			<td><div align="center"><img src="img/universe_expacryn_retunnedartminiexpl.png" width="38" height="38"></div></td>
+			<td><div align="center"><img src="img/universe_expacryn_retunnedartminiexpl.png" width="38" height="38" loading="lazy"></div></td>
 			<td width=14px></td>
 			<td>Сохраняет оборудование неизвестной доминаторской модификации при уничтожении бертора.</td>
 			</tr>
 			</table>
 			<span class="beige">Экипировав его</span>, уничтожьте любой бертор. С него с 100% шансом выпадет особый предмет (случайная неизвестная акриновая модификация доминаторского оборудования):
-			<div align="left" style="margin-top:14px;"><img src="img/universe_expacryn_domequip.jpg" width="330" height="209"></div><br>
+			<div align="left" style="margin-top:14px;"><img src="img/universe_expacryn_domequip.jpg" width="330" height="209" loading="lazy"></div><br>
 			Подберите ее. Повторите это еще два раза с другими берторами и сдайте данное оборудование любому малокскому флагману через диалог. Задание выполнено.
 		</div>
 		<div id="pirateclanquest" class="tab tab-content">
-			<div align="left"><img src="img/station_cb.png" width="175" height="175"></div><br>
+			<div align="left"><img src="img/station_cb.png" width="175" height="175" loading="lazy"></div><br>
 			Ваша задача - уничтожить 4 любых флагмана или бертора.
 			После этого, посетите доминион снова. Задание выполнено.
 		</div>
@@ -381,11 +381,11 @@ document [imgName].src = imgOff; } }
 <br>
 Добавляет новые артефакты, новые виды бомб и предметы для улучшения оборудования.<br> Все новые предметы и артефакты закапываются на незаселённых планетах при подключении мода. Также есть шанс получить их в качестве награды за задание или аркадный бой.<br>
 Или найти в продаже на <a href=#expblackmarket hidefocus="true">Черном рынке</a>.<br><br>
-Помимо этого, теперь на необитаемых планетах будут появляться артефакты и цистерны, произведённые не только <div class=emblem-text><img src="img/emb/maloc.png"></div> или <div class=emblem-text><img src="img/emb/people.png"></div> но и другими расами. Обновление рас закопанных предметов происходит только в начале новой игры.<br><br><br>
+Помимо этого, теперь на необитаемых планетах будут появляться артефакты и цистерны, произведённые не только <div class=emblem-text><img src="img/emb/maloc.png" loading="lazy"></div> или <div class=emblem-text><img src="img/emb/people.png" loading="lazy"></div> но и другими расами. Обновление рас закопанных предметов происходит только в начале новой игры.<br><br><br>
 <span class="title-blue">Бустер (артефакт)</span>
 <table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_booster.png" width="54" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_booster.png" width="54" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Ракеты и торпеды летят быстрее и наводятся на цель <span class="beige">сразу</span>, а не на следующий ход.<br>
 При этом максимальная продолжительность их полёта снижается.</td>
@@ -395,7 +395,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Гиперлинк (артефакт)</span> &gt; <a class=external href="https://youtu.be/yVP-Juy6Nbs" target="_blank" hidefocus="true">Обзор гиперлинка</a>
 <table style="margin-top:12px; margin-bottom:14px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_hyperlink.png" width="54" height="45"></div></td>
+<td><div align="center"><img src="img/universe_exparts_hyperlink.png" width="54" height="45" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Позволяет перенести предмет от одной части данного артефакта к другой.<br>
 При этом, перед переносом необходимо сперва разделить артефакт и разместить одну из его частей в том месте, куда вы хотите перенести предмет.<br>
@@ -406,7 +406,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Имплозивень (артефакт)</span>
 <table style="margin-top:12px; margin-bottom:14px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/artefacts/universe_exparts_implosior.png" width="30" height="33"></div></td>
+<td><div align="center"><img src="img/artefacts/universe_exparts_implosior.png" width="30" height="33" loading="lazy"></div></td>
 <td width=45px></td>
 <td>Добавляет свободное место на корабле, незначительно увеличивая массу.<br>
 Чем больше корабль - тем сильнее эффект.</td>
@@ -416,7 +416,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Нуль-генератор (одноразовый предмет)</span>
 <table style="margin-top:5px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_nullgenerator.png" width="55" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_nullgenerator.png" width="55" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Позволяет совершить прыжок в любую систему, открытую на галактической карте.<br>
 Во время данного скачка корабль неуязвим.</td>
@@ -426,7 +426,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Рефлектор (артефакт)</span>
 <table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_reflector.png" width="54" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_reflector.png" width="54" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Обнуляет урон от звезды, при этом быстро изнашиваясь.<br>
 Если на расстоянии <span class="beige">330</span> ед. от корабля есть противники, то отражённый урон перенаправляется в них.<br>
@@ -437,7 +437,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Техдиструптор (артефакт)</span>
 <table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_techdisruptor.png" width="53" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_techdisruptor.png" width="53" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Оружие осколочного типа игнорирует ГЗП и броню корпуса цели с шансом в <span class="beige">25%</span>.</td>
 </tr>
@@ -446,7 +446,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Хаскер_PROx64 (артефакт)</span>
 <table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_hacker.png" width="54" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_hacker.png" width="54" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Крадёт дополнительные кредиты у корабля, с которого вы успешно потребовали выкуп.<br>
 Либо выкидывает дополнительный груз при его успешном истребовании.<br>
@@ -457,7 +457,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Контейнер с бомбами пиратского клана</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_containerwithbombs.png" width="55" height="43"></div></td>
+<td><div align="center"><img src="img/universe_exparts_containerwithbombs.png" width="55" height="43" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Cодержит в себе различные бомбы и детонаторы.<br>
 Имеет смысл распаковать, т.к. нередко он тяжелее, чем его содержимое.</td>
@@ -467,7 +467,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Детонатор для бомбы</span>
 <table style="margin-top:3px; margin-bottom:10px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_gdedetonator.png" width="55" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_gdedetonator.png" width="55" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Крепится к бомбе и вызывает детонацию при ее контакте с кораблем, либо через заданное количество ходов.</td>
 </tr>
@@ -476,7 +476,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Кварковая бомба</span>
 <table style="margin-top:9px; margin-bottom:10px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_quarkbomb.png" width="55" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_quarkbomb.png" width="55" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Новый скин кварковой бомбы.</td>
 </tr>
@@ -485,7 +485,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Оглушающая бомба</span>
 <table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_stunbomb.png" width="55" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_stunbomb.png" width="55" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Корабли в радиусе <span class="beige">250</span> ед. на некоторое время теряют управление (крутятся на месте) и возможность вести огонь.<br>
 Длительность эффекта зависит от того, как близко цель находилась к эпицентру взрыва. Не действует на боссов и станции.</td>
@@ -494,7 +494,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">ЭМП бомба</span>
 <table style="margin-top:9px; margin-bottom:16px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_empbomb.png" width="55" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_empbomb.png" width="55" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Наносит серьёзные повреждения всему оборудованию кораблей в радиусе <span class="beige">250</span> ед. (не действует на боссов и <a href=universe_shusrangers.htm#shuklissan hidefocus="true">клисан</a>).<br>
 Мощность эффекта зависит от того, как близко цель находилась к эпицентру взрыва.</td>
@@ -511,7 +511,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Контейнер с кустарной модификацией пиратского клана</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_containerwithartisanalmodifications.png" width="55" height="43"></div></td>
+<td><div align="center"><img src="img/universe_exparts_containerwithartisanalmodifications.png" width="55" height="43" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Cодержит в себе одну случайную модификацию для оборудования (всего 14 различных модификаций).</td>
 </tr>
@@ -525,7 +525,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Асидий (улучшение)</span>
 <table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_acidius.png" width="55" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_acidius.png" width="55" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Накладывает на оружие осколочного типа способность ослаблять броню цели, однако уменьшает его надежность на <span class="debuff">15%</span>.<br>
 Можно применить, даже если в оружие уже установлена другая кустарная модификация (но нельзя, если оружие уже имеет ослабляющий броню эффект).</td>
@@ -534,7 +534,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Декалератор (улучшение)</span>
 <table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_decelerator.png" width="55" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_decelerator.png" width="55" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Накладывает на энергетическое оружие способность замедления цели, однако уменьшает его надежность на <span class="debuff">15%</span>.<br>
 Можно применить, даже если в оружие уже установлена другая кустарная модификация (но нельзя, если оружие уже имеет замедляющий эффект).</td>
@@ -543,7 +543,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Дополнительная боеукладка (улучшение)</span>
 <table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_additionalstowage.png" width="55" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_additionalstowage.png" width="55" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Боезапас ракетного оружия: <span class="beige">+15</span></td>
 </tr>
@@ -551,7 +551,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Замена систем безопасности (улучшение)</span><br>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_securityreplacement.png" width="55" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_securityreplacement.png" width="55" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Объем бака: <span class="greenbeige">+20 ед.</span><br>
 Надежность: <span class="debuff">-60%</span><br>
@@ -561,7 +561,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Контурный усилитель (улучшение)</span>
 <table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_circuitamplifier.png" width="55" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_circuitamplifier.png" width="55" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Мощность сканера: <span class="greenbeige">+7%</span><br>
 Надежность: <span class="debuff">-20%</span><br>
@@ -571,7 +571,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Меонные чипы (улучшение)</span>
 <table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_meonchips.png" width="55" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_meonchips.png" width="55" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Дальность радара: <span class="greenbeige">+900</span><br>
 Надежность: <span class="debuff">-20%</span><br>
@@ -581,7 +581,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Набор деталей из фрагилиума (улучшение)</span>
 <table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_fragiliumparts.png" width="55" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_fragiliumparts.png" width="55" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Надежность оборудования: <span class="greenbeige">+40%</span>.</td>
 </tr>
@@ -589,7 +589,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Отсек контрабандиста (улучшение)</span>
 <table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_smugglerscompartment.png" width="55" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_smugglerscompartment.png" width="55" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Размер корпуса: <span class="greenbeige">+25%</span> (на транклюкаторы не работает)<br>
 Восприимчивость к урону: <span class="debuff">+15%</span>.</td>
@@ -598,7 +598,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Подкрученные ограничители (улучшение)</span>
 <table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_weakenedlimiters.png" width="55" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_weakenedlimiters.png" width="55" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Дальность стрельбы: <span class="greenbeige">+40 ед.</span><br>
 Надежность: <span class="debuff">-20%</span>.<br>
@@ -608,7 +608,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Процессоры "Экстрим" (улучшение)</span>
 <table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_processorsextreme.png" width="55" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_processorsextreme.png" width="55" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Эффективность дроида: <span class="greenbeige">+8 ед.</span><br>
 Надежность: <span class="debuff">-20%</span><br>
@@ -618,7 +618,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Тиливые конденсаторы (улучшение)</span>
 <table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_tillcapacitors.png" width="55" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_tillcapacitors.png" width="55" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Сила энергетического оружия: <span class="greenbeige">+15 ед.</span><br>
 Надежность: <span class="debuff">-20%</span>.</td>
@@ -627,7 +627,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Уплотнитель поля (улучшение)</span>
 <table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_fielddensityamplifier.png" width="55" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_fielddensityamplifier.png" width="55" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Генератор поля: <span class="greenbeige">+6%</span><br>
 Надежность: <span class="debuff">-20%</span><br>
@@ -637,7 +637,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Усиленные сервоприводы (улучшение)</span>
 <table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_reinforcedservodrives.png" width="55" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_reinforcedservodrives.png" width="55" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Мощность захвата: <span class="greenbeige">+40 ед.</span><br>
 Надежность: <span class="debuff">-25%</span><br>
@@ -647,7 +647,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Хакнутый инжектор (улучшение)</span>
 <table style="margin-top:6px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exparts_hackedinjector.png" width="55" height="60"></div></td>
+<td><div align="center"><img src="img/universe_exparts_hackedinjector.png" width="55" height="60" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Скорость двигателя: <span class="greenbeige">+200 ед.</span><br>
 Надежность: <span class="debuff">-40%</span><br>
@@ -669,7 +669,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">а'Эгис</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/ArtPDTurret.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/ArtPDTurret.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>При активации перенаправляет вражеские ракеты и торпеды на ближайшего противника.</td>
 </tr>
@@ -677,7 +677,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Поляризатор</span>
 <table style="margin-top:7px; margin-bottom:13px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/2ArtDef.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtDef.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>При активации повреждает прочность генератора защитного поля противника.<br>
 Не действует на <a href=universe_shusrangers.htm#shuklissan hidefocus="true">клисан</a>.</td>
@@ -686,7 +686,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Проглот</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/2ArtEnergyDef.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtEnergyDef.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>При активации даёт игроку полную неуязвимость на <span class="beige">1</span> ход.</td>
 </tr>
@@ -703,7 +703,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Антигравитатор</span>
 <table style="margin-top:9px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/2ArtAntigrav.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtAntigrav.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Навсегда уменьшает вес выбранного оборудования на <span class="beige">10%</span> (необходимо кликнуть артефактом по предмету).<br>
 Его можно вставлять сколько угодно раз.<br>
@@ -713,7 +713,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Гипергенератор</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/2ArtGiperJump.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtGiperJump.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Теперь для него отключён учёт акриновых бонусов при определении максимальной дальности прыжка.</td>
 </tr>
@@ -721,7 +721,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Дроид младший</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/2ArtDroid.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtDroid.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Теперь он может чинить корабль даже при поломке или отсутствии в слоте основного дроида.</td>
 </tr>
@@ -729,7 +729,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Железные жупи</span>
 <table style="margin-top:10px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/2ArtHull.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtHull.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Увеличивают броню корпуса на <span class="beige">1</span> ед. (необходимо кликнуть артефактом по корпусу).<br>
 Можно вставлять до 3 раз, но при этом хп корпуса уменьшится на вес артефакта.<br>
@@ -739,7 +739,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Локализатор взрывной волны</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/2ArtMiniExpl.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtMiniExpl.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Cохраняет ценную руду при уничтожении астероидов.<br>
 Однако, это будет происходить, только если подключен мод <a href=#exptc hidefocus="true">ExpTC</a>.</td>
@@ -748,7 +748,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Нанитоиды</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/2ArtNano.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtNano.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Получают способность чинить уникальные виды доминаторского вооружения (например, вертикс) за счет расходования нодов из трюма.<br>
 Чтобы данная функция работала, должны быть установлены в слот артефакта и активированы, также на борту должно быть достаточно нод.</td>
@@ -757,7 +757,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Протон</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/2ArtDefToArms1.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtDefToArms1.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Открывает <span class="beige">1</span> слот оружия в корпусе (необходимо кликнуть артефактом по корпусу).
 <br>Вставить протон в каждый корпус можно только 1 раз.</td>
@@ -766,7 +766,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Ракетанг</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/2ArtMissileDef.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtMissileDef.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Получает способность восполнять боезапас ракетных орудий (по порядку, начиная с наиболее разряженного), по <span class="beige">1</span> заряду каждый ход, за счёт ускорения собственного износа, и поглощения вражеских ракет, которые артефакт использует в качестве материала и расходования по 1 ед. топлива из установленного бака.<br>
 Чтобы данная функция работала, должен быть установлен в слот артефакта и активирован.</td>
@@ -775,7 +775,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Ралс</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/rals.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/rals.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Теперь возможность самоликвидации собственных выпущенных ракет переносится на него вместо Ракетанга.</td>
 </tr>
@@ -783,7 +783,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Сопланатор</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/2ArtWeaponToSpeed.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtWeaponToSpeed.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Увеличивает скорость двигателя на <span class="greenbeige">+40 ед.</span> или <span class="greenbeige">+60 ед.</span> если двигатель без расы (необходимо кликнуть артефактом по двигателю).<br>
 Можно вставлять до 3 раз, но при этом вес двигателя увеличивается на вес артефакта.<br>
@@ -793,7 +793,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Чёрная жижа</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/2ArtFuel.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtFuel.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Ремонтирует двигатель и топливный бак за счёт ускорения собственного износа (должна быть установлена в слот артефакта и активирована).<br>
 Эффект ремонта значительно слабее, чем у Нанитоидов, но все еще может быть полезен, если их нет.</td>
@@ -802,7 +802,7 @@ document [imgName].src = imgOff; } }
 <span class="title-blue">Эриметр</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/2ArtHook.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtHook.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Увеличивает радиус и мощность захвата на <span class="greenbeige">+15 ед.</span> или <span class="greenbeige">+25 ед.</span> если захват без расы (необходимо кликнуть артефактом по захвату).<br>
 Скорость подъема вещей также повышается. Можно вставлять до 3 раз, но при этом вес захвата увеличивается на вес артефакта.<br>
@@ -822,7 +822,7 @@ document [imgName].src = imgOff; } }
 <br>
 Позволяет за небольшую комиссию создавать поисковые запросы для <span class="beige">автоматического поиска различного оборудования, оружия и корпусов</span>.<br>
 Запрос срабатывает с заданным временным интервалом (например, каждые 10 дней) и ищет предмет, даже если вы находитесь в космосе.<br><br>
-Если результат найден, то на нижней панели появится особый значок <img src="img/universe_expautosearch_icon.png" style="vertical-align: middle; display: inline;"> (сопровождаемый звуковым сигналом).<br><br>
+Если результат найден, то на нижней панели появится особый значок <img src="img/universe_expautosearch_icon.png" style="vertical-align: middle; display: inline;" loading="lazy"> (сопровождаемый звуковым сигналом).<br><br>
 При подключении мода <a href=#exppilotbridge hidefocus="true">ExpPilotBridge</a> запросы можно создавать <span class="greenbeige">прямо на мостике на сайте "Интерселлар"</span> (а без указанного мода оформление запросов возможно только в бизнес-центрах).<br><br>
 Помимо прочего, автоматические запросы предлагают игроку расширенные поисковые настройки, что особенно полезно в условиях большого разнообразия предметов и акринов, добавленных с модами.<br><br>
 <div class="fotorama-flex">
@@ -834,8 +834,8 @@ document [imgName].src = imgOff; } }
 		data-maxheight="100%"
 		div align="center"
 		data-nav="thumbs">
-	<img src="img/universe_expautosearch1.jpg">
-	<img src="img/universe_expautosearch2.jpg">
+	<img src="img/universe_expautosearch1.jpg" loading="lazy">
+	<img src="img/universe_expautosearch2.jpg" loading="lazy">
 	</div>
 </div>
 <table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
@@ -865,7 +865,7 @@ document [imgName].src = imgOff; } }
 <tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
 <br>
 <div align="left">
-<img src="img/station_bk.png" width="147" height="133">
+<img src="img/station_bk.png" width="147" height="133" loading="lazy">
 </div><br>
 Расширяет возможности бизнес-центров:<br><br>
 <div class="title-padding"><table width="442" border="0" cellspacing="0" cellpadding="0" height="18" background="img/title.gif">
@@ -917,7 +917,7 @@ Cнято раздражающее ограничение на покупку о
 <tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
 <br>
 <div align="left"> 
-<video loop autoplay muted playsinline>
+<video loop muted playsinline preload="none" data-lazy-autoplay>
 <source src="webm/universe_expblackmarket.webm" type="video/webm"/>
 </video>
 </div>
@@ -992,12 +992,12 @@ Cнято раздражающее ограничение на покупку о
 	<div class="spoiler-block">
 	Обратите внимание на нижнюю панель. На ней появится значок и текст следующего содержания:<br><br>
 	<div align="left">
-	<img src="img/universe_expblackmarket_notice1.jpg" width="574" height="228">
+	<img src="img/universe_expblackmarket_notice1.jpg" width="574" height="228" loading="lazy">
 	</div><br>
 	При клике по нему, вы увидите нескольких военных, которые будут преследовать корабль пеленгского контрабандиста.<br>
 	Не атакуйте его сами, но и не уничтожайте военных, которые по нему стреляют (они уничтожат корабль, так и задумано).<br><br>
 	<div align="left">
-	<img src="img/universe_expblackmarket_notice2.jpg" width="595" height="178">
+	<img src="img/universe_expblackmarket_notice2.jpg" width="595" height="178" loading="lazy">
 	</div><br>
 	Подберите выпавший с него отсек контрабандиста в течении 30 ходов. Далее согласитесь со всеми условиями пеленга.<br>
 	Пока условия пеленга не выполнены, не садитесь на планету и не покидайте текущую систему.<br><br>
@@ -1011,22 +1011,22 @@ Cнято раздражающее ограничение на покупку о
 ЧР не появляется в доминаторских системах, в системах кастомных фракций, в системах, в которых идёт бой, а также в cистеме, где он появлялся в прошлый раз.<br><br>
 Если подходящие системы найдены, ЧР появляется с интервалом в 93-128 дней.<br>
 Если подходящих систем не найдено, следующая попытка будет произведена через 41-56 дней.<br><br>
-Уведомления о появлении/отбытии ЧР отображаются особым значком <img style="width:20px; height:20px; vertical-align: middle; display: inline;" src="img/universe_expblackmarket_notification.png"> на нижней панели.<br><br>
+Уведомления о появлении/отбытии ЧР отображаются особым значком <img style="width:20px; height:20px; vertical-align: middle; display: inline;" src="img/universe_expblackmarket_notification.png" loading="lazy"> на нижней панели.<br><br>
 Также добавляются 3 новые серии корпусов:<br><br>
 <table class="hullserie" cellspacing="0" cellpadding="0">
 	<tr>
         <th style="padding-left: 5px; padding-right: 5px; padding-bottom: 10px; text-align: left; z-index: 200;">
 		<div style="display: flex;">
 			<div class="hulls-icons-header" style="margin-left: 0px;">
-                <img src="img/hls/type_pirate_maloc.jpg"> - малоки/пират<br>
-                <img src="img/hls/type_pirate_peleng.jpg"> - пеленги/пират<br>
-                <img src="img/hls/type_pirate_people.jpg"> - люди/пират<br>
-                <img src="img/hls/type_pirate_fei.jpg"> - фэяне/пират<br>
-                <img src="img/hls/type_pirate_gaal.jpg"> - гаальцы/пират
+                <img src="img/hls/type_pirate_maloc.jpg" loading="lazy"> - малоки/пират<br>
+                <img src="img/hls/type_pirate_peleng.jpg" loading="lazy"> - пеленги/пират<br>
+                <img src="img/hls/type_pirate_people.jpg" loading="lazy"> - люди/пират<br>
+                <img src="img/hls/type_pirate_fei.jpg" loading="lazy"> - фэяне/пират<br>
+                <img src="img/hls/type_pirate_gaal.jpg" loading="lazy"> - гаальцы/пират
             </div>
          </div><br>
 			<div style="vertical-align: middle; display: inline; height:15px; width:13px; font-size:12px; font-weight:normal;">
-			<img src="img/hls/slot_unknown.png"> - cерия корпуса не повлияет на то, будет ли этот слот открыт или закрыт. Определяющими факторами являются тип, раса и акрин корабля (которые могут изменять в том числе и те слоты, которые изначально были открыты/закрыты серией корпуса).
+			<img src="img/hls/slot_unknown.png" loading="lazy"> - cерия корпуса не повлияет на то, будет ли этот слот открыт или закрыт. Определяющими факторами являются тип, раса и акрин корабля (которые могут изменять в том числе и те слоты, которые изначально были открыты/закрыты серией корпуса).
 			</div>
 		</th>
 	</tr>
@@ -1036,7 +1036,7 @@ Cнято раздражающее ограничение на покупку о
 				<span class="title-blue">Серия корпусов "Соло"</span>
 			</div>
 			<div class="hulls-c">
-				<div class="hull-s"><img src="img/hls/slots_all_opened.png" class="hull-s-bg"/>
+				<div class="hull-s"><img src="img/hls/slots_all_opened.png" class="hull-s-bg" loading="lazy"/>
 				</div>
 				<div class="hulls-inf">
 				Модификатор размера: +50%.<br>
@@ -1051,7 +1051,7 @@ Cнято раздражающее ограничение на покупку о
 				<span class="title-blue">Серия корпусов "Шверцер"</span>
 			</div>
 			<div class="hulls-c">
-				<div class="hull-s"><img src="img/hls/slots_all_opened.png" class="hull-s-bg"/>
+				<div class="hull-s"><img src="img/hls/slots_all_opened.png" class="hull-s-bg" loading="lazy"/>
 					<div class="slot weapon4-unknown"></div>
 					<div class="slot weapon5-unknown"></div>
 					<div class="slot artifact1-unknown"></div>
@@ -1074,11 +1074,11 @@ Cнято раздражающее ограничение на покупку о
 				<span class="title-blue">Серия корпусов "Чёрное сердце"</span>
 			</div>
 			<div class="hulls-c">
-				<div class="hull-s"><img src="img/hls/slots_all_opened.png" class="hull-s-bg"/> 
+				<div class="hull-s"><img src="img/hls/slots_all_opened.png" class="hull-s-bg" loading="lazy"/> 
 					<div class="slot forsage-opened"></div>
 				</div>
 				<div class="hulls-inf">
-				<img src="img/hls/type_pirate_maloc.jpg"><img src="img/hls/type_pirate_peleng.jpg"><img src="img/hls/type_pirate_people.jpg"><img src="img/hls/type_pirate_fei.jpg"><img src="img/hls/type_pirate_gaal.jpg">
+				<img src="img/hls/type_pirate_maloc.jpg" loading="lazy"><img src="img/hls/type_pirate_peleng.jpg" loading="lazy"><img src="img/hls/type_pirate_people.jpg" loading="lazy"><img src="img/hls/type_pirate_fei.jpg" loading="lazy"><img src="img/hls/type_pirate_gaal.jpg" loading="lazy">
 				</div>
 			</div>
 		</td>
@@ -1100,8 +1100,8 @@ Cнято раздражающее ограничение на покупку о
 		data-maxheight="100%"
 		div align="center"
 		data-nav="thumbs">
-		<img src="img/universe_expblackmarket1.jpg">
-		<img src="img/universe_expblackmarket2.jpg">
+		<img src="img/universe_expblackmarket1.jpg" loading="lazy">
+		<img src="img/universe_expblackmarket2.jpg" loading="lazy">
 	</div>
 </div>
 <table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
@@ -1115,13 +1115,13 @@ Cнято раздражающее ограничение на покупку о
 <table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
 <tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
 <br>
-<div align="left" style="margin-bottom:18px;margin-left:-18px;"><img src="img/universe_expcaravan.jpg" width="451" height="401"></div>
+<div align="left" style="margin-bottom:18px;margin-left:-18px;"><img src="img/universe_expcaravan.jpg" width="451" height="401" loading="lazy"></div>
 Добавляет периодически повторяемое событие по сопровождению военными кораблями транспорта с ценным грузом.<br>
 Караван можно грабить или защитить от пиратов - на ваш выбор.<br><br>
 <span class="title-blue">Контейнер с неизвестным грузом</span>
 <table style="margin-top:16px; margin-bottom:16px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="u38p" src="img/universe_expcaravan_cargo.png"></div></td>
+<td><div align="center"><img class="u38p" src="img/universe_expcaravan_cargo.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Если транспорт с грузом достигнет планеты назначения, то целевая планета получит существенный одноразовый бонус к скорости своего технического развития.<br>
 Подъем выпавших из транспорта ящиков с грузом испортит отношения со всем сектором, однако, их можно выгодно продать на пиратской базе, заработав, помимо денег, дополнительные очки пиратского звания.</td>
@@ -1139,17 +1139,17 @@ Cнято раздражающее ограничение на покупку о
 <tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
 <br>
 <div align="left">
-<img src="img/station_cb.png" width="175" height="175">
+<img src="img/station_cb.png" width="175" height="175" loading="lazy">
 </div><br>
 На доминионах появляются новые возможности:<br><br>
 <span class="title-blue">DDoS атака сети центров рейнджеров</span><br>
 <div align="left" style="margin-top:14px; margin-bottom:-3px;">
-<img src="img/node.png" width="38" height="38">
+<img src="img/node.png" width="38" height="38" loading="lazy">
 </div><br>
 Позволяет "снять" ноды с нод-счёта и получить их в физическом виде.<br><br>
 <span class="title-blue">Покупка микромодулей</span><br><br>
 <div style="margin-bottom:8px;">
-<img src="img/mm/mm_blue.png" width="28" height="28" style="margin-right:5px;"><img src="img/mm/mm_yellow.png" width="28" height="28" style="margin-right:5px;"><img src="img/mm/mm_red.png" width="28" height="28"></div>
+<img src="img/mm/mm_blue.png" width="28" height="28" style="margin-right:5px;" loading="lazy"><img src="img/mm/mm_yellow.png" width="28" height="28" style="margin-right:5px;" loading="lazy"><img src="img/mm/mm_red.png" width="28" height="28" loading="lazy"></div>
 Микромодули можно будет покупать на доминионе (за ноды из трюма, со склада или напрямую с нод-счёта).<br>
 На покупку действует скидка (в зависимости от пиратского рейтинга).<br><br>
 <span class="title-blue"> Информация о военных</span><br><br>
@@ -1157,7 +1157,7 @@ Cнято раздражающее ограничение на покупку о
 На покупку действует скидка (в зависимости от пиратского рейтинга).<br><br>
 <span class="title-blue">Квест на альтернативное получение гибридного дроида</span><br><br>
 <div align="left">
-<img src="img/hydrid_droid.png" width="75" height="75">
+<img src="img/hydrid_droid.png" width="75" height="75" loading="lazy">
 </div><br>
 По достижении условий ниже, в диалоге на доминионе появится новый пункт "о какой такой разработке идет речь?":<br><br>
 - Звание "Атаман" (или выше)<br>
@@ -1173,7 +1173,7 @@ Cнято раздражающее ограничение на покупку о
 	<span class="title-blue">Военный пеленгатор</span>
 	<table style="margin-top:12px; margin-bottom:14px;" cellspacing=0 cellpadding=0>
 	<tr>
-	<td><div align="center"><img src="img/universe_expcb_militaryfinder.png" width="30" height="30"></div></td>
+	<td><div align="center"><img src="img/universe_expcb_militaryfinder.png" width="30" height="30" loading="lazy"></div></td>
 	<td width=22px></td>
 	<td>Используется для отслеживания агента с секретным грузом.</td>
 	</tr>
@@ -1222,10 +1222,10 @@ Cнято раздражающее ограничение на покупку о
 		data-maxheight="100%"
 		div align="center"
 		data-nav="thumbs">
-		<img src="img/universe_expexplorers1.jpg" data-caption="Новый приказ для рейнджеров и транклюкаторов">
-		<img src="img/universe_expexplorers2.jpg" data-caption="Рейнджеры и транклюкаторы помогают в чёрной дыре">
-		<img src="img/universe_expexplorers3.jpg" data-caption="Новый приказ для транклюкаторов<br>на сбор вещей с планет">
-		<img src="img/universe_expexplorers4.jpg" data-caption="Транклюкатор перевозит дроп и зонды с необитаемой планеты">
+		<img src="img/universe_expexplorers1.jpg" data-caption="Новый приказ для рейнджеров и транклюкаторов" loading="lazy">
+		<img src="img/universe_expexplorers2.jpg" data-caption="Рейнджеры и транклюкаторы помогают в чёрной дыре" loading="lazy">
+		<img src="img/universe_expexplorers3.jpg" data-caption="Новый приказ для транклюкаторов<br loading="lazy">на сбор вещей с планет">
+		<img src="img/universe_expexplorers4.jpg" data-caption="Транклюкатор перевозит дроп и зонды с необитаемой планеты" loading="lazy">
 	</div>
 </div>
 <table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
@@ -1245,14 +1245,14 @@ Cнято раздражающее ограничение на покупку о
 </div>
 <table style="margin-top:4px; margin-bottom:2px">
 <tr>
-<td><video loop autoplay muted playsinline>
+<td><video loop muted playsinline preload="none" data-lazy-autoplay>
 <source src="webm/universe_expguns_plasmogun.webm" type="video/webm"/>
 </video>
 </td>
 <td width=12px></td>
 <td>Энергетическое оружие. Стреляет <span class="beige">трижды</span> за ход.<br>
 Продается с 5-го ГТУ на планетах расы-производителя и станциях в системах Коалиции (не враждебных ей).<br>
-Встречается производства: <div class=emblem-text><img src="img/emb/maloc.png"><img src="img/emb/peleng.png"><img src="img/emb/people.png"><img src="img/emb/fei.png"><img src="img/emb/gaal.png"></div><br>
+Встречается производства: <div class=emblem-text><img src="img/emb/maloc.png" loading="lazy"><img src="img/emb/peleng.png" loading="lazy"><img src="img/emb/people.png" loading="lazy"><img src="img/emb/fei.png" loading="lazy"><img src="img/emb/gaal.png" loading="lazy"></div><br>
 Возможные акриновые модификации: <span class="beige">"Армолок", "Дифрод", "Лифокар", "Джавитор", "Эвольвента".</span><br>
 <small>В гипере:</small> потоковый бластер.<br><br>
 </td>
@@ -1331,14 +1331,14 @@ Cнято раздражающее ограничение на покупку о
 </div>
 <table style="margin-top:4px; margin-bottom:2px">
 <tr>
-<td><video loop autoplay muted playsinline>
+<td><video loop muted playsinline preload="none" data-lazy-autoplay>
 <source src="webm/universe_expguns_meonplasmathrower.webm" type="video/webm"/>
 </video>
 </td>
 <td width=12px></td>
 <td>Энергетическое оружие ближнего боя. Сильно замедляет цель и разрушает ее оборудование.<br>
 Продается с 3-го ГТУ на любых планетах и станциях.<br>
-Встречается производства: <div class=emblem-text><img src="img/emb/maloc.png"><img src="img/emb/peleng.png"><img src="img/emb/people.png"><img src="img/emb/fei.png"><img src="img/emb/gaal.png"></div><br>
+Встречается производства: <div class=emblem-text><img src="img/emb/maloc.png" loading="lazy"><img src="img/emb/peleng.png" loading="lazy"><img src="img/emb/people.png" loading="lazy"><img src="img/emb/fei.png" loading="lazy"><img src="img/emb/gaal.png" loading="lazy"></div><br>
 Возможные акриновые модификации: <span class="beige">"Гринч", "Плазмаролл".</span><br>
 <small>В гипере:</small> вертикс.<br><br>
 </td>
@@ -1393,14 +1393,14 @@ Cнято раздражающее ограничение на покупку о
 </div>
 <table style="margin-top:4px; margin-bottom:2px">
 <tr>
-<td><video loop autoplay muted playsinline>
+<td><video loop muted playsinline preload="none" data-lazy-autoplay>
 <source src="webm/universe_expguns_meonplasmathrower_plasmaroll.webm" type="video/webm"/>
 </video>
 </td>
 <td width=12px></td>
 <td>Продается на военной базе, центре рейнджеров, пиратской базе, <a href=universe_shusrangers.htm#shumercs hidefocus="true">Центре наемников</a>, <a href=universe_shusrangers.htm#shumercshq hidefocus="true">Штабе наемников</a>.<br>
 И на планетах расы-производителя.<br>
-Встречается производства: <div class=emblem-text><img src="img/emb/peleng.png"><img src="img/emb/people.png"><img src="img/emb/pirateclan.png"></div>
+Встречается производства: <div class=emblem-text><img src="img/emb/peleng.png" loading="lazy"><img src="img/emb/people.png" loading="lazy"><img src="img/emb/pirateclan.png" loading="lazy"></div>
 </td>
 </tr>
 </table>
@@ -1422,13 +1422,13 @@ Cнято раздражающее ограничение на покупку о
 </div>
 <table style="margin-top:4px; margin-bottom:2px">
 <tr>
-<td><video loop autoplay muted playsinline>
+<td><video loop muted playsinline preload="none" data-lazy-autoplay>
 <source src="webm/universe_expguns_meonplasmathrower_grinch.webm" type="video/webm"/>
 </video>
 </td>
 <td width=12px></td>
 <td>Продается на доминионе, <a href=universe_shusrangers.htm#shumercs hidefocus="true">Центре наемников</a> и на планетах расы-производителя.<br>
-Встречается производства: <div class=emblem-text><img src="img/emb/pirateclan.png"></div></td>
+Встречается производства: <div class=emblem-text><img src="img/emb/pirateclan.png" loading="lazy"></div></td>
 </tr>
 </table>
 <div class=param>
@@ -1466,7 +1466,7 @@ Cнято раздражающее ограничение на покупку о
 В данный мод включены:<br><br><br>
 <span class="title-blue">Болид I-IV / Метеор</span><br><br>
 <div align="left"> 
-<video loop autoplay muted playsinline class="float">
+<video loop muted playsinline class="float" preload="none" data-lazy-autoplay>
 <source src="webm/universe_exphulls_bolid.webm" type="video/webm"/>
 </video>
 </div>
@@ -1525,7 +1525,7 @@ Cнято раздражающее ограничение на покупку о
 </div><br>
 <span class="title-blue">Скала I-IV / Бастион</span><br><br>
 <div align="left"> 
-<video loop autoplay muted playsinline class="float">
+<video loop muted playsinline class="float" preload="none" data-lazy-autoplay>
 <source src="webm/universe_exphulls_rock.webm" type="video/webm"/>
 </video>
 </div>
@@ -1624,7 +1624,7 @@ Cнято раздражающее ограничение на покупку о
 </div><br>
 <span class="title-blue">Убийца I-IV / Палач</span><br><br>
 <div align="left"> 
-<video loop autoplay muted playsinline class="float">
+<video loop muted playsinline class="float" preload="none" data-lazy-autoplay>
 <source src="webm/universe_exphulls_killer.webm" type="video/webm"/>
 </video>
 </div>
@@ -1716,7 +1716,7 @@ Cнято раздражающее ограничение на покупку о
 <span class="title-blue">Молния I-V</span>
 <table style="margin-top:6px; margin-bottom:14px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><video loop autoplay muted playsinline>
+<td><video loop muted playsinline preload="none" data-lazy-autoplay>
 <source src="webm/universe_exphulls_lightning.webm" type="video/webm"/>
 </video></td>
 <td width=20px></td>
@@ -1726,7 +1726,7 @@ Cнято раздражающее ограничение на покупку о
 <span class="title-blue">Фиксы</span>
 <table style="margin-top:6px; margin-bottom:14px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><video loop autoplay muted playsinline>
+<td><video loop muted playsinline preload="none" data-lazy-autoplay>
 <source src="webm/universe_exphulls_fix.webm" type="video/webm"/>
 </video></td>
 <td width=20px></td>
@@ -1735,7 +1735,7 @@ Cнято раздражающее ограничение на покупку о
 </table>
 <span class="title-blue">Новые партнерские мини-иконки</span><br><br>
 <div align="left">
-<img src="img/universe_exphulls_icons.jpg" width="320" height="224"><br><br>
+<img src="img/universe_exphulls_icons.jpg" width="320" height="224" loading="lazy"><br><br>
 </div>
 Теперь при найме напарника с корпусом, отличающимся от стандартного рейнджерского, будет корректно отображаться иконка его корпуса.<br>
 Мод добавляет иконки для 40 корпусов, для которых они в оригинальной игре предусмотрены не были.<br>
@@ -2009,8 +2009,8 @@ Cнято раздражающее ограничение на покупку о
 		data-maxheight="100%"
 		div align="center"
 		data-nav="thumbs">
-		<img src="img/universe_exphullsbases1.jpg">
-		<img src="img/universe_exphullsbases2.jpg">
+		<img src="img/universe_exphullsbases1.jpg" loading="lazy">
+		<img src="img/universe_exphullsbases2.jpg" loading="lazy">
 	</div>
 </div>
 <table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
@@ -2107,7 +2107,7 @@ Cнято раздражающее ограничение на покупку о
 		<td style="text-align:left">Навык техники: <span class="greenbeige">+1</span><br>
 		Навык торговли: <span class="greenbeige">+1</span><br>
 		Иногда появляются <span class="debuff">бессмысленные сообщения</span> на панели.<br>
-		<div align="left"><img src="img/universe_expimplants_neuroprocessor.jpg" style="max-width: 100%; height: auto;"></div></td>
+		<div align="left"><img src="img/universe_expimplants_neuroprocessor.jpg" style="max-width: 100%; height: auto;" loading="lazy"></div></td>
 	</tr>
 	<tr>
 		<td>Панель технич.<br>диагностики</td>
@@ -2581,31 +2581,31 @@ Cнято раздражающее ограничение на покупку о
 		<td><span class="nametop">Руки</span></td>
 	</tr>
 	<tr>
-		<td><img src="img/emb/maloc.png" width="21"></td>
+		<td><img src="img/emb/maloc.png" width="21" loading="lazy"></td>
 		<td>2</td>
 		<td>2</td>
 		<td>2</td>
 	</tr>
 	<tr>
-		<td><img src="img/emb/peleng.png" width="21"></td>
+		<td><img src="img/emb/peleng.png" width="21" loading="lazy"></td>
 		<td>2</td>
 		<td>2</td>
 		<td>4</td>
 	</tr>
 	<tr>
-		<td><img src="img/emb/people.png" width="21"></td>
+		<td><img src="img/emb/people.png" width="21" loading="lazy"></td>
 		<td>2</td>
 		<td>2</td>
 		<td>2</td>
 	</tr>
 	<tr>
-		<td><img src="img/emb/fei.png" width="21"></td>
+		<td><img src="img/emb/fei.png" width="21" loading="lazy"></td>
 		<td>4</td>
 		<td>2</td>
 		<td>2</td>
 	</tr>
 	<tr>
-		<td><img src="img/emb/gaal.png" width="21"></td>
+		<td><img src="img/emb/gaal.png" width="21" loading="lazy"></td>
 		<td>2</td>
 		<td>3</td>
 		<td>2</td>
@@ -2618,28 +2618,28 @@ Cнято раздражающее ограничение на покупку о
 	У каждой игровой расы есть некоторое врожденное количество очков выносливости:<br><br>
 	<table cellspacing=0 cellpadding=0>
 	<tr>
-		<td><img src="img/emb/maloc.png" width="21"></td>
+		<td><img src="img/emb/maloc.png" width="21" loading="lazy"></td>
 		<td>10</td>
 		<td width=15px></td>
-		<td><img src="img/emb/peleng.png" width="21"></td>
+		<td><img src="img/emb/peleng.png" width="21" loading="lazy"></td>
 		<td>7</td>
 		<td width=15px></td>
-		<td><img src="img/emb/people.png" width="21"></td>
+		<td><img src="img/emb/people.png" width="21" loading="lazy"></td>
 		<td>7</td>
 		<td width=15px></td>
-		<td><img src="img/emb/fei.png" width="21"></td>
+		<td><img src="img/emb/fei.png" width="21" loading="lazy"></td>
 		<td>5</td>
 		<td width=15px></td>
-		<td><img src="img/emb/gaal.png" width="21"></td>
+		<td><img src="img/emb/gaal.png" width="21" loading="lazy"></td>
 		<td>6</td>
 	</tr>
 	</table><br>
 	Каждый установленный биомодуль требует от персонажа наличия определённого количества этих очков.
 	Увидеть текущий запас выносливости и факторы, влияющие на нее, можно в новой панели "Биомодули", которая появится после установки 1-го импланта в разделе "дополнительная информация" под навыками персонажа.<br><br>
 	<div align="left" style="margin-left:-5px;">
-	<img src="img/universe_expimplants2.jpg" width="525" height="268"></div><br>
+	<img src="img/universe_expimplants2.jpg" width="525" height="268" loading="lazy"></div><br>
 	Если очков становится недостаточно, то персонаж рискует заболеть особой болезнью:<br><br>
-	<img src="img/disease.jpg" width="16" height="16" align="absbottom" style="margin-right:7px;"><b class="beige">Аугментационная лихорадка</b><br><br>
+	<img src="img/disease.jpg" width="16" height="16" align="absbottom" style="margin-right:7px;" loading="lazy"><b class="beige">Аугментационная лихорадка</b><br><br>
 	Опасная болезнь, очень сильно снижающая навыки персонажа, блокирует возможность стрелять и при сильной запущенности, способна вызвать гибель.<br>
 	Избавиться от лихорадки можно либо сделав операцию по удалению лишних имплантов, либо подняв запас очков выносливости.<br>
 	Через некоторое время после этого лихорадка пройдет.
@@ -2650,33 +2650,33 @@ Cнято раздражающее ограничение на покупку о
 	Игрок может повышать запас выносливости с помощью артефакта Биомир:<br><br>
 	<table class=param><table class=param cellspacing=0 cellpadding=0>
 	<tr>
-		<td><div align="center"><img class="artefact" src="img/artefacts/2ArtBio.png"></div></td>
+		<td><div align="center"><img class="artefact" src="img/artefacts/2ArtBio.png" loading="lazy"></div></td>
 		<td style="text-align:left"><span class="nametop">Бонус выносл. с<br>экипированным<br>биомиром</span></td>
 		<td style="text-align:left"><span class="nametop">C экипированным<br>артефактором и<br>биомиром в трюме</span></td>
 	</tr>
 	<tr>
 	<tr>
-		<td><img src="img/emb/maloc.png" width="21"></td>
+		<td><img src="img/emb/maloc.png" width="21" loading="lazy"></td>
 		<td>+13</td>
 		<td>+5</td>
 	</tr>
 	<tr>
-		<td><img src="img/emb/peleng.png" width="21"></td>
+		<td><img src="img/emb/peleng.png" width="21" loading="lazy"></td>
 		<td>+9</td>
 		<td>+4</td>
 	</tr>
 	<tr>
-		<td><img src="img/emb/people.png" width="21"></td>
+		<td><img src="img/emb/people.png" width="21" loading="lazy"></td>
 		<td>+9</td>
 		<td>+4</td>
 	</tr>
 	<tr>
-		<td><img src="img/emb/fei.png" width="21"></td>
+		<td><img src="img/emb/fei.png" width="21" loading="lazy"></td>
 		<td>+6</td>
 		<td>+2</td>
 	</tr>
 	<tr>
-		<td><img src="img/emb/gaal.png" width="21"></td>
+		<td><img src="img/emb/gaal.png" width="21" loading="lazy"></td>
 		<td>+8</td>
 		<td>+3</td>
 	</tr>
@@ -2765,7 +2765,7 @@ Cнято раздражающее ограничение на покупку о
 Новые возможности пиратской базы:<br><br>
 - Установка и удаление биомодулей (по сниженной цене)<br>
 - При смене расы игроком, все стимуляторы и болезни (кроме наркозависимости, которая просто ослабнет) будут полностью удалены<br><br>
-<img src="img/disease.jpg" width="16" height="16" align="absbottom" style="margin-right:7px;"><b class="beige">Реабилитация</b><br><br>
+<img src="img/disease.jpg" width="16" height="16" align="absbottom" style="margin-right:7px;" loading="lazy"><b class="beige">Реабилитация</b><br><br>
 Болезнь, наступающая после смены расы на пиратской базе. Некоторое время несколько навыков будут снижены (в зависимости от расы), пока пилот не адаптируется к новому телу.<br>
 Точный срок адаптации можно узнать, экипировав артефакт Биомир.<br><br>
 <img src="img/sage.gif" width="32" height="28" class="float"><span class="beige">Помимо игрока, биомодулями могут также пользоваться и капитаны других кораблей. Соблюдайте осторожность!</span><a name=expimplantsportraits></a><br><br>
@@ -2778,8 +2778,8 @@ Cнято раздражающее ограничение на покупку о
 		data-maxheight="100%"
 		div align="center"
 		data-nav="thumbs">
-		<img src="img/universe_expimplants3.jpg">
-		<img src="img/universe_expimplants1.jpg">
+		<img src="img/universe_expimplants3.jpg" loading="lazy">
+		<img src="img/universe_expimplants1.jpg" loading="lazy">
 	</div>
 </div>
 <table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
@@ -2795,7 +2795,7 @@ Cнято раздражающее ограничение на покупку о
 <br>
 Добавляет возможность использовать Информационный центр в космосе.
 <div align="left"><br>
-<img src="img/universe_expinfocenter.jpg" width="640" height="127"><br>
+<img src="img/universe_expinfocenter.jpg" width="640" height="127" loading="lazy"><br>
 </div>
 <br>
 <table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
@@ -2833,7 +2833,7 @@ Cнято раздражающее ограничение на покупку о
 		data-maxheight="100%"
 		div align="center"
 		data-nav="thumbs">
-		<img src="img/universe_exppanel.jpg">
+		<img src="img/universe_exppanel.jpg" loading="lazy">
 	</div>
 </div>
 <table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
@@ -2851,7 +2851,7 @@ Cнято раздражающее ограничение на покупку о
 Кнопка появляется только во время нахождения корабля в космосе и только тогда, когда на борту имеются готовые к активации маяки.<br>
 Также перед активацией у игрока есть возможность выбрать желаемое число активируемых маяков.<br><br>
 <div align="center">
-<img src="img/universe_exppanelplus.jpg" style="width: 100%; max-width: 1280px;"><br>
+<img src="img/universe_exppanelplus.jpg" style="width: 100%; max-width: 1280px;" loading="lazy"><br>
 </div>
 <table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
 <tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
@@ -2865,7 +2865,7 @@ Cнято раздражающее ограничение на покупку о
 <tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
 <br>
 <div align="left"> 
-<video loop autoplay muted playsinline>
+<video loop muted playsinline preload="none" data-lazy-autoplay>
 <source src="webm/universe_expphysgun.webm" type="video/webm"/>
 </video>
 </div>
@@ -2906,7 +2906,7 @@ $(document).on('click','.spoiler-trigger',function(e){e.preventDefault();$(this)
 <br>
 Добавляет функциональный капитанский мостик всем кораблям в игре. Перейти на него можно либо нажав латинскую <span class="beige">B</span>, либо с помощью специальной кнопки в меню корабля (сразу под изображением корпуса), и находясь при этом в меню корабля или в космосе.<br><br>
 <div align="left">
-<img src="img/universe_exppilotbridge1.jpg" width="448" height="238" style="margin-left:-2px;">
+<img src="img/universe_exppilotbridge1.jpg" width="448" height="238" style="margin-left:-2px;" loading="lazy">
 </div><br>
 С мостика игрок может:<br><br>
 - Напрямую <span class="greenbeige">связаться</span> с другими кораблями и станциями<br>
@@ -2940,35 +2940,35 @@ Cписок предметов, которые могут быть получе�
 
 <table cellspacing=2 cellpadding=0>
 	<tr>
-		<td style="padding: 2px;"><img src="img/universe_exppilotbridge_acoustic_guitar.png" class="u24p"></td>
+		<td style="padding: 2px;"><img src="img/universe_exppilotbridge_acoustic_guitar.png" class="u24p" loading="lazy"></td>
 		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Акустическая гитара</span></td>
 	</tr>
 	<tr>
-		<td style="padding: 2px;"><img src="img/universe_exppilotbridge_acoustic_grandpiano.png" width="24" height="22"></td>
+		<td style="padding: 2px;"><img src="img/universe_exppilotbridge_acoustic_grandpiano.png" width="24" height="22" loading="lazy"></td>
 		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Белый рояль</span></td>
 	</tr>
 	<tr>
-		<td style="padding: 2px;"><img src="img/universe_exppilotbridge_acoustic_drum.png" class="u24p"></td>
+		<td style="padding: 2px;"><img src="img/universe_exppilotbridge_acoustic_drum.png" class="u24p" loading="lazy"></td>
 		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Джембе</span></td>
 	</tr>
 	<tr>
-		<td style="padding: 2px;"><img src="img/universe_exppilotbridge_acoustic_maracas.png" width="19" height="24"></td>
+		<td style="padding: 2px;"><img src="img/universe_exppilotbridge_acoustic_maracas.png" width="19" height="24" loading="lazy"></td>
 		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Мараки</span></td>
 	</tr>
 	<tr>
-		<td style="padding: 2px;"><img src="img/usl/operatedprobe.png" class="u24p"></td>
+		<td style="padding: 2px;"><img src="img/usl/operatedprobe.png" class="u24p" loading="lazy"></td>
 		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Пеленгский зонд-шпион</span></td>
 	</tr>
 	<tr>
-		<td style="padding: 2px;"><img src="img/universe_exppilotbridge_acoustic_letters.png" class="u24p"></td>
+		<td style="padding: 2px;"><img src="img/universe_exppilotbridge_acoustic_letters.png" class="u24p" loading="lazy"></td>
 		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Письма</span></td>
 	</tr>
 	<tr>
-		<td style="padding: 2px;"><img src="img/universe_exppilotbridge_acoustic_flute.png" class="u24p"></td>
+		<td style="padding: 2px;"><img src="img/universe_exppilotbridge_acoustic_flute.png" class="u24p" loading="lazy"></td>
 		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Флейта</span></td>
 	</tr>
 	<tr>
-		<td style="padding: 2px;"><img src="img/universe_exppilotbridge_acoustic_guitar.png" class="u24p"></td>
+		<td style="padding: 2px;"><img src="img/universe_exppilotbridge_acoustic_guitar.png" class="u24p" loading="lazy"></td>
 		<td style="text-align:left; padding: 5px; padding-left: 6px"><span class="nameleft">Электрогитара</span></td>
 	</tr>
 </table><br>
@@ -2984,7 +2984,7 @@ Cписок предметов, которые могут быть получе�
 <span class="title-blue">Уитли</span>
 <table style="margin-top:12px; margin-bottom:16px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/mm/mm_wheatley.png" width="31" height="31"></div></td>
+<td><div align="center"><img src="img/mm/mm_wheatley.png" width="31" height="31" loading="lazy"></div></td>
 <td width=20px></td>
 <td> <a href=mmtables.htm#exppilotbridge target="_blank" hidefocus="true">Микромодуль</a>, который 1 раз за игру случайно заспавнится на краю посещенной системы.<br>
 Npc не тронут его, пока его не подберет игрок.</td>
@@ -3002,8 +3002,8 @@ Npc не тронут его, пока его не подберет игрок.<
 		data-maxheight="100%"
 		div align="center"
 		data-nav="thumbs">
-		<img src="img/universe_exppilotbridge2.jpg">
-		<img src="img/universe_exppilotbridge3.jpg" data-caption="Вместо белого фона в окнах ТИ теперь<br>виден фон текущей звездной системы">
+		<img src="img/universe_exppilotbridge2.jpg" loading="lazy">
+		<img src="img/universe_exppilotbridge3.jpg" data-caption="Вместо белого фона в окнах ТИ теперь<br loading="lazy">виден фон текущей звездной системы">
 	</div>
 </div>
 <table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
@@ -3018,11 +3018,11 @@ Npc не тронут его, пока его не подберет игрок.<
 <tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
 <br>
 Добавляет 5 новых необитаемых планет (по одной в домашнюю систему каждой расы):<br><br>
-<div class=emblem-text><img src="img/emb/maloc.png" width="21"></div> - Гархарл (Тарон)<br>
-<div class=emblem-text><img src="img/emb/peleng.png" width="21"></div> - Чешилан (Пхедок)<br>
-<div class=emblem-text><img src="img/emb/people.png" width="21"></div> - Уран (Солнце)<br>
-<div class=emblem-text><img src="img/emb/fei.png" width="21"></div> - Тристерия (Атлан)<br>
-<div class=emblem-text><img src="img/emb/gaal.png" width="21"></div> - Дээва (Краа)<br><br>
+<div class=emblem-text><img src="img/emb/maloc.png" width="21" loading="lazy"></div> - Гархарл (Тарон)<br>
+<div class=emblem-text><img src="img/emb/peleng.png" width="21" loading="lazy"></div> - Чешилан (Пхедок)<br>
+<div class=emblem-text><img src="img/emb/people.png" width="21" loading="lazy"></div> - Уран (Солнце)<br>
+<div class=emblem-text><img src="img/emb/fei.png" width="21" loading="lazy"></div> - Тристерия (Атлан)<br>
+<div class=emblem-text><img src="img/emb/gaal.png" width="21" loading="lazy"></div> - Дээва (Краа)<br><br>
 А также новые фоны для звёздных систем: Арктур, Диатар, Муррац, Озеум, Ригель, Тураис, Элга, Юфалли.<br>
 <br>
 <div class="fotorama-flex">
@@ -3033,20 +3033,20 @@ Npc не тронут его, пока его не подберет игрок.<
 		data-maxheight="100%"
 		div align="center"
 		data-nav="thumbs">
-		<img src="img/universe_evobg_uranus1.jpg">
-		<img src="img/universe_evobg_uranus2.jpg">
-		<img src="img/universe_evobg_cheshilan.jpg">
-		<img src="img/universe_evobg_garharl.jpg">
-		<img src="img/universe_evobg_deeva.jpg">
-		<img src="img/universe_evobg_tristeria.jpg">
-		<img src="img/universe_evobg_bg1.jpg">
-		<img src="img/universe_evobg_bg2.jpg">
-		<img src="img/universe_evobg_bg3.jpg">
-		<img src="img/universe_evobg_bg4.jpg">
-		<img src="img/universe_evobg_bg5.jpg">
-		<img src="img/universe_evobg_bg6.jpg">
-		<img src="img/universe_evobg_bg7.jpg">
-		<img src="img/universe_evobg_bg8.jpg">
+		<img src="img/universe_evobg_uranus1.jpg" loading="lazy">
+		<img src="img/universe_evobg_uranus2.jpg" loading="lazy">
+		<img src="img/universe_evobg_cheshilan.jpg" loading="lazy">
+		<img src="img/universe_evobg_garharl.jpg" loading="lazy">
+		<img src="img/universe_evobg_deeva.jpg" loading="lazy">
+		<img src="img/universe_evobg_tristeria.jpg" loading="lazy">
+		<img src="img/universe_evobg_bg1.jpg" loading="lazy">
+		<img src="img/universe_evobg_bg2.jpg" loading="lazy">
+		<img src="img/universe_evobg_bg3.jpg" loading="lazy">
+		<img src="img/universe_evobg_bg4.jpg" loading="lazy">
+		<img src="img/universe_evobg_bg5.jpg" loading="lazy">
+		<img src="img/universe_evobg_bg6.jpg" loading="lazy">
+		<img src="img/universe_evobg_bg7.jpg" loading="lazy">
+		<img src="img/universe_evobg_bg8.jpg" loading="lazy">
 	</div>
 </div>
 <table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
@@ -3078,8 +3078,8 @@ Npc не тронут его, пока его не подберет игрок.<
 		data-maxheight="100%"
 		div align="center"
 		data-nav="thumbs">
-		<img src="img/universe_expprogramsnpc1.jpg">
-		<img src="img/universe_expprogramsnpc2.jpg" data-caption="Программы у npc-рейнджера">
+		<img src="img/universe_expprogramsnpc1.jpg" loading="lazy">
+		<img src="img/universe_expprogramsnpc2.jpg" data-caption="Программы у npc-рейнджера" loading="lazy">
 	</div>
 </div>
 <table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
@@ -3094,7 +3094,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
 <br>
 <div align="left">
-<img src="img/station_rc.png" width="149" height="141">
+<img src="img/station_rc.png" width="149" height="141" loading="lazy">
 </div><br>
 Расширяет возможности центра рейнджеров:<br><br>
 <span class="title-blue">Хранилище микромодулей</span><br><br>
@@ -3103,7 +3103,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Неизвестные микромодули</span>
 <table style="margin-top:12px; margin-bottom:16px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/mm/mm_unknown_exprc.png" width="28" height="28"></div></td>
+<td><div align="center"><img src="img/mm/mm_unknown_exprc.png" width="28" height="28" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Изредка начнут выпадать с доминаторов. За сдачу каждого неизвестного микромодуля в Центр рейнджеров можно получить 250 нод.<br>
 Никаких особых свойств и других применений не имеют.</td>
@@ -3112,7 +3112,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Экспериментальные микромодули</span>
 <table style="margin-top:12px; margin-bottom:16px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/mm/mm_exprc.png" width="28" height="28"></div></td>
+<td><div align="center"><img src="img/mm/mm_exprc.png" width="28" height="28" loading="lazy"></div></td>
 <td width=20px></td>
 <td>За каждые 25 неизвестных ММ игрока награждают особым <a href="mmtables.htm#exprc" target="_blank" hidefocus="true">экспериментальным микромодулем</a> (каждый из которых можно получить 1 раз за игру).</td>
 </tr>
@@ -3121,7 +3121,7 @@ Npc не тронут его, пока его не подберет игрок.<
 При желании, можно сдавать в ЦР и уникальные микромодули за повышенную цену.<br><br>
 Также, переработан диалог по сдаче ММ на ЦР, теперь микромодули в списке сортируются по цене сдачи и имеют выделяющий их цвет:<br><br>
 <div align="left">
-<img src="img/universe_exprc.jpg" style="margin-left:-2px;" width="440" height="644">
+<img src="img/universe_exprc.jpg" style="margin-left:-2px;" width="440" height="644" loading="lazy">
 </div><br>
 <table style="margin-top:7px; margin-bottom:20px;" cellspacing=0 cellpadding=0>
 <tr>
@@ -3211,13 +3211,13 @@ Npc не тронут его, пока его не подберет игрок.<
 </div><br>
 За каждое из этих званий выдается небольшой подарок (оборудование), а за звание "Галанауковед" - <span class="beige">уникальный корпус "Клещ"</span>.<br>
 <div class="div-video" div align="left"> <!-- Объявлен класс в css, чтобы отдельные блоки с видео не переносились при уменьшении окна браузера -->
-<video loop autoplay muted playsinline>
+<video loop muted playsinline preload="none" data-lazy-autoplay>
 <source src="webm/universe_expscienceranks_tick_red.webm" type="video/webm"/>
 </video>
-<video loop autoplay muted playsinline>
+<video loop muted playsinline preload="none" data-lazy-autoplay>
 <source src="webm/universe_expscienceranks_tick_yellow.webm" type="video/webm"/>
 </video>
-<video loop autoplay muted playsinline>
+<video loop muted playsinline preload="none" data-lazy-autoplay>
 <source src="webm/universe_expscienceranks_tick_green.webm" type="video/webm"/>
 </video>
 </div><br>
@@ -3265,7 +3265,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Антигравитатор</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/2ArtAntigrav.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtAntigrav.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Масса корабля: <span class="beige">-50%</span>.</td>
 </tr>
@@ -3273,7 +3273,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Железные жупи</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/2ArtHull.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtHull.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Броня корпуса: <span class="beige">+10 ед.</span></td>
 </tr>
@@ -3281,7 +3281,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Отморозки</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/2ArtPower.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtPower.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Урон от звезды: <span class="beige">-75%</span></td>
 </tr>
@@ -3289,7 +3289,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Проглот</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/2ArtEnergyDef.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtEnergyDef.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Сопротивление энергетическому урону: <span class="beige">+60%</span> (в среднем).</td>
 </tr>
@@ -3297,7 +3297,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Ракетанг</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/2ArtMissileDef.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtMissileDef.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Сопротивление ракетному урону: <span class="beige">+33%</span> (в среднем).</td>
 </tr>
@@ -3305,7 +3305,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Сопланатор</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img class="artefact" src="img/artefacts/2ArtWeaponToSpeed.png"></div></td>
+<td><div align="center"><img class="artefact" src="img/artefacts/2ArtWeaponToSpeed.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Можно использовать без штрафа на число орудийных туррелей.<br></td>
 </tr>
@@ -3314,7 +3314,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Боевой</span><br>
 <table style="margin-top:4px; margin-bottom:10px;">
 <tr>
-<td><video loop autoplay muted playsinline class="float">
+<td><video loop muted playsinline class="float" preload="none" data-lazy-autoplay>
 <source src="webm/universe_expscienceranks_tick_red.webm" type="video/webm"/>
 </video>
 </td>
@@ -3330,7 +3330,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Защитный</span><br>
 <table style="margin-top:4px; margin-bottom:10px">
 <tr>
-<td><video loop autoplay muted playsinline class="float">
+<td><video loop muted playsinline class="float" preload="none" data-lazy-autoplay>
 <source src="webm/universe_expscienceranks_tick_green.webm" type="video/webm"/>
 </video>
 </td>
@@ -3347,7 +3347,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Скоростной</span><br>
 <table style="margin-top:4px; margin-bottom:10px">
 <tr>
-<td><video loop autoplay muted playsinline class="float">
+<td><video loop muted playsinline class="float" preload="none" data-lazy-autoplay>
 <source src="webm/universe_expscienceranks_tick_yellow.webm" type="video/webm"/>
 </video>
 </td>
@@ -3375,8 +3375,8 @@ Npc не тронут его, пока его не подберет игрок.<
 		data-maxheight="100%"
 		div align="center"
 		data-nav="thumbs">
-		<img src="img/universe_expscienceranks1.jpg">
-		<img src="img/universe_expscienceranks2.jpg">
+		<img src="img/universe_expscienceranks1.jpg" loading="lazy">
+		<img src="img/universe_expscienceranks2.jpg" loading="lazy">
 	</div>
 </div>
 <table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
@@ -3397,7 +3397,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Дополнительный энергетический заряд</span>
 <table style="margin-top:8px; margin-bottom:14px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_expskills_attack_skill_energy.png" width="44" height="43"></div></td>
+<td><div align="center"><img src="img/universe_expskills_attack_skill_energy.png" width="44" height="43" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Урон энергетического оружия повышается на +4/8/12/16/20 ед.</td>
 </tr>
@@ -3405,7 +3405,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Увеличение урона ракет</span>
 <table style="margin-top:8px; margin-bottom:14px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_expskills_attack_skill_missile.png" width="44" height="43"></div></td>
+<td><div align="center"><img src="img/universe_expskills_attack_skill_missile.png" width="44" height="43" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Урон ракетного оружия повышается на +6/12/18/24/30 ед.</td>
 </tr>
@@ -3413,7 +3413,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Уменьшение разброса выстрела</span>
 <table style="margin-top:8px; margin-bottom:14px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_expskills_attack_skill_fragmentation.png" width="44" height="43"></div></td>
+<td><div align="center"><img src="img/universe_expskills_attack_skill_fragmentation.png" width="44" height="43" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Урон осколочного оружия повышается на +3/6/9/12/15 ед.</td>
 </tr>
@@ -3421,7 +3421,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Точное нацеливание</span>
 <table style="margin-top:8px; margin-bottom:24px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_expskills_attack_skill_central.png" width="44" height="43"></div></td>
+<td><div align="center"><img src="img/universe_expskills_attack_skill_central.png" width="44" height="43" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Шанс, что наносимый вами урон будет увеличен в 2 раза: +2%/4%/6%/8%/10%<br>
 Может быть изучен только после <span class="beige">полной</span> прокачки (на 5 пунктов) всех 3 предыдущих навыков.</td>
@@ -3431,7 +3431,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Уменьшение энергоповреждений</span>
 <table style="margin-top:8px; margin-bottom:14px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_expskills_def_skill_energy.png" width="44" height="43"></div></td>
+<td><div align="center"><img src="img/universe_expskills_def_skill_energy.png" width="44" height="43" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Урон, получаемый от энергетического оружия, уменьшается на -3%/6%/9%/12%/15%</td>
 </tr>
@@ -3439,7 +3439,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Уменьшение ракетных повреждений</span>
 <table style="margin-top:8px; margin-bottom:14px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_expskills_def_skill_missile.png" width="44" height="43"></div></td>
+<td><div align="center"><img src="img/universe_expskills_def_skill_missile.png" width="44" height="43" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Урон, получаемый от ракетного оружия, уменьшается на -3%/6%/9%/12%/15%</td>
 </tr>
@@ -3447,7 +3447,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Уменьшение осколочных повреждений</span>
 <table style="margin-top:8px; margin-bottom:14px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_expskills_def_skill_fragmentation.png" width="44" height="43"></div></td>
+<td><div align="center"><img src="img/universe_expskills_def_skill_fragmentation.png" width="44" height="43" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Урон, получаемый от осколочного оружия, уменьшается на -3%/6%/9%/12%/15%</td>
 </tr>
@@ -3455,7 +3455,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Маневр уклонения</span>
 <table style="margin-top:8px; margin-bottom:24px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_expskills_def_skill_central.png" width="44" height="43"></div></td>
+<td><div align="center"><img src="img/universe_expskills_def_skill_central.png" width="44" height="43" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Вероятность уклониться от вражеского выстрела, не получив урона: +2%/4%/6%/8%/10%<br>
 Может быть изучен только после <span class="beige">полной</span> прокачки (на 5 пунктов) всех 3 предыдущих навыков.</td>
@@ -3465,7 +3465,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Дополнительная защита оборудования</span>
 <table style="margin-top:8px; margin-bottom:14px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_expskills_tech_skill_adddefofdevices.png" width="44" height="43"></div></td>
+<td><div align="center"><img src="img/universe_expskills_tech_skill_adddefofdevices.png" width="44" height="43" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Уменьшает износ оборудования при повреждении от выстрелов на: -5%/10%/15%/20%/25%</td>
 </tr>
@@ -3473,7 +3473,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Чистота и порядок</span>
 <table style="margin-top:8px; margin-bottom:14px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_expskills_tech_skill_cleanandtidy.png" width="44" height="43"></div></td>
+<td><div align="center"><img src="img/universe_expskills_tech_skill_cleanandtidy.png" width="44" height="43" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Уменьшает износ оборудования при повседневном использовании на: -5%/10%/15%/20%/25%<br>
 Это не относится к повреждениям, получаемым в бою или иным способом.</td>
@@ -3482,7 +3482,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Улучшение систем форсажа</span>
 <table style="margin-top:8px; margin-bottom:14px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_expskills_tech_skill_betterforsage.png" width="44" height="43"></div></td>
+<td><div align="center"><img src="img/universe_expskills_tech_skill_betterforsage.png" width="44" height="43" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Уменьшает износ двигателя при форсаже на: -5%/10%/15%/20%/25%</td>
 </tr>
@@ -3490,14 +3490,14 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Оборудование 9-го поколения</span>
 <table style="margin-top:8px; margin-bottom:14px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_expskills_tech_skill_9thgendevice.png" width="44" height="43"></div></td>
+<td><div align="center"><img src="img/universe_expskills_tech_skill_9thgendevice.png" width="44" height="43" loading="lazy"></div></td>
 <td width=37px></td>
 <td>Вероятность, что действие особого оружия противника при повреждении вашего корабля будет полностью нейтрализовано: +5%/10%/15%/20%/25%<br>
 Может быть изучен только после <span class="beige">полной</span> прокачки (на 5 пунктов) всех 3 предыдущих навыков.</td>
 </tr>
 </table>
 <div align="center">
-<img src="img/universe_expskills.jpg" style="width: 100%; max-width: 1280px;"><br>
+<img src="img/universe_expskills.jpg" style="width: 100%; max-width: 1280px;" loading="lazy"><br>
 </div>
 <table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
 <tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
@@ -3511,7 +3511,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
 <br>
 <div align="left" style="margin-bottom:11px"> 
-<video loop autoplay muted playsinline>
+<video loop muted playsinline preload="none" data-lazy-autoplay>
 <source src="webm/universe_expssb.webm" type="video/webm"/>
 </video>
 </div>
@@ -3538,7 +3538,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Подпространственный коммуникатор</span>
 <table style="margin-top:13px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/artefacts/universe_expssb_ppb_caller.png" width="25" height="25"></div></td>
+<td><div align="center"><img src="img/artefacts/universe_expssb_ppb_caller.png" width="25" height="25" loading="lazy"></div></td>
 <td width=50px></td>
 <td>Для доступа ко всем услугам базы, помимо информации об открытых черных дырах, нужно накопить достаточный заряд данного артефакта.<br>
 Доступ к информации об открытых черных дырах не расходует накопленный заряд на 100%, однако для повторной попытки связи потребуется подождать несколько дней.<br>
@@ -3556,7 +3556,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Блинкер</span>
 <table style="margin-top:8px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/artefacts/universe_expssb_blinker.png" width="31" height="35"></div></td>
+<td><div align="center"><img src="img/artefacts/universe_expssb_blinker.png" width="31" height="35" loading="lazy"></div></td>
 <td width=44px></td>
 <td>При активации, позволяет телепортироваться на небольшое расстояние (в пределах системы).<br>
 Дальность телепортации зависит от величины заряда артефакта. Максимальный заряд: 2500.</td>
@@ -3565,7 +3565,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Голопроектор</span>
 <table style="margin-top:8px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/artefacts/universe_expssb_galoproektor.png"></div></td>
+<td><div align="center"><img src="img/artefacts/universe_expssb_galoproektor.png" loading="lazy"></div></td>
 <td width=37px></td>
 <td>При активации, создает голограммы корабля игрока. Они не наносят урона, однако, неуязвимы и действуют сами по себе, что позволяет отвлечь внимание противников.<br>
 Время жизни голограмм и их количество зависит от заряда артефакта. Максимальный заряд: 1000.<br>
@@ -3575,7 +3575,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Пульсар</span>
 <table style="margin-top:8px; margin-bottom:4px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/artefacts/universe_expssb_pulsar.png" width="35" height="35"></div></td>
+<td><div align="center"><img src="img/artefacts/universe_expssb_pulsar.png" width="35" height="35" loading="lazy"></div></td>
 <td width=40px></td>
 <td>Реактор темной энергии. Ускоряет течение физических процессов. При активации, способен синхронизироваться с выбранным оборудованием или оружием и значительно усилить их за счет собственного заряда (однако от подобной нагрузки они будут быстро ломаться). Максимальный заряд: 2000</td>
 </tr>
@@ -3601,7 +3601,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <th><span class="nametop">Слот ракетн.<br>оружия</span></th>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/ArtPDTurret.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/ArtPDTurret.png" loading="lazy"></div></td>
         <td style="text-align:left">Аэгис</td>
         <td></td>
         <td></td>
@@ -3616,7 +3616,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td>+10%</td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtAntigrav.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtAntigrav.png" loading="lazy"></div></td>
         <td style="text-align:left">Антигравитатор</td>
         <td>+10%</td>
         <td></td>
@@ -3631,7 +3631,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td></td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtArtefactor.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtArtefactor.png" loading="lazy"></div></td>
         <td style="text-align:left">Артефактор</td>
         <td></td>
         <td></td>
@@ -3646,7 +3646,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td></td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtDefToArms2.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtDefToArms2.png" loading="lazy"></div></td>
         <td style="text-align:left">Армс</td>
         <td></td>
         <td></td>
@@ -3659,17 +3659,17 @@ Npc не тронут его, пока его не подберет игрок.<
         <td colspan=3>+3% к исследования слотов<br>оружия всех типов</td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtBio.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtBio.png" loading="lazy"></div></td>
         <td style="text-align:left">Биомир</td>
         <td colspan=11>+4% к исследованию всех слотов</td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtAnalyzer.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtAnalyzer.png" loading="lazy"></div></td>
         <td style="text-align:left">Вероятн.<br>анализатор</td>
         <td colspan=11>+4% к ислледованию всех слотов</td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtDecelerate.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtDecelerate.png" loading="lazy"></div></td>
         <td style="text-align:left">Вжик</td>
         <td></td>
         <td></td>
@@ -3684,7 +3684,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td></td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtGiperJump.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtGiperJump.png" loading="lazy"></div></td>
         <td style="text-align:left">Гипергенератор</td>
         <td></td>
         <td>+5%</td>
@@ -3699,7 +3699,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td></td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtDroid.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtDroid.png" loading="lazy"></div></td>
         <td style="text-align:left">Дроид<br>младший</td>
         <td></td>
         <td></td>
@@ -3714,7 +3714,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td></td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtHull.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtHull.png" loading="lazy"></div></td>
         <td style="text-align:left">Железные<br>жупи</td>
         <td>+10%</td>
         <td></td>
@@ -3729,7 +3729,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td></td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtMiniExpl.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtMiniExpl.png" loading="lazy"></div></td>
         <td style="text-align:left">Локализатор<br>взрывной<br>волны</td>
         <td></td>
         <td></td>
@@ -3742,7 +3742,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td colspan=3>+5% к исследования слотов<br>оружия всех типов</td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtSplinter.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtSplinter.png" loading="lazy"></div></td>
         <td style="text-align:left">Навинт</td>
         <td></td>
         <td></td>
@@ -3757,12 +3757,12 @@ Npc не тронут его, пока его не подберет игрок.<
         <td></td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtNano.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtNano.png" loading="lazy"></div></td>
         <td style="text-align:left">Нанитоиды</td>
         <td colspan=11>+6% к исследованию всех слотов</td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtForsage.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtForsage.png" loading="lazy"></div></td>
         <td style="text-align:left">Облив.<br>коннектор</td>
         <td></td>
         <td>+8%</td>
@@ -3777,7 +3777,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td></td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtPower.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtPower.png" loading="lazy"></div></td>
         <td style="text-align:left">Отморозки</td>
         <td></td>
         <td>+3%</td>
@@ -3792,7 +3792,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td></td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtDef.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtDef.png" loading="lazy"></div></td>
         <td style="text-align:left">Поляризатор</td>
         <td></td>
         <td></td>
@@ -3807,7 +3807,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td></td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtEnergyDef.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtEnergyDef.png" loading="lazy"></div></td>
         <td style="text-align:left">Проглот</td>
         <td></td>
         <td></td>
@@ -3822,7 +3822,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td></td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtRadar.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtRadar.png" loading="lazy"></div></td>
         <td style="text-align:left">Пролонгер</td>
         <td></td>
         <td></td>
@@ -3837,7 +3837,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td></td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtDefToEnergy.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtDefToEnergy.png" loading="lazy"></div></td>
         <td style="text-align:left">Пропорционар</td>
         <td></td>
         <td></td>
@@ -3852,7 +3852,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td></td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtDefToArms1.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtDefToArms1.png" loading="lazy"></div></td>
         <td style="text-align:left">Протон</td>
         <td></td>
         <td></td>
@@ -3865,7 +3865,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td colspan=3>+5% к исследования слотов<br>оружия всех типов</td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtSpeed.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtSpeed.png" loading="lazy"></div></td>
         <td style="text-align:left">Пси-ускоритель<br>материи</td>
         <td></td>
         <td>+10%</td>
@@ -3880,7 +3880,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td></td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtEnergyPulse.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtEnergyPulse.png" loading="lazy"></div></td>
         <td style="text-align:left">Пятерик</td>
         <td></td>
         <td></td>
@@ -3895,7 +3895,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td></td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtMissileDef.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtMissileDef.png" loading="lazy"></div></td>
         <td style="text-align:left">Ракетанг</td>
         <td></td>
         <td></td>
@@ -3910,7 +3910,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td>+9%</td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtFastRacks.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtFastRacks.png" loading="lazy"></div></td>
         <td style="text-align:left">Ралс</td>
         <td></td>
         <td></td>
@@ -3925,7 +3925,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td>+10%</td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtScaner.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtScaner.png" loading="lazy"></div></td>
         <td style="text-align:left">Сканерный<br>кэш</td>
         <td></td>
         <td></td>
@@ -3940,7 +3940,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td></td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtWeaponToSpeed.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtWeaponToSpeed.png" loading="lazy"></div></td>
         <td style="text-align:left">Сопланатор</td>
         <td></td>
         <td>+5%</td>
@@ -3955,17 +3955,17 @@ Npc не тронут его, пока его не подберет игрок.<
         <td></td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtTransmitter.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtTransmitter.png" loading="lazy"></div></td>
         <td style="text-align:left">Трансфактор.<br>маяк</td>
         <td colspan=11>Сдача артефакта не влияет на исследования слотов</td>
     </tr>
     <tr>
-        <td><div align="center"><img src="img/artefacts/2ArtTranclucator.png" width="33" height="33"></div></td>
+        <td><div align="center"><img src="img/artefacts/2ArtTranclucator.png" width="33" height="33" loading="lazy"></div></td>
         <td style="text-align:left">Транклюкатор</td>
         <td colspan=11>+5% к исследованию всех слотов</td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtHook.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtHook.png" loading="lazy"></div></td>
         <td style="text-align:left">Эриметр</td>
         <td></td>
         <td></td>
@@ -3980,7 +3980,7 @@ Npc не тронут его, пока его не подберет игрок.<
         <td></td>
     </tr>
     <tr>
-        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtFuel.png"></div></td>
+        <td><div align="center"><img class="artefact" src="img/artefacts/2ArtFuel.png" loading="lazy"></div></td>
         <td style="text-align:left">Черная<br>жижа</td>
         <td></td>
         <td></td>
@@ -3997,7 +3997,7 @@ Npc не тронут его, пока его не подберет игрок.<
 	</table>
 <br>
 <div align="center"><br>
-<img src="img/universe_expssb.jpg" style="width: 100%; max-width: 1280px;">
+<img src="img/universe_expssb.jpg" style="width: 100%; max-width: 1280px;" loading="lazy">
 </div>
 <table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
 <tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
@@ -4010,7 +4010,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
 <tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table>
 <div align="left"> 
-<video loop autoplay muted playsinline>
+<video loop muted playsinline preload="none" data-lazy-autoplay>
 <source src="webm/universe_exptc.webm" type="video/webm"/>
 </video>
 </div>
@@ -4043,7 +4043,7 @@ Npc не тронут его, пока его не подберет игрок.<
 </div><br>
 <table style="margin-top:4px; margin-bottom:10px">
 <tr>
-<td><video loop autoplay muted playsinline>
+<td><video loop muted playsinline preload="none" data-lazy-autoplay>
 <source src="webm/universe_exptc_lifeboat.webm" type="video/webm"/>
 </video>
 </td>
@@ -4063,7 +4063,7 @@ Npc не тронут его, пока его не подберет игрок.<
 </div><br>
 <table style="margin-top:10px; margin-bottom:10px">
 <tr>
-<td><video loop autoplay muted playsinline>
+<td><video loop muted playsinline preload="none" data-lazy-autoplay>
 <source src="webm/universe_exptc_experimentalhull.webm" type="video/webm"/>
 </video>
 </td>
@@ -4079,7 +4079,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Ценные минералы</span>
 <table style="margin-top:7px; margin-bottom:11px;" cellspacing=0 cellpadding=0>
 <tr>
-<td><div align="center"><img src="img/universe_exptc_valueminerals.png" width="86" height="86"></div></td>
+<td><div align="center"><img src="img/universe_exptc_valueminerals.png" width="86" height="86" loading="lazy"></div></td>
 <td width=20px></td>
 <td>Могут выпадать с астероидов, если подключен мод <a href=#expartsplus hidefocus="true">ExpArtsPlus</a> и экипирован локализатор взрывной волны.</td>
 </tr>
@@ -4168,7 +4168,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <img src="img/sage.gif" width="32" height="28" class="float"><span class="beige">Внимание! Данный мод убирает из игры микромодули "Армор", "Гезават", "Диамант", "Перфорит", "Прозотор", "Раструг" и "Форсер"</span> (т.к. слоты можно разблокировать на ТЦ)<br>
 <br>
 <div align="center">
-<img src="img/universe_exptc.jpg" style="width: 100%; max-width: 1280px;"><br>
+<img src="img/universe_exptc.jpg" style="width: 100%; max-width: 1280px;" loading="lazy"><br>
 </div>
 <table width="100%" border="0" cellspacing="0" cellpadding="0" background="img/dot.gif" height="9">
 <tr><td><img src="img/spacer.gif" width="1" height="9"></td></tr></table> <!-- Конец ячейки -->
@@ -4185,7 +4185,7 @@ Npc не тронут его, пока его не подберет игрок.<
 <span class="title-blue">Рейнджеры-изменники</span>
 <table style="margin-top:12px; margin-bottom:10px">
 <tr>
-<td><video loop autoplay muted playsinline style="width:96px; height:auto;">
+<td><video loop muted playsinline style="width:96px; height:auto;" preload="none" data-lazy-autoplay>
 <source src="webm/solyanka_leographicsmod_hyperpirate_5.webm" type="video/webm"/>
 </video>
 </td>
@@ -4193,12 +4193,12 @@ Npc не тронут его, пока его не подберет игрок.<
 <td>
 NPC-рейнджеры, выступающие на стороне пиратского клана.<br>
 Чаще всего они имеют пиратские наклонности.<br><br>
-Соответствующие корпуса продаются с 1-го ГТУ на планетах <div class=emblem-text><img src="img/emb/pirateclan.png"></div>, пиратской базе или доминионе и не имеют особых свойств.
+Соответствующие корпуса продаются с 1-го ГТУ на планетах <div class=emblem-text><img src="img/emb/pirateclan.png" loading="lazy"></div>, пиратской базе или доминионе и не имеют особых свойств.
 </td>
 </tr>
 </table>
 <span class="title-blue">Говорящий попугай</span>
-<div align="left" style="margin-top:13px; margin-bottom:11px;"><img src="img/universe_exptraitors_parrot.png" width="32" height="29"></div>
+<div align="left" style="margin-top:13px; margin-bottom:11px;"><img src="img/universe_exptraitors_parrot.png" width="32" height="29" loading="lazy"></div>
 <span class="debuff">Убрано получение бесплатного корпуса при первом вступлении игрока в пиратское братство</span>.<br><br>
 Вместо корпуса игроку подарят пёструю говорящую птицу с планеты Земля (можно активировать в трюме).<br>
 Попугай иногда сам комментирует происходящее при перелетах, во время боя (и в некоторых других ситуациях).<br>
@@ -4207,10 +4207,10 @@ NPC-рейнджеры, выступающие на стороне пиратс�
 Навык обаяния (после 7 лет на борту): <span class="beige">+2</span><br>
 Навык обаяния (после 21 года на борту): <span class="beige">+3</span><br><br>
 <span class="title-blue">Новые имена и пиратские характеры</span>
-<div align="left" style="margin-top:13px; margin-bottom:15px;"><img src="img/universe_exptraitors_piratename.jpg" width="289" height="179"></div>
+<div align="left" style="margin-top:13px; margin-bottom:15px;"><img src="img/universe_exptraitors_piratename.jpg" width="289" height="179" loading="lazy"></div>
 Вступая в пиратское братство, игрок теперь <span class="beige">исключается</span> из единого рейтинга рейнджеров и получает пиратскую приставку к имени ("Бамбай", "Лякуша" и т.д.) и отдельные пиратские названия типов характера ("Вымогатель", "Капер", "Корсар", "Легионер", "Приватир", "Пират", "Посредник", "Рейдер", "Сбытчик", "Скупщик", "Флибустьер").<br><br>
 <span class="title-blue">Активное изменение отношения станций к игроку</span>
-<div align="left" style="margin-top:13px; margin-bottom:22px;"><img src="img/station_pirate.jpg" width="190" height="194" style="margin-right:5px;"><img src="img/station_rogeria.jpg" width="190" height="184"></div>
+<div align="left" style="margin-top:13px; margin-bottom:22px;"><img src="img/station_pirate.jpg" width="190" height="194" style="margin-right:5px;" loading="lazy"><img src="img/station_rogeria.jpg" width="190" height="184" loading="lazy"></div>
 <p class=sheet-spacing>- В зависимости от действий игрока, станции теперь изменяют к нему своё отношение аналогично планетам</p>
 <p class=sheet-spacing>- Коалиционные станции хуже относятся к игроку-пирату, а военные базы и вовсе отказываются принимать его в своих доках (будет доступен лишь базовый ремонт и заправка)</p>
 <p class=sheet-spacing>- Коалиционные станции повышают своё отношение к игроку за убийство доминаторов и пиратов, и снижают за уничтожение коалиционных кораблей и станций</p>
@@ -4227,4 +4227,26 @@ NPC-рейнджеры, выступающие на стороне пиратс�
 </td> <!-- Финальная td -->
 </tr> <!-- Финальный tr -->
 </table> <!-- Финальный table -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  var videos = document.querySelectorAll("video[data-lazy-autoplay]");
+  if ("IntersectionObserver" in window) {
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        var v = entry.target;
+        if (entry.isIntersecting) {
+          if (v.preload === "none") v.preload = "metadata";
+          v.play().catch(function(){});
+        } else {
+          v.pause();
+        }
+      });
+    }, { rootMargin: "200px 0px" });
+    videos.forEach(function(v) { observer.observe(v); });
+  } else {
+    videos.forEach(function(v) { v.play().catch(function(){}); });
+  }
+});
+</script>
 </body></html> <!-- Конец страницы -->
