@@ -16,13 +16,12 @@ jobs:
 
       - name: Добавляем loading="lazy" для img и preload="none" + IntersectionObserver для video
         run: |
-          python3 -c '
+          python3 - << 'EOF'
           import glob, re
 
           files = glob.glob("content/*.htm") + glob.glob("content/*.html")
           changed_count = 0
 
-          # Скрипт для ленивой загрузки и автовоспроизведения <video> только в зоне видимости
           lazy_video_script = """
           <script>
           document.addEventListener("DOMContentLoaded", function() {
@@ -55,18 +54,16 @@ jobs:
                   return tag
               if any(s in tag.lower() for s in skip_imgs):
                   return tag
-              return re.sub(r"/?>\s*$", lambda m: " loading=\"lazy\"" + m.group(0), tag)
+              return re.sub(r"/?>\s*$", lambda m: ' loading="lazy"' + m.group(0), tag)
 
           def process_video(match):
               tag = match.group(0)
-              # Убираем старый preload и ставим preload="none"
-              tag = re.sub(r"\s*preload\s*=\s*[\"\x27]?[^\"\x27>\s]+[\"\x27]?", "", tag, flags=re.IGNORECASE)
-              # Если был autoplay, заменяем на data-lazy-autoplay, чтобы видео не качалось до прокрутки
+              tag = re.sub(r'\s*preload\s*=\s*["\']?[^"\'>\s]+["\']?', "", tag, flags=re.IGNORECASE)
               if re.search(r"\bautoplay\b", tag, flags=re.IGNORECASE):
-                  tag = re.sub(r"\s*\bautoplay\b(\s*=\s*[\"\x27]?autoplay[\"\x27]?)?", "", tag, flags=re.IGNORECASE)
-                  tag = tag[:-1] + " preload=\"none\" data-lazy-autoplay>"
+                  tag = re.sub(r'\s*\bautoplay\b(\s*=\s*["\']?autoplay["\']?)?', "", tag, flags=re.IGNORECASE)
+                  tag = tag[:-1] + ' preload="none" data-lazy-autoplay>'
               else:
-                  tag = tag[:-1] + " preload=\"none\">"
+                  tag = tag[:-1] + ' preload="none">'
               return tag
 
           for path in sorted(files):
@@ -76,18 +73,17 @@ jobs:
                   content = f.read()
 
               new_content = re.sub(r"<img\b[^>]*>", process_img, content, flags=re.IGNORECASE)
-              has_lazy_video = False
+              lazy_flag = [False]
 
               def video_wrapper(m):
-                  nonlocal has_lazy_video
                   res = process_video(m)
                   if "data-lazy-autoplay" in res:
-                      has_lazy_video = True
+                      lazy_flag[0] = True
                   return res
 
               new_content = re.sub(r"<video\b[^>]*>", video_wrapper, new_content, flags=re.IGNORECASE)
 
-              if has_lazy_video and "data-lazy-autoplay" not in content:
+              if lazy_flag[0] and "data-lazy-autoplay" not in content:
                   new_content = re.sub(r"</body>", lazy_video_script, new_content, count=1, flags=re.IGNORECASE)
 
               if new_content != content:
@@ -97,7 +93,7 @@ jobs:
                   print(f"Обновлён: {path}")
 
           print(f"Всего обновлено страниц: {changed_count}")
-          '
+          EOF
 
       - name: Создаём Pull Request для подтверждения правок
         env:
@@ -113,4 +109,4 @@ jobs:
           fi
           git commit -m "perf: добавлена ленивая загрузка для img и video (webm)"
           git push -u origin perf/add-lazyload --force
-          gh pr create --title "Оптимизация: ленивая загрузка картинок и WebM" --body "Добавлен атрибут \`loading=\"lazy\"\` для изображений и \`preload=\"none\"\` + \`IntersectionObserver\` для видео \`<video>\`, чтобы браузер загружал медиафайлы только при прокрутке в область видимости." --head perf/add-lazyload
+          gh pr create --title "Оптимизация: ленивая загрузка картинок и WebM" --body "Добавлен атрибут loading=\"lazy\" для изображений и preload=\"none\" + IntersectionObserver для видео." --head perf/add-lazyload || true
