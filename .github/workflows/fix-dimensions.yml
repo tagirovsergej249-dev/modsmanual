@@ -1,0 +1,129 @@
+name: Автофикс размеров width/height (убираем скачки вёрстки)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  add-dimensions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Скачиваем файлы репозитория
+        uses: actions/checkout@v4
+
+      - name: Устанавливаем Pillow и ffmpeg для чтения размеров медиафайлов
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq python3-pil ffmpeg
+
+      - name: Прописываем width и height только для img и video без заданных размеров
+        run: |
+          python3 - << 'EOF'
+          import glob, os, re, subprocess
+          from PIL import Image
+
+          cache = {}
+
+          def get_img_size(rel_path):
+              full_path = os.path.normpath(os.path.join("content", rel_path))
+              if full_path in cache:
+                  return cache[full_path]
+              if not os.path.isfile(full_path):
+                  return None
+              try:
+                  with Image.open(full_path) as im:
+                      cache[full_path] = im.size
+                      return im.size
+              except Exception:
+                  return None
+
+          def get_video_size(rel_path):
+              full_path = os.path.normpath(os.path.join("content", rel_path))
+              if full_path in cache:
+                  return cache[full_path]
+              if not os.path.isfile(full_path):
+                  return None
+              try:
+                  out = subprocess.check_output([
+                      "ffprobe", "-v", "error", "-select_streams", "v:0",
+                      "-show_entries", "stream=width,height", "-of", "csv=s=x:p=0", full_path
+                  ], text=True).strip()
+                  w, h = map(int, out.split("x"))
+                  cache[full_path] = (w, h)
+                  return (w, h)
+              except Exception:
+                  return None
+
+          def has_explicit_size(tag):
+              return bool(re.search(r"\b(width|height)\s*[:=]", tag, re.I))
+
+          def process_img(match):
+              tag = match.group(0)
+              if has_explicit_size(tag):
+                  return tag
+              src_m = re.search(r'\bsrc\s*=\s*["\']([^"\']+)["\']', tag, re.I)
+              if not src_m:
+                  return tag
+              size = get_img_size(src_m.group(1))
+              if not size:
+                  return tag
+              w, h = size
+              return re.sub(r"/?>\s*$", lambda m: f' width="{w}" height="{h}"' + m.group(0), tag)
+
+          def process_video(match):
+              block = match.group(0)
+              open_tag_m = re.match(r"<video\b[^>]*>", block, re.I)
+              if not open_tag_m:
+                  return block
+              open_tag = open_tag_m.group(0)
+              if has_explicit_size(open_tag):
+                  return block
+              src_m = re.search(r'\bsrc\s*=\s*["\']([^"\']+\.webm)["\']', block, re.I)
+              if not src_m:
+                  return block
+              size = get_video_size(src_m.group(1))
+              if not size:
+                  return block
+              w, h = size
+              new_open = open_tag[:-1] + f' width="{w}" height="{h}">'
+              return new_open + block[len(open_tag):]
+
+          files = sorted(glob.glob("content/*.htm") + glob.glob("content/*.html"))
+          changed = 0
+
+          for path in files:
+              if path.endswith("menu.htm"):
+                  continue
+              with open(path, "r", encoding="utf-8", errors="surrogateescape") as f:
+                  content = f.read()
+
+              new_content = re.sub(r"<img\b[^>]*>", process_img, content, flags=re.I)
+              new_content = re.sub(r"<video\b[^>]*>.*?</video>", process_video, new_content, flags=re.I | re.S)
+
+              if new_content != content:
+                  with open(path, "w", encoding="utf-8", errors="surrogateescape") as f:
+                      f.write(new_content)
+                  changed += 1
+                  print(f"Проставлены размеры в: {path}")
+
+          print(f"Всего обновлено страниц: {changed}")
+          EOF
+
+      - name: Создаём Pull Request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git checkout -b perf/fix-media-dimensions
+          git add .
+          if git diff --staged --quiet; then
+            echo "Изменений нет"
+            exit 0
+          fi
+          git commit -m "perf: добавлены width и height для img и video (устранение сдвигов макета)"
+          git push -u origin perf/fix-media-dimensions --force
+          gh pr create --title "Оптимизация: фиксированные размеры для картинок и WebM" --body "Прописаны точные атрибуты width и height для тегов img и video, у которых размеры не были указаны." --head perf/fix-media-dimensions || true
