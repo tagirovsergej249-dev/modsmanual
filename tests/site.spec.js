@@ -66,10 +66,10 @@ test.describe('Комплексное автотестирование спра�
           errors.push(`[Ошибка кодировки] на странице: ${pagePath}`);
         }
 
-        // 2. Проверка картинок
+        // 2. Проверка картинок (учитываем loading="lazy", которые ждут прокрутки)
         const brokenImages = await contFrame.locator('img').evaluateAll((imgs) =>
           imgs
-            .filter((img) => !img.complete || img.naturalWidth === 0)
+            .filter((img) => img.loading !== 'lazy' && (!img.complete || img.naturalWidth === 0))
             .map((img) => img.getAttribute('src'))
         ).catch(() => []);
 
